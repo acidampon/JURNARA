@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T20:16:35.266Z",
+  "updatedAt": "2026-11-29T07:40:10.047Z",
   "sourceCount": 2,
   "totalFetched": 316,
-  "relevantCount": 42,
+  "relevantCount": 48,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -27,100 +27,164 @@
       "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything"
     },
     {
-      "id": "arbeitnow:senior-avionics-system-engineer-munich-329071",
-      "title": "Senior Avionics System Engineer",
-      "org": "The Exploration Company",
+      "id": "arbeitnow:founders-associate-italy-london-446639",
+      "title": "Founder's Associate – Italy",
+      "org": "Spruce",
       "role": "marketing",
-      "location": "Munich, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-avionics-system-engineer-munich-329071",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/founders-associate-italy-london-446639",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1795826413,
+      "postedAt": 1795923804,
+      "tags": [
+        "Commercial"
+      ],
+      "summary": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, compl"
+    },
+    {
+      "id": "arbeitnow:expansion-lead-italy-london-237517",
+      "title": "Expansion Lead – Italy",
+      "org": "Spruce",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/expansion-lead-italy-london-237517",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1795923804,
+      "tags": [
+        "Commercial"
+      ],
+      "summary": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, compl"
+    },
+    {
+      "id": "arbeitnow:founders-associate-netherlands-london-48524",
+      "title": "Founder's Associate – Netherlands",
+      "org": "Spruce",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/founders-associate-netherlands-london-48524",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1795923804,
+      "tags": [
+        "Commercial"
+      ],
+      "summary": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, compl"
+    },
+    {
+      "id": "arbeitnow:expansion-lead-netherlands-london-270314",
+      "title": "Expansion Lead – Netherlands",
+      "org": "Spruce",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/expansion-lead-netherlands-london-270314",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1795923804,
+      "tags": [
+        "Commercial"
+      ],
+      "summary": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, compl"
+    },
+    {
+      "id": "arbeitnow:founders-associate-france-london-485387",
+      "title": "Founder's Associate – France",
+      "org": "Spruce",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/founders-associate-france-london-485387",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1795923804,
+      "tags": [
+        "Commercial"
+      ],
+      "summary": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, compl"
+    },
+    {
+      "id": "arbeitnow:expansion-lead-france-london-90618",
+      "title": "Expansion Lead – France",
+      "org": "Spruce",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/expansion-lead-france-london-90618",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1795923804,
+      "tags": [
+        "Commercial"
+      ],
+      "summary": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, compl"
+    },
+    {
+      "id": "arbeitnow:expansion-lead-germany-london-62682",
+      "title": "Expansion Lead – Germany",
+      "org": "Spruce",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/expansion-lead-germany-london-62682",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1795923804,
+      "tags": [
+        "Commercial"
+      ],
+      "summary": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, compl"
+    },
+    {
+      "id": "arbeitnow:founders-associate-germany-london-364647",
+      "title": "Founder's Associate – Germany",
+      "org": "Spruce",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/founders-associate-germany-london-364647",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1795923804,
+      "tags": [
+        "Commercial"
+      ],
+      "summary": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, compl"
+    },
+    {
+      "id": "arbeitnow:senior-engineer-edinburgh-467382",
+      "title": "Senior Engineer",
+      "org": "Kaluza",
+      "role": "marketing",
+      "location": "Edinburgh, UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/senior-engineer-edinburgh-467382",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1795923803,
       "tags": [
         "Engineering"
       ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. About the Role The Exploration Company builds the TEC vehicle family and is preparing the next generation of vehicles and products. As a Senior Avionics Engineer in the Future Systems te"
+      "summary": "Senior Engineer (Flex) Location: London (hybrid, three days a week in the office) Level: Senior Engineer I Team: Engineering Salary: £60,000 – £90,000 + discretionary bonus Contract: Permanent Reporting To: Software Engineering Manager Please note: This role r"
     },
     {
-      "id": "arbeitnow:avionics-system-engineer-navigation-sensors-munich-321895",
-      "title": "Avionics System Engineer - Navigation Sensors",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Munich, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/avionics-system-engineer-navigation-sensors-munich-321895",
+      "id": "arbeitnow:technical-lead-software-engineer-edinburgh-33903",
+      "title": "Technical Lead - Software Engineer",
+      "org": "Kaluza",
+      "role": "marketing",
+      "location": "Edinburgh, UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/technical-lead-software-engineer-edinburgh-33903",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1795826413,
+      "postedAt": 1795923803,
       "tags": [
         "Engineering"
       ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Here at The Exploration Company we are developing, producing, and operating Nyx, a modular and reusable space orbital vehicle that can eventually be refueled in orbit, and which carries "
-    },
-    {
-      "id": "arbeitnow:senior-eclss-engineer-munich-338908",
-      "title": "Senior ECLSS Engineer",
-      "org": "The Exploration Company",
-      "role": "support",
-      "location": "Munich, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-eclss-engineer-munich-338908",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1795826413,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are looking for a Senior ECLSS Systems & Product Development Engineer to strengthen the ECLSS team across system engineering, CFD, product development, verification and testing. The s"
-    },
-    {
-      "id": "arbeitnow:fluid-systems-development-engineer-munich-101660",
-      "title": "Fluid Systems Development Engineer",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Munich, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/fluid-systems-development-engineer-munich-101660",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1795826413,
-      "tags": [
-        "Future Propulsion - Storm"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Description We are seeking a talented Fluid Systems Development Engineer to join the Storm engine project. As a key member of our System Team, you will play a central role in developing "
-    },
-    {
-      "id": "arbeitnow:senior-counsel-commercial-london-266730",
-      "title": "Senior Counsel, Commercial",
-      "org": "Olix",
-      "role": "project",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/senior-counsel-commercial-london-266730",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1795891213,
-      "tags": [
-        "Operations"
-      ],
-      "summary": "About OLIX AI is growing faster than any technology in history and the explosion in demand has created a massive infrastructure gap; we can no longer build chips or power stations fast enough to keep up. The industry is still leaning on a ten-year-old hardware"
-    },
-    {
-      "id": "arbeitnow:senior-backend-engineer-cardiff-251881",
-      "title": "Senior Backend Engineer",
-      "org": "Monzo",
-      "role": "training",
-      "location": "Cardiff",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/senior-backend-engineer-cardiff-251881",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1795870516,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;&lt;em&gt;🚀 We’re on a mission to make money work for everyone.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;We’re waving goodbye to the complicated and confusing ways of traditional banking.&lt;/p&gt; &"
+      "summary": "Location: Edinburgh or Bristol (hybrid, three days a week in the office) Level: Technical Lead TL1 Team: Engineering Contract: Permanent Please note: This role requires an existing right to work in the UK. We can’t offer visa sponsorship, but we review sponsor"
     },
     {
       "id": "arbeitnow:partner-manager-emea-north-netherlands-93425",
@@ -171,6 +235,23 @@
       "summary": "Opening WE CANNOT PROVIDE VISA SPONSORSHIP Details Preferred starting date: ASAP Weekly availability: full-time (5 days/week) Period: 6 months About the company Fiducial is a young but fast-growing deep-tech start-up with big ambitions at the frontier of auton"
     },
     {
+      "id": "arbeitnow:b2b-marketing-manager-leadgenerierung-fur-shopify-e-commerce-berlin-362985",
+      "title": "B2B Marketing Manager (m/w/d) – Leadgenerierung für Shopify & E-Commerce",
+      "org": "ABxpert GmbH",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/abxpert-gmbh/b2b-marketing-manager-leadgenerierung-fur-shopify-e-commerce-berlin-362985",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1795899645,
+      "tags": [
+        "Remote",
+        "Marketing Manager"
+      ],
+      "summary": "Freiberuflich · Remote · Hybrid Ein Shopify-Plus-Shop stellt gerade einen Head of E-Commerce ein. Eine D2C-Marke steckt mitten im Relaunch. Ein Händler investiert viel in Paid Ads, aber auf seiner Bestseller-Produktseite bleiben wichtige Kauffragen offen. Du e"
+    },
+    {
       "id": "arbeitnow:remote-solutions-engineer-erp-integrations-expert-149931",
       "title": "Solutions Engineer: ERP Integrations Expert (d/f/m)",
       "org": "Luminovo GmbH",
@@ -208,12 +289,12 @@
       "title": "Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d)",
       "org": "Rockstardevelopers GmbH",
       "role": "project",
-      "location": "Stuttgart",
+      "location": "Berlin",
       "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1795885247,
+      "postedAt": 1795900651,
       "tags": [
         "Remote",
         "Software Development"
@@ -386,118 +467,133 @@
       "summary": "Join Sport Alliance’s Data Products team and build ML solutions for Magicline and PerfectGym Next, used by thousands of fitness businesses and millions of members. You’ll work closely with engineers and product managers to take ML use cases from idea to produc"
     },
     {
-      "id": "arbeitnow:remote-teamleiter-jahresabschluss-steuerberater-dresden-68358",
-      "title": "Teamleiter Jahresabschluss / Steuerberater (m/w/d)",
-      "org": "Hypertrics GmbH",
+      "id": "arbeitnow:customer-success-manager-dutch-english-speaker-remote-london-250983",
+      "title": "Customer Success Manager - Dutch & English Speaker (remote)",
+      "org": "Instructure",
       "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-teamleiter-jahresabschluss-steuerberater-dresden-68358",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/instructure/customer-success-manager-dutch-english-speaker-remote-london-250983",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1795825892,
+      "postedAt": 1795923803,
       "tags": [
-        "Remote"
+        "Client Services"
       ],
-      "summary": "Teamleiter Jahresabschluss / Steuerberater (m/w/d) Standort: Dresden | Voll- oder Teilzeit | Unbefristet Für unseren Mandanten, eine mittelständische Steuerberatungs- und Wirtschaftsprüfungsgesellschaft mit Standorten in Dresden, Chemnitz und München, suchen w"
+      "summary": "At Instructure , we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning and personal development, facilitate meaningful relationships, and inspire pe"
     },
     {
-      "id": "arbeitnow:remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-497375",
-      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
-      "org": "Kevin Kehr",
+      "id": "arbeitnow:senior-anti-bot-scraping-engineer-london-115375",
+      "title": "Senior Anti-Bot / Scraping Engineer",
+      "org": "Adthena",
       "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-497375",
+      "location": "London I UK Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/adthena/senior-anti-bot-scraping-engineer-london-115375",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1795825888,
+      "postedAt": 1795923802,
       "tags": [
-        "Remote"
+        "Technology"
       ],
-      "summary": "Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching und einem klaren Weg i"
+      "summary": "Our Mission Join us in shaping the future of paid search intelligence. Adthena is an award-winning search intelligence platform powered by patented AI technology and a team of dedicated experts. We help brands, marketers, and agencies dominate their competitiv"
     },
     {
-      "id": "arbeitnow:remote-lead-data-engineer-active-sc-clearance-133815",
-      "title": "Lead Data Engineer (Active SC clearance)",
-      "org": "Akersystems",
+      "id": "arbeitnow:senior-media-buyer-dating-remote-europe-3h-cet-overlap-london-294642",
+      "title": "Senior Media Buyer (Dating) | Remote (Europe, ±3h CET overlap)",
+      "org": "Adhoq",
       "role": "training",
-      "location": "Remote/Home Based",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-133815",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795892118,
-      "tags": [
-        "Delivery"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations.&nbsp; We build and operate gro"
-    },
-    {
-      "id": "arbeitnow:content-writer-b2b-saas-remote-eu-uk-london-134309",
-      "title": "Content Writer (B2B SaaS, Remote - EU/UK)",
-      "org": "SaaStorm",
-      "role": "marketing",
       "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/saastorm/content-writer-b2b-saas-remote-eu-uk-london-134309",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/adhoq/senior-media-buyer-dating-remote-europe-3h-cet-overlap-london-294642",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1795890643,
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "summary": "SaaStorm is a fully remote organic growth agency for B2B SaaS, headquartered in London with a team spread across Europe. Since founding in 2024, we've grown to work with SaaS companies from pre-seed through Series C, and we're approaching €1.5M ARR. In 2026, w"
-    },
-    {
-      "id": "arbeitnow:organic-growth-strategist-b2b-saas-remote-eu-uk-london-199648",
-      "title": "Organic Growth Strategist (B2B SaaS, Remote - EU/UK)",
-      "org": "SaaStorm",
-      "role": "marketing",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/saastorm/organic-growth-strategist-b2b-saas-remote-eu-uk-london-199648",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795890643,
+      "postedAt": 1795910437,
       "tags": [
         "Remote",
         "Online Marketing"
       ],
-      "summary": "SaaStorm is a fully remote organic growth agency for B2B SaaS, headquartered in London with a team spread across Europe. Since founding in 2024, we've grown to work with SaaS companies from pre-seed through Series C, and we're approaching €1.5M ARR. In 2026, w"
+      "summary": "Location: Remote - anywhere in Europe (±3h CET overlap), full time Take over a live, profitable dating portfolio from day one - and scale it. We are a fast-growing global performance marketing agency with deep expertise across the digital advertising landscape"
     },
     {
-      "id": "arbeitnow:remote-sr-regional-sales-manager-public-sector-eu-425971",
-      "title": "Sr Regional Sales Manager, Public Sector (EU)",
-      "org": "Minio",
+      "id": "arbeitnow:remote-senior-medical-writer-principal-medical-writer-44616",
+      "title": "Senior Medical Writer/Principal Medical Writer",
+      "org": "Precisionmedicinegroup",
       "role": "training",
       "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/minio/remote-sr-regional-sales-manager-public-sector-eu-425971",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-senior-medical-writer-principal-medical-writer-44616",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1795870523,
+      "postedAt": 1795902918,
       "tags": [
-        "Sales - Global Enterprise"
+        "Clinical Solutions"
       ],
-      "summary": "&lt;section data-ui=\"job-description\"&gt;&lt;/section&gt; &lt;section data-ui=\"job-requirements\"&gt; &lt;p&gt;MinIO is the data and memory foundation for enterprise AI. Built for the speed, scale, and economics that AI and analytics demand, AIStor and MemKV un"
+      "summary": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=\"auto\"&gt;&lt;span data-ccp-parastyle=\"Body Text\"&gt;Position Summary:&lt;/span&gt;&lt;/span&gt;&lt;span data-ccp-props=\"{\"134245417\":false,\"201341983\":0,\"335559685\":504,\"335559739\":0,\"335559740\":240,\"335559991\":50"
     },
     {
-      "id": "arbeitnow:senior-manager-fp-a-remote-uk-only-united-kingdom-229319",
-      "title": "Senior Manager - FP & A - Remote (UK Only)",
-      "org": "Immersivelabs",
+      "id": "arbeitnow:remote-senior-clinical-research-associate-365398",
+      "title": "Senior Clinical Research Associate",
+      "org": "Precisionmedicinegroup",
       "role": "marketing",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/immersivelabs/senior-manager-fp-a-remote-uk-only-united-kingdom-229319",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-senior-clinical-research-associate-365398",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1795869612,
+      "postedAt": 1795902918,
       "tags": [
-        "Operations"
+        "Clinical Solutions"
       ],
-      "summary": "A platform you can believe in: Immersive One is the leading cyber resilience solution across the globe. Drive operational excellence and define the foundation we build on alongside a team of the brightest minds in cybersecurity! At Immersive, we’re uniquely po"
+      "summary": "&lt;p&gt;&nbsp;&lt;/p&gt; &lt;p&gt;Precision for Medicine is not your typical CRO. We are passionate about cultivating our culture and are proud to share extremely high CRA retention rates compared to industry averages.&lt;/p&gt; &lt;p&gt;CRAs join us, love th"
+    },
+    {
+      "id": "arbeitnow:remote-principal-senior-clinical-data-scientist-400100",
+      "title": "Principal/Senior Clinical Data Scientist",
+      "org": "Precisionmedicinegroup",
+      "role": "training",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-principal-senior-clinical-data-scientist-400100",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1795902918,
+      "tags": [
+        "Clinical Solutions"
+      ],
+      "summary": "&lt;p&gt;&lt;strong&gt;Position Summary:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;The Principal/Senior Clinical Scientist is responsible for leading the clinical science function across assigned &lt;strong&gt;Oncology, Rare Diseases, and/or Autoimmune&lt;/strong&gt; "
+    },
+    {
+      "id": "arbeitnow:insurance-risk-strategy-anywhere-in-france-438649",
+      "title": "Insurance Risk & Strategy",
+      "org": "Alan",
+      "role": "training",
+      "location": "Anywhere in France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/insurance-risk-strategy-anywhere-in-france-438649",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1795923803,
+      "tags": [
+        "Insurance"
+      ],
+      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe"
+    },
+    {
+      "id": "arbeitnow:remote-clinical-research-associate-ii-senior-clinical-research-associate-369028",
+      "title": "Clinical Research Associate II/ Senior Clinical Research Associate",
+      "org": "Precisionmedicinegroup",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/precisionmedicinegroup/remote-clinical-research-associate-ii-senior-clinical-research-associate-369028",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1795902918,
+      "tags": [
+        "Clinical Solutions"
+      ],
+      "summary": "&lt;p&gt;&nbsp;&lt;/p&gt; &lt;p&gt;Precision for Medicine is not your typical CRO.&nbsp; At Precision for Medicine we have brought together new technologies, expertise and operational scale to help the life sciences improve the speed, cost and success rate of "
     },
     {
       "id": "arbeitnow:developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-247663",
