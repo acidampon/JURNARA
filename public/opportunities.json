@@ -1,15 +1,79 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T20:40:03.787Z",
+  "updatedAt": "2026-11-30T08:39:22.126Z",
   "sourceCount": 2,
   "totalFetched": 316,
-  "relevantCount": 29,
+  "relevantCount": 27,
   "sources": [
     "Arbeitnow",
     "Remotive"
   ],
   "sourceErrors": [],
   "jobs": [
+    {
+      "id": "arbeitnow:senior-backend-engineer-london-164653",
+      "title": "Senior Backend Engineer",
+      "org": "Wheely",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/senior-backend-engineer-london-164653",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1795989326,
+      "tags": [
+        "Backend"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h3&gt;&lt;strong&gt;About Wheely&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;Wheely is redefining premium transportation across major cities in Europe, the US, and the Middle East. We blend cutting-edge technology with the craft of "
+    },
+    {
+      "id": "arbeitnow:backend-engineer-mid-senior-marketplace-london-107444",
+      "title": "Backend Engineer (Mid/Senior), Marketplace",
+      "org": "Wheely",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/backend-engineer-mid-senior-marketplace-london-107444",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1795989326,
+      "tags": [
+        "Backend"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h3&gt;&lt;strong&gt;About Wheely&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;Wheely is redefining premium transportation across major cities in Europe, the US, and the Middle East. We blend cutting-edge technology with the craft of "
+    },
+    {
+      "id": "arbeitnow:backend-engineer-mid-senior-maps-london-415168",
+      "title": "Backend Engineer (Mid/Senior), Maps",
+      "org": "Wheely",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/backend-engineer-mid-senior-maps-london-415168",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1795989326,
+      "tags": [
+        "Backend"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h3&gt;&lt;strong&gt;About Wheely&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;Wheely is redefining premium transportation across major cities in Europe, the US, and the Middle East. We blend cutting-edge technology with the craft of "
+    },
+    {
+      "id": "arbeitnow:backend-engineer-london-234169",
+      "title": "Backend Engineer",
+      "org": "Wheely",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wheely/backend-engineer-london-234169",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1795989326,
+      "tags": [
+        "Backend"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h3&gt;&lt;strong&gt;About Wheely&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;Wheely is redefining premium transportation across major cities in Europe, the US, and the Middle East. We blend cutting-edge technology with the craft of "
+    },
     {
       "id": "arbeitnow:project-security-officer-bordeaux-199297",
       "title": "Project Security Officer",
@@ -27,288 +91,158 @@
       "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Join us as a Project Security Officer, where you’ll be the primary security interface for the Nyx project, connecting Mission Operations with central security functions, engineering team"
     },
     {
-      "id": "arbeitnow:remote-senior-delivery-lead-dach-220954",
-      "title": "Senior Delivery Lead - DACH",
-      "org": "Camunda",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-delivery-lead-dach-220954",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795977613,
-      "tags": [
-        "Customer Success"
-      ],
-      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterpr"
-    },
-    {
-      "id": "arbeitnow:remote-enterprise-account-executive-iii-uae-403434",
-      "title": "Enterprise Account Executive III - UAE",
-      "org": "Camunda",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-uae-403434",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795977613,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterpr"
-    },
-    {
-      "id": "arbeitnow:senior-conversational-ai-engineer-gn-voice-chat-agents-berlin-218149",
-      "title": "Senior Conversational AI Engineer (gn) - Voice & Chat Agents",
-      "org": "Projekt 3T GmbH",
+      "id": "arbeitnow:praktikant-werkstudent-founders-associate-munchen-berlin-remote-8195",
+      "title": "Praktikant / Werkstudent Founder's Associate (m/w/d) – München / Berlin / Remote",
+      "org": "Walter360 GmbH",
       "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/projekt-3t-gmbh/senior-conversational-ai-engineer-gn-voice-chat-agents-berlin-218149",
+      "location": "München",
+      "url": "https://www.arbeitnow.com/jobs/companies/walter360-gmbh/praktikant-werkstudent-founders-associate-munchen-berlin-remote-8195",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1795973445,
+      "postedAt": 1795998010,
+      "tags": [
+        "Property",
+        "college coursework completed"
+      ],
+      "summary": "Hausverwaltung mit 360°-Anspruch. Und Raum für eigene Ideen. Wir bei Walter360 wollen Hausverwaltung richtig gut machen – für unsere Kunden und für uns selbst. Unser 360°-Anspruch bedeutet, Immobilien ganzheitlich zu betreuen, vorausschauend zu denken und prag"
+    },
+    {
+      "id": "arbeitnow:werkstudent-affiliate-marketing-partner-management-nidderau-345047",
+      "title": "Werkstudent Affiliate Marketing & Partner Management (m/w/d)",
+      "org": "Nature Heart NEM GmbH",
+      "role": "marketing",
+      "location": "Nidderau",
+      "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/werkstudent-affiliate-marketing-partner-management-nidderau-345047",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1795991450,
       "tags": [
         "Remote",
-        "Data Scientist"
+        "Online Marketing"
       ],
-      "summary": "100 % remote möglich Du willst KI-Agenten bauen, die echte Kundengespräche führen, am Telefon und im Chat, und zwar von dort aus, wo Du am besten arbeitest? Dann lies weiter. Für unseren Mandanten, einen der großen Finanzdienstleister in Deutschland, suchen wi"
+      "summary": "Werkstudent Affiliate Marketing & Partner Management (m/w/d) Werkstudententätigkeit · Teilzeit · Remote Gemeinsam für natürliche Gesundheit – von Herz zu Herz Bei Nature Heart glauben wir an die Kraft der Natur und daran, dass Qualität bei Nahrungsergänzung ke"
     },
     {
-      "id": "arbeitnow:vertriebsdirektor-senior-sales-manager-im-bereich-factoring-berlin-124740",
-      "title": "Vertriebsdirektor / Senior Sales Manager (w/m/d) im Bereich Factoring",
-      "org": "V-HEAL GmbH",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/v-heal-gmbh/vertriebsdirektor-senior-sales-manager-im-bereich-factoring-berlin-124740",
+      "id": "arbeitnow:influencer-marketing-manager-nidderau-398368",
+      "title": "Influencer Marketing Manager (m/w/d)",
+      "org": "Nature Heart NEM GmbH",
+      "role": "marketing",
+      "location": "Nidderau",
+      "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/influencer-marketing-manager-nidderau-398368",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1795969866,
+      "postedAt": 1795991446,
       "tags": [
         "Remote",
-        "Private Banking"
-      ],
-      "summary": "Für unseren Mandanten, ein seit 50 Jahren expandierendes, modernes und überregional tätiges Spezialkreditinstitut, suchen wir zum nächstmöglichen Zeitpunkt einen Vertriebsdirektor / Senior Sales Manager (w/m/d) im Bereich Factoring. Aufgaben Übernahme der Vert"
-    },
-    {
-      "id": "arbeitnow:supply-chain-co-founder-head-of-product-100-remote-duisburg-483901",
-      "title": "Supply Chain Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Duisburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/ewor/supply-chain-co-founder-head-of-product-100-remote-duisburg-483901",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795967734,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:space-tech-co-founder-head-of-product-100-remote-bremen-27231",
-      "title": "Space Tech Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Bremen",
-      "url": "https://www.arbeitnow.com/jobs/companies/ewor/space-tech-co-founder-head-of-product-100-remote-bremen-27231",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795967734,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:mobility-co-founder-head-of-product-100-remote-stuttgart-452692",
-      "title": "Mobility Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Stuttgart",
-      "url": "https://www.arbeitnow.com/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-stuttgart-452692",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795967734,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:chief-operating-officer-coo-berlin-78152",
-      "title": "Chief Operating Officer (COO) (m/w/d)",
-      "org": "Weiler Consult GmbH",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/weiler-consult-gmbh/chief-operating-officer-coo-berlin-78152",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795964468,
-      "tags": [
-        "Remote",
-        "Directors",
-        "Chief Executives"
-      ],
-      "summary": "Du führst das operative Geschäft einer spezialisierten BI-Beratung. Du schaffst klare Verantwortung im Team, planst Kapazitäten vorausschauend und sorgst dafür, dass aus guter Arbeit verlässliche Kundenergebnisse und profitable Projekte werden. Gemeinsam mit G"
-    },
-    {
-      "id": "arbeitnow:data-business-analyst-agrarberatung-berlin-241671",
-      "title": "Data & Business Analyst – Agrarberatung (m/w/d)",
-      "org": "Claudius Wurth Agrarberatung",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/claudius-wurth-agrarberatung/data-business-analyst-agrarberatung-berlin-241671",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795959055,
-      "tags": [
-        "Remote",
-        "Business Analyst"
-      ],
-      "summary": "Stellenbeschreibung Data & Business Analyst – Agrarberatung (m/w/d) Unternehmen: Claudius Wurth Agrarberatung GmbH Beschäftigungsumfang: Vollzeit oder Teilzeit Bereich: Unternehmensberatung, Controlling und Digitalisierung Wer wir sind Wir sind eine spezialisi"
-    },
-    {
-      "id": "arbeitnow:remote-ai-solution-architect-nurnberg-mittelfranken-435927",
-      "title": "AI Solution Architect (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795956692,
-      "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:remote-senior-oracle-data-engineer-karlsruhe-430239",
-      "title": "Senior Oracle Data Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-430239",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795956692,
-      "tags": [
-        "Customer Cluster Finance",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:remote-detection-security-automation-engineer-bonn-178409",
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795956692,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
-    },
-    {
-      "id": "arbeitnow:content-creatorin-werkstudentin-praktikum-hochzeit-social-media-hybrid-remote-hamburg-44810",
-      "title": "Content Creator:in (Werkstudent:in / Praktikum) – Hochzeit & Social Media, Hybrid/Remote",
-      "org": "Weddybird",
-      "role": "marketing",
-      "location": "Hamburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/weddybird/content-creatorin-werkstudentin-praktikum-hochzeit-social-media-hybrid-remote-hamburg-44810",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795953646,
-      "tags": [
         "Social Media Manager"
       ],
-      "summary": "Wer wir sind Weddybird begleitet Paare vom ersten „Wir heiraten!“ bis weit über den großen Tag hinaus. Hochzeitswebsite, Gästeliste, Save-the-Date, Fotogalerie: alles an einem Ort. Damit die Vorfreude wächst, nicht das Chaos. Weddybird ist ein kleines, inhaber"
+      "summary": "Influencer Marketing Manager (m/w/d) Unbefristet · Vollzeit · Remote Gemeinsam für natürliche Gesundheit – von Herz zu Herz Bei Nature Heart glauben wir an die Kraft der Natur und daran, dass Qualität bei Nahrungsergänzung keine Kompromisse zulässt. Nature Hea"
     },
     {
-      "id": "arbeitnow:remote-senior-data-scientist-476639",
-      "title": "Senior Data Scientist",
-      "org": "Duck Duck Go",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-data-scientist-476639",
+      "id": "arbeitnow:technical-product-owner-matrix-berlin-12108",
+      "title": "Technical Product Owner Matrix (m/f/d)",
+      "org": "Famedly GmbH",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/famedly-gmbh/technical-product-owner-matrix-berlin-12108",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1795945220,
-      "tags": [
-        "Data Science"
-      ],
-      "summary": "Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use o"
-    },
-    {
-      "id": "arbeitnow:remote-senior-product-engineer-ims-all-genders-berlin-209908",
-      "title": "Senior Product Engineer, IMS (all genders)",
-      "org": "Distribusion Technologies",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795933874,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "summary": "About us Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail, a"
-    },
-    {
-      "id": "arbeitnow:ai-agent-builder-intern-student-project-3-6-months-london-91002",
-      "title": "AI Agent Builder Intern (Student Project / 3- 6 Months)",
-      "org": "Transreport Limited",
-      "role": "marketing",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/transreport-limited/ai-agent-builder-intern-student-project-3-6-months-london-91002",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1795977051,
+      "postedAt": 1795991438,
       "tags": [
         "Remote",
-        "Data Scientist"
+        "Product Management"
       ],
-      "summary": "Location: London - hybrid Type: Full-time Internship / Student Project (3-6 months) Potential to extend into a longer-term contract Transreport is improving travel by helping transport operators deliver accessible journeys more reliably. Our platform connects "
+      "summary": "Famedly builds secure, open communication solutions for healthcare. Based on the Matrix protocol, we connect hospitals, medical practices, care providers and health insurers, including as a provider of the German TI-Messenger. Your role: As Technical Product O"
     },
     {
-      "id": "arbeitnow:sales-manager-retail-fashion-equity-based-london-194447",
-      "title": "Sales Manager Retail & Fashion (Equity Based)",
-      "org": "STREET",
+      "id": "arbeitnow:product-manager-healthcare-berlin-225972",
+      "title": "Product Manager Healthcare (m/w/d)",
+      "org": "Famedly GmbH",
       "role": "marketing",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/street/sales-manager-retail-fashion-equity-based-london-194447",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/famedly-gmbh/product-manager-healthcare-berlin-225972",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1795975246,
+      "postedAt": 1795991438,
       "tags": [
         "Remote",
-        "Business Development"
+        "Product Management"
       ],
-      "summary": "We’re building the future of retail with a cutting-edge on-demand marketplace app that connects retailers with local customers in real time. Our platform enables users to shop from nearby retailers and receive items at their doorstep instantly. We are looking "
+      "summary": "Famedly entwickelt sichere, offene Kommunikationslösungen für das Gesundheitswesen. Auf Basis des Matrix-Protokolls vernetzen wir Kliniken, Praxen, Pflegeeinrichtungen und Krankenkassen, unter anderem als Anbieter für den TI-Messenger. Wir arbeiten in einem re"
+    },
+    {
+      "id": "arbeitnow:abschlussarbeit-zur-wertstromanalyse-in-der-medienbranche-analysiere-die-medienbranche-von-morgen-peterborough-208365",
+      "title": "Abschlussarbeit zur Wertstromanalyse in der Medienbranche Analysiere die Medienbranche von morgen",
+      "org": "Qvest Group GmbH",
+      "role": "project",
+      "location": "Peterborough",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/qvest-group-gmbh/abschlussarbeit-zur-wertstromanalyse-in-der-medienbranche-analysiere-die-medienbranche-von-morgen-peterborough-208365",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1795991448,
+      "tags": [
+        "Remote",
+        "Business Consulting"
+      ],
+      "summary": "Du stehst kurz vor dem Abschluss deines Studiums und möchtest nicht nur Theorie, sondern echten Praxiseinblick in die Wertströme der Medienindustrie gewinnen? Als Studierende*r eines medienfokussierten Studiengangs bekommst du bei uns die Chance, genau das zu "
+    },
+    {
+      "id": "arbeitnow:api-advocate-chelmsford-24373",
+      "title": "API Advocate",
+      "org": "SchemeServe Limited",
+      "role": "support",
+      "location": "Chelmsford",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/schemeserve-limited/api-advocate-chelmsford-24373",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1795989643,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Team : Wunderwriting Focus : APIs, AI, Integrations & Customer Experience Salary : £30,000+ Fully Remote ABOUT THE ROLE We’re looking for someone who loves APIs, AI, vibe coding and, most importantly, people. As our API Advocate, you’ll be the friendly, enthus"
+    },
+    {
+      "id": "arbeitnow:telefonist-in-london-407102",
+      "title": "Telefonist/in",
+      "org": "St. Publius Corporate Services Limited",
+      "role": "support",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/st-publius-corporate-services-limited/telefonist-in-london-407102",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1795984255,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Ihre Aufgaben am Telefon Als Telefonist/in bei St. Publius Corporate Services Limited nehmen Sie eingehende Anrufe deutschsprachiger Mandanten entgegen und leiten diese gezielt weiter. Sie bearbeiten erste Anfragen zu unseren Gründungs- und Verwaltungsdienstle"
+    },
+    {
+      "id": "arbeitnow:3-freelance-researchers-london-4665",
+      "title": "3 Freelance Researchers",
+      "org": "PAVE Insight Ltd",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/pave-insight-ltd/3-freelance-researchers-london-4665",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1795978847,
+      "tags": [
+        "Remote",
+        "Market Research",
+        "Analysis"
+      ],
+      "summary": "PAVE Insight is a market intelligence firm focused on fleet telematics within the connected mobility industry. We provide data and insights on telematics providers and products, anchored to vehicle registration and vehicle parc data, so that product, strategy,"
     },
     {
       "id": "arbeitnow:space-tech-co-founder-head-of-product-100-remote-toulouse-421661",
@@ -343,37 +277,73 @@
       "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
     },
     {
-      "id": "arbeitnow:partner-beratung-crypto-fintech-remote-zug-6313",
-      "title": "PARTNER Beratung Crypto & FinTech, remote",
-      "org": "JayBee AG",
-      "role": "marketing",
-      "location": "Zug",
-      "url": "https://www.arbeitnow.ch/jobs/companies/jaybee-ag/partner-beratung-crypto-fintech-remote-zug-6313",
+      "id": "arbeitnow:remote-sap-r2r-functional-38-system-integration-lead-zurich-472521",
+      "title": "Remote SAP R2R Functional &#38; System Integration Lead",
+      "org": "PROSTAFF Schweiz GmbH",
+      "role": "project",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-sap-r2r-functional-38-system-integration-lead-zurich-472521",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1795973445,
+      "postedAt": 1795991449,
       "tags": [
-        "Compliance",
-        "Security"
+        "Remote",
+        "SAP/ERP Consulting",
+        "Development"
       ],
-      "summary": "Die einmalige Chance, Teil der FinTech-, DLT- & Krypto -Entwicklung zu werden. JayBee, ein führendes Unternehmen in diesem Bereich mit Spezialisierung auf Regulatory, Risk & Compliance, bietet eine Position als Partner an. Partner arbeiten selbständig und auf "
+      "summary": "For a complex SAP S/4HANA transformation, we are looking for an experienced Record-to-Report (R2R) Functional & System Integration Lead. You will lead the functional design and integration of Finance and Treasury processes, combining hands-on SAP configuration"
     },
     {
-      "id": "arbeitnow:logistics-co-founder-head-of-product-100-remote-rotterdam-484611",
-      "title": "Logistics Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Rotterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/ewor/logistics-co-founder-head-of-product-100-remote-rotterdam-484611",
+      "id": "arbeitnow:remote-fullstack-developer-java-react-deutsch-zurich-157767",
+      "title": "Remote Fullstack Developer (Java/ React) – Deutsch)",
+      "org": "PROSTAFF Schweiz GmbH",
+      "role": "project",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-fullstack-developer-java-react-deutsch-zurich-157767",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1795967734,
+      "postedAt": 1795989652,
       "tags": [
-        "EWOR"
+        "Remote",
+        "Software Development"
       ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+      "summary": "Für ein anspruchsvolles Projekt in einem modernen, technologiegetriebenen Umfeld suchen wir einen erfahrenen Senior Fullstack Developer mit Schwerpunkt Java Backend. Du arbeitest in einem internationalen, überwiegend remote organisierten Entwicklungsteam und b"
+    },
+    {
+      "id": "arbeitnow:remote-adobe-aem-forms-developer-deutsch-zurich-440705",
+      "title": "Remote Adobe AEM Forms Developer (Deutsch)",
+      "org": "PROSTAFF Schweiz GmbH",
+      "role": "project",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-adobe-aem-forms-developer-deutsch-zurich-440705",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1795989652,
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "summary": "Für unseren Kunden, ein führendes Unternehmen im Versicherungsumfeld, suchen wir einen erfahrenen Adobe AEM Forms Developer / Engineer zur Weiterentwicklung und Modernisierung einer geschäftskritischen eForms-Plattform. Im Mittelpunkt steht die Ablösung einer "
+    },
+    {
+      "id": "arbeitnow:talent-recruitment-internship-utrecht-158027",
+      "title": "Talent & Recruitment Internship",
+      "org": "SyncVR Medical B.V. / GmbH / ApS / Ltd.",
+      "role": "hr",
+      "location": "Utrecht",
+      "url": "https://www.arbeitnow.nl/jobs/companies/syncvr-medical-bv-gmbh-aps-ltd/talent-recruitment-internship-utrecht-158027",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1795982438,
+      "tags": [
+        "Remote",
+        "Recruitment and Selection"
+      ],
+      "summary": "We're looking for an ambitious Talent & Recruitment Intern to recruit the best possible people for our team! With SyncVR Medical it’s our mission to improve healthcare with Virtual/Augmented Reality. Do you want to help build the team that makes an impact on t"
     },
     {
       "id": "remotive:1680495",
