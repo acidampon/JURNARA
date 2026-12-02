@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T02:31:16.823Z",
+  "updatedAt": "2026-12-02T02:58:00.582Z",
   "sourceCount": 2,
-  "totalFetched": 315,
-  "relevantCount": 49,
+  "totalFetched": 316,
+  "relevantCount": 40,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,719 +11,579 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:data-scientist-credit-car-finance-london-381093",
-      "title": "Data Scientist (Credit) - Car Finance",
-      "org": "Marshmallow",
+      "id": "arbeitnow:site-reliability-engineer-i-london-324998",
+      "title": "Site Reliability Engineer I",
+      "org": "Axon",
+      "role": "training",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/axon/site-reliability-engineer-i-london-324998",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796172925,
+      "tags": [
+        "Axon EVG_R&D"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h4&gt;&lt;strong&gt;Join Axon and be a Force for Good.&lt;/strong&gt;&lt;/h4&gt; &lt;p&gt;At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our eco"
+    },
+    {
+      "id": "arbeitnow:senior-site-reliability-engineer-london-341480",
+      "title": "Senior Site Reliability Engineer",
+      "org": "Axon",
+      "role": "training",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/axon/senior-site-reliability-engineer-london-341480",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796172925,
+      "tags": [
+        "Axon EVG_R&D"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h4&gt;&lt;strong&gt;Join Axon and be a Force for Good.&lt;/strong&gt;&lt;/h4&gt; &lt;p&gt;At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our eco"
+    },
+    {
+      "id": "arbeitnow:software-engineer-internship-2027-start-london-161208",
+      "title": "Software Engineer Internship (2027 Start)",
+      "org": "Optiverus",
       "role": "marketing",
       "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/marshmallow/data-scientist-credit-car-finance-london-381093",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/software-engineer-internship-2027-start-london-161208",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796085620,
+      "postedAt": 1796151329,
       "tags": [
-        "Car Finance"
+        "Software"
       ],
-      "summary": "We started building Marshmallow in 2017. Since then, we’ve grown from 3 to 700+ people, gained unicorn status, raised ~£140M over three funding rounds, turned profitable, insured millions of drivers and lent millions in car loans. But we’re only just getting s"
+      "summary": "&lt;p data-renderer-start-pos=\"29\"&gt;&nbsp;&lt;/p&gt; &lt;p data-local-id=\"6618a4c09482\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\" data-pm-slice=\"1 1 []\"&gt;As a Software Engineering Intern,"
     },
     {
-      "id": "arbeitnow:founding-deployment-strategist-london-406413",
-      "title": "Founding Deployment Strategist",
-      "org": "True Talent Solutions Partners",
-      "role": "marketing",
+      "id": "arbeitnow:graduate-quantitative-researcher-2027-start-london-39609",
+      "title": "Graduate Quantitative Researcher (2027 Start)",
+      "org": "Optiverus",
+      "role": "training",
       "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-deployment-strategist-london-406413",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/graduate-quantitative-researcher-2027-start-london-39609",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796064015,
+      "postedAt": 1796151329,
       "tags": [
-        "Client Roles"
+        "Quantitative Research"
       ],
-      "summary": "About the Role A commercial insurance-focused AI company is hiring its first dedicated deployment strategist to bring AI workflow tools into broker firms. You will lead customer deployments from discovery through live use, and help establish the playbook and t"
+      "summary": "&lt;p&gt;If you enjoy using mathematics and code to investigate difficult questions, you could make a direct contribution to Optiver’s success in global markets. As a Graduate Quantitative Researcher, you’ll work across the full research process, from framing "
     },
     {
-      "id": "arbeitnow:founding-engineer-england-140583",
-      "title": "Founding Engineer",
-      "org": "True Talent Solutions Partners",
+      "id": "arbeitnow:storm-deputy-program-manager-bordeaux-387390",
+      "title": "Storm Deputy Program Manager",
+      "org": "The Exploration Company",
       "role": "project",
-      "location": "England",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-england-140583",
+      "location": "Bordeaux, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/storm-deputy-program-manager-bordeaux-387390",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796064015,
+      "postedAt": 1796128814,
       "tags": [
-        "Client Roles"
+        "Future Propulsion - Storm"
       ],
-      "summary": "About the Role Join an AI engineering team building tools for the commercial insurance industry. In this full-stack, client-facing role, you will deploy AI agents with insurance brokers and use what you learn in the field to improve the core platform. What You"
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Our teams design and operate advanced spacecraft, propulsion systems and associated ground infrastructure, working in close collaboration with European and international partners. As par"
     },
     {
-      "id": "arbeitnow:senior-software-engineer-comms-london-191445",
-      "title": "Senior Software Engineer - Comms",
-      "org": "Kraken",
-      "role": "project",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/senior-software-engineer-comms-london-191445",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796053215,
-      "tags": [
-        "Tech Development"
-      ],
-      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
-    },
-    {
-      "id": "arbeitnow:talent-acquisition-lead-paris-496301",
-      "title": "Talent Acquisition Lead",
-      "org": "Remanence",
-      "role": "training",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/remanence/talent-acquisition-lead-paris-496301",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796085622,
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Remanence is pioneering the next era of enterprise AI by building intelligent systems that learn continuously from real-world execution. We transform complex enterprise workflows and business context into dynamic, interactive environments where AI agents can s"
-    },
-    {
-      "id": "arbeitnow:chief-of-staff-paris-216764",
-      "title": "Chief of Staff",
-      "org": "Remanence",
-      "role": "training",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/remanence/chief-of-staff-paris-216764",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796085622,
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Remanence is pioneering the next era of enterprise AI by building intelligent systems that learn continuously from real-world execution. We transform complex enterprise workflows and business context into dynamic, interactive environments where AI agents can s"
-    },
-    {
-      "id": "arbeitnow:remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-402441",
-      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
-      "org": "Kevin Kehr",
-      "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-402441",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796085093,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching und einem klaren Weg i"
-    },
-    {
-      "id": "arbeitnow:praktikant-influencer-marketing-aachen-253286",
-      "title": "Praktikant Influencer Marketing (m/w/d)",
-      "org": "Tretmann",
-      "role": "marketing",
-      "location": "Aachen",
-      "url": "https://www.arbeitnow.com/jobs/companies/tretmann/praktikant-influencer-marketing-aachen-253286",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796070639,
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "summary": "Du studierst, arbeitest gern selbstständig und willst früh Verantwortung übernehmen? Dann baust du mit uns den Influencer-Kanal bei TRETMANN auf. ÜBER TRETMANN Wir sind TRETMANN, eine junge und schnell wachsende Marke für innovative Sportgeräte. Unsere Mission"
-    },
-    {
-      "id": "arbeitnow:founding-implementation-customer-success-manager-berlin-6637",
-      "title": "Founding Implementation & Customer Success Manager (m/f/d)",
-      "org": "Formbricks GmbH",
-      "role": "support",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/formbricks-gmbh/founding-implementation-customer-success-manager-berlin-6637",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796070638,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "summary": "Formbricks is the open-source Experience Management platform. Large enterprises are moving their experience programs from legacy XM platforms to Formbricks, and AI is changing what those programs can do. You'll run those rollouts from kickoff to go-live, make "
-    },
-    {
-      "id": "arbeitnow:founding-solutions-customer-success-engineer-berlin-88627",
-      "title": "Founding Solutions & Customer Success Engineer (m/f/d)",
-      "org": "Formbricks GmbH",
-      "role": "support",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/formbricks-gmbh/founding-solutions-customer-success-engineer-berlin-88627",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796070638,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "summary": "Formbricks is the open-source Experience Management platform. Large enterprises are moving their experience programs from legacy XM platforms to Formbricks, and AI is changing what those programs can do. You'll make those deployments succeed, help customers pu"
-    },
-    {
-      "id": "arbeitnow:international-sales-manager-phosphates-for-detergents-berlin-493325",
-      "title": "International Sales Manager m/f/d - Phosphates for Detergents",
-      "org": "GFIC",
+      "id": "arbeitnow:sales-team-lead-dach-remote-berlin-462999",
+      "title": "Sales Team Lead, DACH - Remote",
+      "org": "Andercore",
       "role": "marketing",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/gfic/international-sales-manager-phosphates-for-detergents-berlin-493325",
+      "url": "https://www.arbeitnow.com/jobs/companies/andercore/sales-team-lead-dach-remote-berlin-462999",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796068847,
+      "postedAt": 1796172011,
       "tags": [
-        "Remote",
         "Business Development"
       ],
-      "summary": "International Sales Manager - Detergents LOCATION: Germany | Home Office TERRITORY: Europe / International My client is a leading international producer of high-performance phosphates and speciality ingredients for the Food, Detergent and Flame Retardant indus"
+      "summary": "About Andercore Andercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end, on our own account, at the speed of compute - and we are becoming the supplier of record for the "
     },
     {
-      "id": "arbeitnow:international-sales-manager-phosphates-for-flame-retardants-berlin-340126",
-      "title": "International Sales Manager m/f/d - Phosphates for Flame Retardants",
-      "org": "GFIC",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/gfic/international-sales-manager-phosphates-for-flame-retardants-berlin-340126",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796067045,
-      "tags": [
-        "Remote",
-        "Business Development"
-      ],
-      "summary": "LOCATION Home Office based Germany Territory: Europe / International My client is a leading international producer of high-performance phosphates and speciality ingredients for the Food, Detergent and Flame Retardant industries. The Position My client is seeki"
-    },
-    {
-      "id": "arbeitnow:senior-google-ads-managerin-account-strategin-100-remote-berlin-439316",
-      "title": "Senior Google Ads Manager:in / Account Strateg:in (m/w/d), 100% Remote",
-      "org": "Beilmann Marketing GmbH",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/beilmann-marketing-gmbh/senior-google-ads-managerin-account-strategin-100-remote-berlin-439316",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796059861,
-      "tags": [
-        "Remote",
-        "Marketing and Communication"
-      ],
-      "summary": "Was macht Beilmann Marketing aus? Unser Ziel ist es nicht, die Größte Google & YouTube Ads Agentur zu werden, sondern die Beste! Wir sind bereits eine der führenden Agenturen in Europa mit einem glasklaren Fokus: Wir implementieren Google & YouTube Ads als Gro"
-    },
-    {
-      "id": "arbeitnow:senior-performance-marketing-manager-berlin-230856",
-      "title": "(Senior) Performance Marketing Manager (m/w/d)",
-      "org": "Headstart Collective GmbH",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/headstart-collective-gmbh/senior-performance-marketing-manager-berlin-230856",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796054463,
-      "tags": [
-        "Remote",
-        "Online Marketing"
-      ],
-      "summary": "Über Headstart Collective Headstart Collective ist eine junge, dynamische Agentur für digitales Performance Marketing. Unser Angebot reicht von Media Buying auf diversen Werbeplattformen bis hin zur Produktion von professionellen Werbevideos. Für unser Perform"
-    },
-    {
-      "id": "arbeitnow:remote-enterprise-account-executive-fsi-470133",
-      "title": "Enterprise Account Executive, FSI",
-      "org": "Anaplan",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/anaplan/remote-enterprise-account-executive-fsi-470133",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796054118,
-      "tags": [
-        "Field Sales"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;At Anaplan, we are a team of innovators focused on optimizing business decision-making through our leading AI-infused scenario planning and analysis platform so our customers can outpace their competition and the marke"
-    },
-    {
-      "id": "arbeitnow:remote-senior-data-scientist-research-eu-uk-berlin-495921",
-      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-      "org": "Makersite GmbH",
-      "role": "training",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-495921",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796052688,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "summary": "Senior Data Scientist - Research (m/f/x) Location: EU (Remote) Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empowe"
-    },
-    {
-      "id": "arbeitnow:remote-werkstudent-telefonvertrieb-b2c-outbound-follow-ups-berlin-358157",
-      "title": "Werkstudent Telefonvertrieb (m/w/d) | B2C Outbound, Follow-ups",
-      "org": "Lovebetter Gesellschaft für männliche Sexualität mbH",
-      "role": "hr",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/remote-werkstudent-telefonvertrieb-b2c-outbound-follow-ups-berlin-358157",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796052686,
-      "tags": [
-        "Vertrieb",
-        "Remote"
-      ],
-      "summary": "Hinter jedem Lead in unserem CRM steht ein Mann, der sich schon einmal getraut hat, über Erektionsprobleme oder vorzeitigen Samenerguss zu sprechen, und dann doch nicht den nächsten Schritt gegangen ist, oft weil es zeitlich gerade nicht gepasst hat. Bei Loveb"
-    },
-    {
-      "id": "arbeitnow:junior-creative-strategist-video-ads-fur-meta-berlin-495286",
-      "title": "Junior Creative Strategist - Video Ads für Meta (m/w/d)",
-      "org": "Valkental GmbH",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/valkental-gmbh/junior-creative-strategist-video-ads-fur-meta-berlin-495286",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796052675,
-      "tags": [
-        "Remote",
-        "Online Marketing"
-      ],
-      "summary": "Du siehst einer Ad nach drei Sekunden an, ob die Hook trägt. Valkental gibt rund 500.000 € im Monat auf Meta für Ads aus, in Peakwochen 150.000 € in einer einzigen Woche. Du siehst jeden Tag, was dein Skript davon zurückholt. Wir entwickeln seit 2020 Outdoorpr"
-    },
-    {
-      "id": "arbeitnow:strategischer-produktmanager-eigenmarken-produktentwicklung-sourcing-remote-berlin-154854",
-      "title": "Strategischer Produktmanager (m/w/d) Eigenmarken – Produktentwicklung & Sourcing (Remote)",
-      "org": "Updike eCom GmbH",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/updike-ecom-gmbh/strategischer-produktmanager-eigenmarken-produktentwicklung-sourcing-remote-berlin-154854",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796052675,
-      "tags": [
-        "Remote",
-        "Product Management"
-      ],
-      "summary": "Worum es geht Die Updike eCom GmbH ist seit 10 Jahren einer der führenden Anbieter auf den Online-Marktplätzen Europas. Als inhabergeführtes, finanziell unabhängiges Unternehmen verbinden wir kurze Wege mit eigener Infrastruktur: In Deutschland betreiben wir e"
-    },
-    {
-      "id": "arbeitnow:remote-account-executive-api-sales-germany-204210",
-      "title": "Account Executive - API Sales",
-      "org": "Modash",
-      "role": "marketing",
+      "id": "arbeitnow:remote-senior-frontend-developer-germany-74151",
+      "title": "Senior Frontend Developer",
+      "org": "Divio",
+      "role": "project",
       "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/modash/remote-account-executive-api-sales-germany-204210",
+      "url": "https://www.arbeitnow.com/jobs/companies/divio/remote-senior-frontend-developer-germany-74151",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796052011,
+      "postedAt": 1796149203,
       "tags": [
-        "Sales",
+        "Engineering",
         "Computer Software",
         "Remote"
       ],
-      "summary": "Hi! I'm Steph , Head of Growth for Data Products at Modash. Background & reason for hiring Companies use Modash data to build their own products: creator discovery tools, analytics, workflows and ideas we haven't thought of yet. More of them find us every mont"
+      "summary": "About Divio Divio is a remote-first company spread across Europe. Our core product is a multi-cloud Platform-as-a-Service (PaaS) for deploying and managing web applications, used by agencies, developers, and enterprises who want to move fast without DevOps ove"
     },
     {
-      "id": "arbeitnow:senior-social-media-managerin-berlin-400861",
-      "title": "Senior Social Media Manager:in (m/w/d)",
-      "org": "RealStudio GmbH",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/realstudio-gmbh/senior-social-media-managerin-berlin-400861",
+      "id": "arbeitnow:junior-influencer-manager-ai-native-e-commerce-remote-hamburg-36316",
+      "title": "Junior Influencer Manager (m/w/d) – AI-native | E-Commerce, Remote",
+      "org": "SKINBRO GmbH",
+      "role": "marketing",
+      "location": "Hamburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/skinbro-gmbh/junior-influencer-manager-ai-native-e-commerce-remote-hamburg-36316",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796050855,
+      "postedAt": 1796146263,
       "tags": [
         "Remote",
         "Social Media Manager"
       ],
-      "summary": "Du willst keine Reichweite. Du willst Videos, die viral gehen. Du weißt, warum ein Hook in den ersten zwei Sekunden entscheidet, baust Formate, die Leute nicht wegscrollen, und wirst unruhig, wenn ein Video \"nur okay\" läuft? Dann lies weiter. Wir sind RealStud"
+      "summary": "SKINBRO GmbH · Vollzeit · Remote Du hast noch nie eine Influencer-Kooperation verhandelt? Kein Problem. Das bringen wir dir bei. Was wir dir nicht beibringen können: die Lust, mit KI zu arbeiten. Die musst du mitbringen. Influencer ist bei uns kein Nebenprojek"
     },
     {
-      "id": "arbeitnow:performance-marketer-tiktok-meta-ads-berlin-229478",
-      "title": "Performance Marketer (m/w/d) – TikTok & Meta Ads",
-      "org": "RealStudio GmbH",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/realstudio-gmbh/performance-marketer-tiktok-meta-ads-berlin-229478",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796050855,
-      "tags": [
-        "Remote",
-        "Online Marketing"
-      ],
-      "summary": "Views pushen können viele. Umsatz bringen nur wenige. Du schaust morgens zuerst in den Werbeanzeigenmanager, weißt auswendig, welcher Angle gestern gewonnen hat, und kannst erklären, warum? Dann lies weiter. Wir sind RealStudio, Wachstums-Partner für über 100 "
-    },
-    {
-      "id": "arbeitnow:mitarbeiterin-fur-digitales-qualitatsmanagement-berlin-123727",
-      "title": "Mitarbeiter*in für digitales Qualitätsmanagement",
-      "org": "ID consulting",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/id-consulting/mitarbeiterin-fur-digitales-qualitatsmanagement-berlin-123727",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796050854,
-      "tags": [
-        "Remote",
-        "Quality Assurance",
-        "Inspection"
-      ],
-      "summary": "Mitarbeiter*in (m/w/d) für digitales Qualitätsmanagement | Home Office 18. November 2026 Bei ID consulting unterstützen wir Unternehmen bei digitalen Projekten. Für unser Team suchen wir eine Person, die uns im digitalen Qualitätsmanagement hilft. Die Stelle i"
-    },
-    {
-      "id": "arbeitnow:lead-quantum-applications-engineer-berlin-212272",
-      "title": "Lead Quantum Applications Engineer (m/f/d)",
-      "org": "RhymeQ Technologies GmbH",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-quantum-applications-engineer-berlin-212272",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796050854,
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "summary": "JOIN THE TEAM Lead Quantum Applications Engineer (m/f/d) Industry brings hard problems. You turn them into quantum programs that run on real hardware. Remote (Europe) · Full-time · Start Q1 2027 The mission There are about 1,000 proficient quantum programmers "
-    },
-    {
-      "id": "arbeitnow:werkstudent-e-commerce-operations-digital-projects-100-homeoffice-flexible-arbeitszeit-berlin-86258",
-      "title": "Werkstudent E-Commerce Operations & Digital Projects (m/w/d) 100 % Homeoffice, flexible Arbeitszeit",
-      "org": "Nutrition-Plus GmbH",
+      "id": "arbeitnow:head-of-performance-marketing-berlin-422181",
+      "title": "Head of (Performance) Marketing (w/m/x)",
+      "org": "Inspyr GmbH (drink&paint)",
       "role": "marketing",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/nutrition-plus-gmbh/werkstudent-e-commerce-operations-digital-projects-100-homeoffice-flexible-arbeitszeit-berlin-86258",
+      "url": "https://www.arbeitnow.com/jobs/companies/inspyr-gmbh-drinkpaint/head-of-performance-marketing-berlin-422181",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796050854,
+      "postedAt": 1796144451,
       "tags": [
         "Remote",
-        "Online Marketing"
+        "Marketing Manager"
       ],
-      "summary": "Über Nutrition-Plus GmbH Wir bei nutri+ glauben an eine Welt, in der Tiere respektiert werden und niemand zurückgelassen wird. Deshalb setzen wir uns nicht nur für hochwertige vegane Produkte ein, sondern unterstützen aktiv den Tier- und Umweltschutz. Du denks"
+      "summary": "Vertragsart: Vollzeit Start: ab sofort Als Head of (Performance) Marketing übernimmst du die Verantwortung für unsere gesamte Marketingstratgie. Du entwickelst klare Strukturen und Prozesse und sorgst dafür, dass aus guten Ideen messbare Ergebnisse werden. Für"
     },
     {
-      "id": "arbeitnow:unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-414857",
-      "title": "Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
-      "org": "IndieKidz GmbH",
+      "id": "arbeitnow:business-development-managerin-b2b-weiterbildung-ki-fur-unternehmen-berlin-228036",
+      "title": "Business Development Manager:in B2B (m/w/d) – Weiterbildung & KI für Unternehmen",
+      "org": "DataSmart Point GmbH",
       "role": "training",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-414857",
+      "url": "https://www.arbeitnow.com/jobs/companies/datasmart-point-gmbh/business-development-managerin-b2b-weiterbildung-ki-fur-unternehmen-berlin-228036",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796049052,
+      "postedAt": 1796142659,
+      "tags": [
+        "Remote",
+        "Business Development"
+      ],
+      "summary": "Du siehst überall Unternehmen, die mit KI und Daten noch nicht so richtig wissen, wohin? Und du hast Lust, daraus ein eigenes Geschäftsfeld zu machen? Dann suchen wir genau dich. Die DataSmart Point Academy ist ein AZAV-zertifizierter Weiterbildungsträger aus "
+    },
+    {
+      "id": "arbeitnow:projektmanagerin-kanzlei-digitalisierung-software-einfuhrung-berlin-190031",
+      "title": "Projektmanager:in Kanzlei-Digitalisierung & Software-Einführung (m/w/d)",
+      "org": "Pennylane SAS",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/pennylane-sas/projektmanagerin-kanzlei-digitalisierung-software-einfuhrung-berlin-190031",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796156263,
+      "tags": [
+        "Remote",
+        "Project Management"
+      ],
+      "summary": "Möchtest du das tägliche Leben von Millionen von Unternehmern in Deutschland (und bald in Europa) beeinflussen? Suchst du nach einem Arbeitsumfeld, das Vertrauen, Proaktivität und Autonomie schätzt? Stimmen unsere Company Values mit deiner Vision überein? Dann"
+    },
+    {
+      "id": "arbeitnow:test-engineer-all-genders-remote-germany-or-hungary-161152",
+      "title": "Test Engineer (all genders) - Remote Germany or Hungary",
+      "org": "Linro",
+      "role": "marketing",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/linro/test-engineer-all-genders-remote-germany-or-hungary-161152",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796139615,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "About Linro Linro is a Berlin-based cloud security company building a real-time, agentic cloud-security platform. Teams ship with AI. AI ships with Linro. Infrastructure changes constantly, and increasingly it's AI agents making the changes. Tools that scan sn"
+    },
+    {
+      "id": "arbeitnow:vertriebsprofi-suddeutschland-sowie-dach-region-berlin-260559",
+      "title": "Vertriebsprofi (m/w/d) Süddeutschland sowie DACH-Region",
+      "org": "Lehmann-UMT GmbH",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/lehmann-umt-gmbh/vertriebsprofi-suddeutschland-sowie-dach-region-berlin-260559",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796137242,
+      "tags": [
+        "Remote",
+        "Sales Engineer"
+      ],
+      "summary": "Sie verkaufen nicht einfach Produkte– Sie gewinnen Kunden und fühlen sich dort wohl, wo andere Herausforderungen sehen! Sie bauen lieber langfristige Kundenbeziehungen auf, als nur Angebote zu verschicken? Dann sollten wir uns kennenlernen! Wir, die LEHMANN-UM"
+    },
+    {
+      "id": "arbeitnow:lead-ai-engineer-remote-berlin-326051",
+      "title": "Lead AI Engineer (m/w/d) – Remote",
+      "org": "MAIA",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-remote-berlin-326051",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796135476,
       "tags": [
         "Remote",
         "Data Scientist"
       ],
-      "summary": "About Us We are building Occibo (occibo.com), an AI-powered SaaS app that helps children’s book creators go from raw manuscript to print-ready output fast. We are looking for a student intern (Unpaid mandatory Internship) who wants hands on work in image gener"
+      "summary": "Worum es geht MAIA ist eine KI-Plattform für Unternehmen. Mit MAIA durchsuchen Teams ihre internen Daten und verankern Agenten tief in ihren Prozessen. Wir begleiten Unternehmen dabei, KI nicht nur in einzelnen Abteilungen, sondern im ganzen Unternehmen einzus"
     },
     {
-      "id": "arbeitnow:remote-senior-paid-social-manager-berlin-292790",
-      "title": "Senior Paid Social Manager",
-      "org": "Spread Group",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/spread-group/remote-senior-paid-social-manager-berlin-292790",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796043090,
-      "tags": [
-        "Marketing",
-        "Remote"
-      ],
-      "summary": "Who We Are Spread Group is a renowned global provider of customized apparel and lifestyle products, distinguished by our commitment to made-to-order technology. Our core business model revolves around producing precisely what our customers desire, precisely wh"
-    },
-    {
-      "id": "arbeitnow:remote-partnerships-manager-london-120462",
-      "title": "Partnerships Manager (London)",
-      "org": "Allica Bank",
-      "role": "marketing",
-      "location": "Remote, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/remote-partnerships-manager-london-120462",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796064017,
-      "tags": [
-        "Distribution"
-      ],
-      "summary": "About Allica Bank Allica is the UK’s fastest growing company - and the fastest-growing financial technology (Fintech) firm ever. Our purpose is to help established SMEs, one of the last major underserved opportunities in Fintech. Established SMEs are the backb"
-    },
-    {
-      "id": "arbeitnow:remote-forward-deployed-engineer-emea-226294",
-      "title": "Forward Deployed Engineer - EMEA",
-      "org": "Redpanda Data",
+      "id": "arbeitnow:senior-product-engineer-ai-remote-berlin-387706",
+      "title": "(Senior) Product Engineer – AI (m/f/d) – Remote",
+      "org": "MAIA",
       "role": "training",
-      "location": "UK - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/redpanda-data/remote-forward-deployed-engineer-emea-226294",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-387706",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796064016,
+      "postedAt": 1796135476,
       "tags": [
-        "Customer Success"
+        "Remote",
+        "Software Development"
       ],
-      "summary": "Redpanda is the first runtime and control plane for agent-data interaction — a unified platform that combines streaming, SQL analytics, and intelligent connectivity with the governance layer enterprise AI agents need in production. Built on infrastructure alre"
+      "summary": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a technical level, this"
     },
     {
-      "id": "arbeitnow:remote-principal-data-platform-engineer-sc-cleared-15742",
-      "title": "Principal Data Platform Engineer - SC cleared",
-      "org": "Akersystems",
+      "id": "arbeitnow:senior-software-engineer-ai-remote-berlin-371385",
+      "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
+      "org": "MAIA",
       "role": "training",
-      "location": "Remote/Home Based",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-principal-data-platform-engineer-sc-cleared-15742",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-371385",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796054121,
+      "postedAt": 1796135475,
       "tags": [
-        "Delivery"
+        "Remote",
+        "Software Development"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations.&nbsp; We build and operate gro"
+      "summary": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a technical level, this"
     },
     {
-      "id": "arbeitnow:remote-lead-software-engineer-active-sc-413282",
-      "title": "Lead Software Engineer (Active SC)",
-      "org": "Akersystems",
+      "id": "arbeitnow:senior-ai-engineer-remote-berlin-356875",
+      "title": "(Senior) AI Engineer (m/f/d) – Remote",
+      "org": "MAIA",
       "role": "training",
-      "location": "Remote/Home Based",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-software-engineer-active-sc-413282",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-356875",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796054121,
+      "postedAt": 1796135475,
       "tags": [
-        "Delivery"
+        "Remote",
+        "Data Scientist"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations.&nbsp; We build and operate gro"
+      "summary": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a technical level, this"
     },
     {
-      "id": "arbeitnow:remote-lead-data-platform-engineer-sc-cleared-222720",
-      "title": "Lead Data Platform Engineer - SC cleared",
-      "org": "Akersystems",
-      "role": "training",
-      "location": "Remote/Home Based",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-platform-engineer-sc-cleared-222720",
+      "id": "arbeitnow:senior-backend-engineer-platform-reliability-berlin-285741",
+      "title": "Senior Backend Engineer – Platform & Reliability",
+      "org": "Maesn",
+      "role": "hr",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maesn/senior-backend-engineer-platform-reliability-berlin-285741",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796054121,
+      "postedAt": 1796131880,
       "tags": [
-        "Delivery"
+        "Remote",
+        "System and Network Administration"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations.&nbsp; We build and operate gro"
+      "summary": "About Maesn Want to join a growing European startup early and be part of an epic journey? At Maesn we build software for other software companies. We provide an integration platform that lets B2B software companies add integrations to their platforms in hours "
     },
     {
-      "id": "arbeitnow:remote-lead-data-engineer-active-sc-clearance-123902",
-      "title": "Lead Data Engineer (Active SC clearance)",
-      "org": "Akersystems",
-      "role": "training",
-      "location": "Remote/Home Based",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-123902",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796054121,
-      "tags": [
-        "Delivery"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations.&nbsp; We build and operate gro"
-    },
-    {
-      "id": "arbeitnow:remote-lead-data-engineer-active-sc-clearance-349191",
-      "title": "Lead Data Engineer (Active SC clearance)",
-      "org": "Akersystems",
-      "role": "training",
-      "location": "Remote/Home Based",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-349191",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796054121,
-      "tags": [
-        "Delivery"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations.&nbsp; We build and operate gro"
-    },
-    {
-      "id": "arbeitnow:remote-lead-data-engineer-active-sc-clearance-89815",
-      "title": "Lead Data Engineer (Active SC clearance)",
-      "org": "Akersystems",
-      "role": "training",
-      "location": "Remote/Home Based",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-89815",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796054121,
-      "tags": [
-        "Delivery"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations.&nbsp; We build and operate gro"
-    },
-    {
-      "id": "arbeitnow:remote-rtl-verification-engineer-grenoble-126940",
-      "title": "RTL Verification Engineer",
-      "org": "Vertical Compute",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-rtl-verification-engineer-grenoble-126940",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796052689,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "About Us : AI compute is hitting a hard physical wall, and memory bottlenecks are throttling the entire industry. Founded in October 2024 and backed by €57M in funding, Vertical Compute is solving this with proprietary Vertical Integrated Memory (VIM™) chiplet"
-    },
-    {
-      "id": "arbeitnow:remote-front-end-rtl-designer-soc-integration-grenoble-44855",
-      "title": "Front End RTL Designer / SoC integration",
-      "org": "Vertical Compute",
+      "id": "arbeitnow:junior-it-berater-daten-business-intelligence-berlin-174355",
+      "title": "Junior IT-Berater (m/w/d) – Daten & Business Intelligence",
+      "org": "wayunit GmbH",
       "role": "project",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-front-end-rtl-designer-soc-integration-grenoble-44855",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/wayunit-gmbh/junior-it-berater-daten-business-intelligence-berlin-174355",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796052689,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "About Us : AI compute is hitting a hard physical wall, and memory bottlenecks are throttling the entire industry. Founded in October 2024 and backed by €57M in funding, Vertical Compute is solving this with proprietary Vertical Integrated Memory (VIM™) chiplet"
-    },
-    {
-      "id": "arbeitnow:remote-responsable-commerciale-france-sales-representative-france-alfortville-95239",
-      "title": "Responsable commercial(e) France/ Sales Representative France",
-      "org": "tesa",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.fr/jobs/companies/tesa/remote-responsable-commerciale-france-sales-representative-france-alfortville-95239",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796043088,
-      "tags": [
-        "Sales & Marketing Consumer",
-        "Remote"
-      ],
-      "summary": "Recommander les produits, présenter les nouveaux lancements de produits, établir des offres de prix standard et accompagner les clients dans le choix des produits adaptés ainsi que des quantités appropriées. Présenter l’assortiment et veiller à ce que les réfé"
-    },
-    {
-      "id": "arbeitnow:software-engineer-in-test-zurich-81337",
-      "title": "Software Engineer in Test",
-      "org": "Previse Systems AG",
-      "role": "marketing",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/previse-systems-ag/software-engineer-in-test-zurich-81337",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796036453,
+      "postedAt": 1796131878,
       "tags": [
         "Remote",
-        "Quality Assurance",
-        "Inspection"
+        "Data Processing",
+        "Data Engineer"
       ],
-      "summary": "About Previse Systems Previse Systems founded in 2019, Previse Systems is an innovative software company transforming the world of Energy Trading and Risk Management (ETRM). Our cloud-native SaaS platform, Previse Coral, is built from scratch without legacy co"
+      "summary": "Du hast gerade dein Studium abgeschlossen, programmierst richtig gut und hast keine Lust, die nächsten zwei Jahre nur zuzuschauen? Dann lies weiter. 👇 👋 Über uns Wir sind die Wayunit GmbH aus Hamburg, ein junges Beratungsunternehmen mit einem klaren Anspruch"
     },
     {
-      "id": "arbeitnow:freelance-product-manager-ai-for-quality-regulatory-zurich-87414",
-      "title": "Freelance Product Manager – AI for Quality & Regulatory",
-      "org": "Acodis AG",
+      "id": "arbeitnow:werkstudent-content-marketing-berlin-187189",
+      "title": "Werkstudent Content Marketing (m/w/d)",
+      "org": "BrainersHub GmbH",
       "role": "marketing",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/acodis-ag/freelance-product-manager-ai-for-quality-regulatory-zurich-87414",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/brainershub-gmbh/werkstudent-content-marketing-berlin-187189",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796029252,
+      "postedAt": 1796130051,
       "tags": [
         "Remote",
-        "Product Management"
+        "Online Marketing"
       ],
-      "summary": "About Acodis Acodis is a Swiss software company based in Winterthur, providing AI-driven document processing for global Life Sciences companies. We help Quality and Regulatory teams move from document-centric to data-driven ways of working. The Mandate We are "
+      "summary": "Du studierst Marketing, Business oder einen verwandten Studiengang und willst endlich richtig loslegen? Du interessierst dich für Content Marketing, SEO und digitale Strategien und möchtest lernen, wie moderne Webseiten und Landingpages wirklich performen? Dan"
     },
     {
-      "id": "arbeitnow:remote-sap-r2r-functional-38-system-integration-lead-zurich-472521",
-      "title": "Remote SAP R2R Functional &#38; System Integration Lead",
-      "org": "PROSTAFF Schweiz GmbH",
+      "id": "arbeitnow:enterprise-account-executive-uk-united-kingdom-151275",
+      "title": "Enterprise Account Executive - UK",
+      "org": "Geordie AI",
+      "role": "marketing",
+      "location": "United Kingdom Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/geordie-ai/enterprise-account-executive-uk-united-kingdom-151275",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796172011,
+      "tags": [
+        "GTM"
+      ],
+      "summary": "Enterprise Account Executive - UK (London) Location: UK (London Remote) Type: Full-time Reports to: Josh Kriss, COO The Role Geordie helps enterprises adopt AI agents safely and see what those agents are actually worth. We were founded in April 2025, before ag"
+    },
+    {
+      "id": "arbeitnow:channel-account-manager-uk-united-kingdom-25773",
+      "title": "Channel Account Manager - UK",
+      "org": "Geordie AI",
+      "role": "marketing",
+      "location": "United Kingdom Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/geordie-ai/channel-account-manager-uk-united-kingdom-25773",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796172011,
+      "tags": [
+        "GTM"
+      ],
+      "summary": "Channel Account Manager (UK) Location: UK (London, Hybrid) Type: Full-time Reports to: Courtney Broadwell, VP Channel The Role Geordie is building the platform enterprises rely on to govern their AI agents safely, and partners are central to how we win. Our se"
+    },
+    {
+      "id": "arbeitnow:remote-principal-solutions-engineer-151750",
+      "title": "Principal Solutions Engineer",
+      "org": "Radiant",
       "role": "project",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-sap-r2r-functional-38-system-integration-lead-zurich-472521",
+      "location": "United Kingdom - Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/remote-principal-solutions-engineer-151750",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1795991449,
+      "postedAt": 1796172011,
       "tags": [
-        "Remote",
-        "SAP/ERP Consulting",
-        "Development"
+        "Customer Office"
       ],
-      "summary": "For a complex SAP S/4HANA transformation, we are looking for an experienced Record-to-Report (R2R) Functional & System Integration Lead. You will lead the functional design and integration of Finance and Treasury processes, combining hands-on SAP configuration"
+      "summary": "At a glance Team: Customer Office Reports to: VP Solutions Engineering Location: UK, open to European based candidates Work model: remote with regular traveling in the UK Contract: Permanent, full time Who we are Radiant is the first fully integrated AI infras"
     },
     {
-      "id": "arbeitnow:remote-solutions-engineer-networking-background-is-a-must-261619",
-      "title": "Solutions Engineer- Networking background is a must",
-      "org": "Sonicwall",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.nl/jobs/companies/sonicwall/remote-solutions-engineer-networking-background-is-a-must-261619",
+      "id": "arbeitnow:enterprise-account-executive-uk-london-293143",
+      "title": "Enterprise Account Executive - UK",
+      "org": "Ema",
+      "role": "marketing",
+      "location": "United Kingdom (Remote)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ema/enterprise-account-executive-uk-london-293143",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796086520,
+      "postedAt": 1796161213,
       "tags": [
         "Sales"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;span data-contrast=\"auto\"&gt;For more than 30 years, &lt;a href=\"https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fc212.net%2Fc%2Flink%2F%3Ft%3D0%26l%3Den%26o%3D4263951-1%26h%3D4126915226%26u%3Dhttp"
+      "summary": "About Ema Ema builds AI Employees for HR, IT and Finance. Our AI Employees take on the busy work across the employee experience, from recruiting, onboarding and benefits to IT support, invoice processing and payroll, so people can spend their time on work that"
     },
     {
-      "id": "arbeitnow:voice-talent-required-dutch-female-remote-rotterdam-464024",
-      "title": "Voice Talent Required - Dutch (female) - Remote",
-      "org": "LILT (Production)",
+      "id": "arbeitnow:remote-senior-data-analyst-fraud-48798",
+      "title": "Senior Data Analyst - Fraud",
+      "org": "Moniepoint",
       "role": "training",
-      "location": "Netherlands (Remote)",
-      "url": "https://www.arbeitnow.nl/jobs/companies/lilt-production/voice-talent-required-dutch-female-remote-rotterdam-464024",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/moniepoint/remote-senior-data-analyst-fraud-48798",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796085620,
+      "postedAt": 1796151335,
       "tags": [
-        "LiltLancer Community"
+        "Banking Operations"
       ],
-      "summary": "About The Opportunity We are looking for professional or semi-professional voice talents with a passion for language and technology for an exciting project. Voice characteristics: Female, \"mature\" (~35–55 years old), natural rather than polished/robotic — reta"
+      "summary": "&lt;p&gt;&nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Who We Are&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Moniepoint Inc. is Africa’s all-in-one financial platform, helping 20 million businesses and individuals access seamless payments, banking, credit, cross-border, and "
+    },
+    {
+      "id": "arbeitnow:remote-account-executive-emea-france-68731",
+      "title": "Account Executive EMEA",
+      "org": "Avomind",
+      "role": "training",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/avomind/remote-account-executive-emea-france-68731",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796145617,
+      "tags": [
+        "External - Commercial",
+        "Remote"
+      ],
+      "summary": "Our client is a rapidly expanding company creating a survey-based research platform built for private equity firms and consulting organizations. They combine their own survey technology with hands-on support from expert survey directors, helping clients run fa"
+    },
+    {
+      "id": "arbeitnow:remote-pipeline-account-executive-commercial-northwest-france-lille-463046",
+      "title": "Pipeline - Account Executive, Commercial, Northwest France (Lille)",
+      "org": "purestorage",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/purestorage/remote-pipeline-account-executive-commercial-northwest-france-lille-463046",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796118919,
+      "tags": [
+        "Sales"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans th"
+    },
+    {
+      "id": "arbeitnow:kundenberaterin-deutsch-franzosisch-50-homeoffice-zurich-21776",
+      "title": "Kundenberater:in - Deutsch / Französisch 50% (Homeoffice)",
+      "org": "ofri Internet GmbH",
+      "role": "support",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ofri-internet-gmbh/kundenberaterin-deutsch-franzosisch-50-homeoffice-zurich-21776",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796144451,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Bei Ofri haben wir uns zum Ziel gesetzt, die führende und meistgenutzte Online-Plattform der Schweiz zu sein, die Handwerker mit Kunden verbindet. Du hast eine Leidenschaft für Kundenservice, liebst den direkten Kontakt mit Kunden, verwandelst jede Beschwerde "
+    },
+    {
+      "id": "arbeitnow:remote-senior-sales-engineer-majors-uk-nordics-netherlands-418092",
+      "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
+      "org": "Datadog",
+      "role": "training",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.nl/jobs/companies/datadog/remote-senior-sales-engineer-majors-uk-nordics-netherlands-418092",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796172920,
+      "tags": [
+        "Enterprise Sales Engineering"
+      ],
+      "summary": "&lt;p&gt;As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high"
+    },
+    {
+      "id": "arbeitnow:remote-senior-partner-solutions-architect-pan-emea-gsi-269718",
+      "title": "Senior Partner Solutions Architect (Pan-EMEA GSI)",
+      "org": "Datadog",
+      "role": "training",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.nl/jobs/companies/datadog/remote-senior-partner-solutions-architect-pan-emea-gsi-269718",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796172920,
+      "tags": [
+        "Channels & Alliances"
+      ],
+      "summary": "&lt;p&gt;&lt;strong&gt;The Team:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;We are Datadog's in-house product experts. The technical solutions team enables Datadog's worldwide growth by educating potential clients and ensuring that existing customers are happy and succ"
+    },
+    {
+      "id": "arbeitnow:senior-ai-native-full-stack-developer-java-spring-boot-vuejs-i-remote-within-europe-groningen-192855",
+      "title": "Senior AI-Native Full-Stack Developer - Java (Spring Boot) + Vue.js I Remote within Europe",
+      "org": "Interactivated Solutions",
+      "role": "project",
+      "location": "Groningen",
+      "url": "https://www.arbeitnow.nl/jobs/companies/interactivated-solutions/senior-ai-native-full-stack-developer-java-spring-boot-vuejs-i-remote-within-europe-groningen-192855",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796169630,
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "summary": "We are looking for an experienced Senior Full-Stack Developer with strong Java, Spring Boot and Vue.js experience who already works AI-native and uses their own agentic development stack every day. At Interactivated, our developers work for big US clients acro"
+    },
+    {
+      "id": "arbeitnow:senior-ai-native-full-stack-developer-net-c-react-i-remote-within-europe-groningen-309844",
+      "title": "Senior AI-Native Full-Stack Developer - .NET (C#) + React I Remote within Europe",
+      "org": "Interactivated Solutions",
+      "role": "project",
+      "location": "Groningen",
+      "url": "https://www.arbeitnow.nl/jobs/companies/interactivated-solutions/senior-ai-native-full-stack-developer-net-c-react-i-remote-within-europe-groningen-309844",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796169629,
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "summary": "We are looking for a Senior Full-Stack Developer with strong C# / .NET and React experience who already works AI-native and uses their own agentic development stack every day. At Interactivated, our developers work for big US clients across various industries,"
+    },
+    {
+      "id": "arbeitnow:senior-ai-native-full-stack-developer-python-react-i-remote-within-europe-groningen-104733",
+      "title": "Senior AI-Native Full-Stack Developer - Python + React I Remote within Europe",
+      "org": "Interactivated Solutions",
+      "role": "project",
+      "location": "Groningen",
+      "url": "https://www.arbeitnow.nl/jobs/companies/interactivated-solutions/senior-ai-native-full-stack-developer-python-react-i-remote-within-europe-groningen-104733",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796169629,
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "summary": "We are looking for a Senior Full-Stack Developer with strong Python and React (TypeScript) experience who already works AI-native and uses their own agentic development stack every day. At Interactivated, our developers work for big US clients across various i"
+    },
+    {
+      "id": "remotive:2091165",
+      "title": "Full-Stack Developer",
+      "org": "Fluence International, Inc.",
+      "role": "training",
+      "location": "Worldwide",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "source": "Remotive",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": "2026-11-29T18:56:57",
+      "tags": [
+        "admin",
+        "api",
+        "AWS",
+        "backend",
+        "cloud",
+        "docker",
+        "frontend",
+        "fullstack",
+        "javascript",
+        "react",
+        "security",
+        "UI/UX"
+      ],
+      "summary": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our "
     },
     {
       "id": "remotive:1680495",
