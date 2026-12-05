@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:59:32.173Z",
+  "updatedAt": "2026-12-05T20:40:04.241Z",
   "sourceCount": 2,
-  "totalFetched": 316,
-  "relevantCount": 41,
+  "totalFetched": 315,
+  "relevantCount": 38,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,36 +11,116 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:senior-software-engineer-containers-120070",
-      "title": "Senior Software Engineer, Containers",
-      "org": "chainguard",
+      "id": "arbeitnow:senior-account-strategist-berlin-23589",
+      "title": "Senior Account Strategist",
+      "org": "Taktile",
       "role": "marketing",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.com/jobs/companies/chainguard/senior-software-engineer-containers-120070",
+      "location": "Berlin Office",
+      "url": "https://www.arbeitnow.com/jobs/companies/taktile/senior-account-strategist-berlin-23589",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796442917,
+      "postedAt": 1796496010,
       "tags": [
-        "R&D Engineering"
+        "Business Development"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster"
+      "summary": "About Taktile Taktile enables financial institutions to transform into AI-native organizations that are increasingly powered by agents. With our modular Agentic Decision Platform, customers combine AI agents, rules, relevant context and human oversight to safe"
     },
     {
-      "id": "arbeitnow:manufacturing-engineer-bordeaux-73299",
-      "title": "Manufacturing Engineer",
-      "org": "The Exploration Company",
+      "id": "arbeitnow:junior-account-strategist-berlin-288219",
+      "title": "Junior Account Strategist",
+      "org": "Taktile",
       "role": "training",
-      "location": "Bordeaux, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/manufacturing-engineer-bordeaux-73299",
+      "location": "Berlin Office",
+      "url": "https://www.arbeitnow.com/jobs/companies/taktile/junior-account-strategist-berlin-288219",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796431217,
+      "postedAt": 1796496010,
       "tags": [
-        "MAIT"
+        "Business Development"
       ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Manufacturing Engineer - Machining and Metal Forming Your role At The Exploration Company, you will develop manufacturing solutions for spacecraft hardware, covering machining, sheet met"
+      "summary": "About Taktile Taktile enables financial institutions to transform into AI-native organizations that are increasingly powered by agents. With our modular Agentic Decision Platform, customers combine AI agents, rules, relevant context and human oversight to safe"
+    },
+    {
+      "id": "arbeitnow:people-operations-advisor-london-437100",
+      "title": "People Operations Advisor",
+      "org": "Trainline",
+      "role": "hr",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/people-operations-advisor-london-437100",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796496013,
+      "tags": [
+        "People"
+      ],
+      "summary": "About us At Trainline, our purpose is to empower greener travel choices, connecting people and places. Trainline enables millions of travellers to find and book the best value tickets across carriers, fares, and journey options through our highly rated mobile "
+    },
+    {
+      "id": "arbeitnow:junior-account-strategist-london-11523",
+      "title": "Junior Account Strategist",
+      "org": "Taktile",
+      "role": "training",
+      "location": "London Office",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/taktile/junior-account-strategist-london-11523",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796496011,
+      "tags": [
+        "Business Development"
+      ],
+      "summary": "About Taktile Taktile enables financial institutions to transform into AI-native organizations that are increasingly powered by agents. With our modular Agentic Decision Platform, customers combine AI agents, rules, relevant context and human oversight to safe"
+    },
+    {
+      "id": "arbeitnow:senior-account-strategist-london-322315",
+      "title": "Senior Account Strategist",
+      "org": "Taktile",
+      "role": "marketing",
+      "location": "London Office",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/taktile/senior-account-strategist-london-322315",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796496011,
+      "tags": [
+        "Business Development"
+      ],
+      "summary": "About Taktile Taktile enables financial institutions to transform into AI-native organizations that are increasingly powered by agents. With our modular Agentic Decision Platform, customers combine AI agents, rules, relevant context and human oversight to safe"
+    },
+    {
+      "id": "arbeitnow:senior-cloud-engineer-bristol-45702",
+      "title": "Senior Cloud Engineer",
+      "org": "Graphcore",
+      "role": "hr",
+      "location": "Bristol",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-cloud-engineer-bristol-45702",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796486125,
+      "tags": [
+        "Cloud Platform"
+      ],
+      "summary": "&lt;p style=\"line-height: 1;\"&gt;&lt;span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\"&gt;&lt;strong&gt;About the job&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;p style=\"line-height: 1;\"&gt;&lt;span style=\"font-size: 12pt; font-family: he"
+    },
+    {
+      "id": "arbeitnow:principal-hardware-test-engineer-bristol-299793",
+      "title": "Principal Hardware Test Engineer",
+      "org": "Graphcore",
+      "role": "project",
+      "location": "Bristol",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-hardware-test-engineer-bristol-299793",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796486125,
+      "tags": [
+        "PTD"
+      ],
+      "summary": "&lt;p class=\"PDq2pG_selectionAnchorContainer\" data-start=\"135\" data-end=\"148\"&gt;&lt;strong&gt;About the job&lt;/strong&gt;&lt;/p&gt; &lt;p data-start=\"150\" data-end=\"237\"&gt;Define how Graphcore tests complex hardware before it reaches production and the fiel"
     },
     {
       "id": "arbeitnow:robotics-integration-engineer-zurich-133942",
@@ -107,20 +187,138 @@
       "summary": "About us Tebi is building a modern connected hospitality operating system that helps entrepreneurs run their business more intelligently and smoothly. In one seamless platform, Tebi embeds sales, reservations, kitchen, inventory, and payments (as well as all t"
     },
     {
-      "id": "arbeitnow:senior-applied-ml-engineer-kimchi-model-router-120020",
-      "title": "Senior Applied ML Engineer | Kimchi (Model Router)",
-      "org": "Kimchi",
+      "id": "arbeitnow:remote-senior-partner-manager-channels-central-emea-453665",
+      "title": "Senior Partner Manager - Channels (Central EMEA)",
+      "org": "Datadog",
       "role": "training",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.nl/jobs/companies/kimchi/senior-applied-ml-engineer-kimchi-model-router-120020",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-channels-central-emea-453665",
       "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796410522,
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796496927,
       "tags": [
-        "Technology"
+        "Channels & Alliances"
       ],
-      "summary": "&lt;h4&gt;Why Kimchi?&lt;/h4&gt; &lt;p&gt;Great models are raw ingredients. Kimchi is what happens when you ferment them with good engineering. We started inside CAST AI helping companies run LLMs on their own Kubernetes clusters; today we run our own coding h"
+      "summary": "&lt;p&gt;Our Channels &amp; Alliances Team’s charter builds and activates a strategic, differentiated and high-impact partner ecosystem for our best-of-breed multi-cloud monitoring product, one partner at a time. As a Senior&lt;strong&gt;&nbsp;&lt;/strong&gt;P"
+    },
+    {
+      "id": "arbeitnow:remote-us-tax-and-accounting-specialist-cpa-ea-part-time-129787",
+      "title": "US Tax and Accounting Specialist (CPA / EA), Part-time",
+      "org": "Ruby Labs",
+      "role": "training",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/ruby-labs/remote-us-tax-and-accounting-specialist-cpa-ea-part-time-129787",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796485219,
+      "tags": [
+        "Operations"
+      ],
+      "summary": "About us Ruby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-l"
+    },
+    {
+      "id": "arbeitnow:remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-146586",
+      "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "hr",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-146586",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796484678,
+      "tags": [
+        "Customer Cluster Justice",
+        "Remote"
+      ],
+      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
+    },
+    {
+      "id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-263342",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "training",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-263342",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796484678,
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
+    },
+    {
+      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796484678,
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
+    },
+    {
+      "id": "arbeitnow:remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-113468",
+      "title": "Senior Service Mesh Engineer – Linkerd & Multicluster (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-113468",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796484678,
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
+    },
+    {
+      "id": "arbeitnow:werkstudent-content-creation-offenburg-154161",
+      "title": "Werkstudent (m/w/d) Content Creation",
+      "org": "Claudius Wurth Agrarberatung",
+      "role": "marketing",
+      "location": "Offenburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/claudius-wurth-agrarberatung/werkstudent-content-creation-offenburg-154161",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796475659,
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "summary": "Als Werkstudent (m/w/d) im Bereich Content Creation bei Claudius Wurth Agrarberatung haben Sie die einzigartige Gelegenheit, Ihr Wissen und Ihre Kreativität in einem spezialisierten Beratungsunternehmen für die Landwirtschaft einzubringen. Unser Unternehmen, d"
+    },
+    {
+      "id": "arbeitnow:associate-project-finance-ipp-berlin-25583",
+      "title": "Associate Project Finance & IPP (m/w/d)",
+      "org": "Renergo GmbH",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/renergo-gmbh/associate-project-finance-ipp-berlin-25583",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796466662,
+      "tags": [
+        "Remote",
+        "Controlling"
+      ],
+      "summary": "Remote (Deutschland) Vollzeit, unbefristet Die Rolle in Kürze Als rechte Hand unseres VP IPP & Finance machst du aus unseren PV- und Batteriespeicherprojekten finanzierbare Investments. Du verantwortest unsere Finanzmodelle, bist Ansprechpartner:in für Banken,"
     },
     {
       "id": "arbeitnow:remote-head-of-urology-2267",
@@ -155,212 +353,23 @@
       "summary": "Unleash AI Innovators, Securely Software is being rewritten in real time. AI agents are starting to write more code than humans do, at a speed no security team has ever had to match, and that single shift is opening up the biggest opportunity our industry has "
     },
     {
-      "id": "arbeitnow:remote-senior-sales-executive-mwd-software-as-a-service-439182",
-      "title": "🔥Senior Sales Executive (m|w|d) Software as a Service",
-      "org": "ANGEHEUERT GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-sales-executive-mwd-software-as-a-service-439182",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796452295,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist"
-    },
-    {
-      "id": "arbeitnow:remote-saas-senior-sales-executive-firmenwagen-uncapped-bonus-impact-mwd-deutschlandweit-253714",
-      "title": "🔥 SaaS Senior Sales Executive | Firmenwagen, uncapped Bonus, Impact (m|w|d)",
-      "org": "ANGEHEUERT GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-saas-senior-sales-executive-firmenwagen-uncapped-bonus-impact-mwd-deutschlandweit-253714",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796452295,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist"
-    },
-    {
-      "id": "arbeitnow:senior-sales-executive-mwd-100-remote-de-saas-iot-proptech-leipzig-342757",
-      "title": "📈 Senior Sales Executive (m|w|d) 100 % Remote DE ⚡ SaaS, IoT & PropTech",
-      "org": "ANGEHEUERT GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-executive-mwd-100-remote-de-saas-iot-proptech-leipzig-342757",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796452295,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist"
-    },
-    {
-      "id": "arbeitnow:senior-sales-executive-mwd-100-remote-de-saas-iot-proptech-hamburg-331674",
-      "title": "📈 Senior Sales Executive (m|w|d) 100 % Remote DE ⚡ SaaS, IoT & PropTech",
-      "org": "ANGEHEUERT GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-executive-mwd-100-remote-de-saas-iot-proptech-hamburg-331674",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796452295,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist"
-    },
-    {
-      "id": "arbeitnow:senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-dusseldorf-279780",
-      "title": "🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT | 100 % Remote Deutschland",
-      "org": "ANGEHEUERT GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-dusseldorf-279780",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796452295,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist"
-    },
-    {
-      "id": "arbeitnow:sales-manager-im-aussendienst-100-remote-stuttgart-318231",
-      "title": "Sales Manager im Außendienst (m/w/d) 100% Remote",
-      "org": "MY Humancapital GmbH",
-      "role": "project",
-      "location": "Stuttgart",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sales-manager-im-aussendienst-100-remote-stuttgart-318231",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796448670,
-      "tags": [
-        "Sales Engineer"
-      ],
-      "summary": "Im Auftrag unseres Partnerunternehmens suchen wir Sie zum nächstmöglichen Zeitpunkt als „ Sales Manager (m/w/d) – Technischer Vertrieb “. Aufgaben Als Vertriebsmitarbeiter (m/w/d) im Außendienst betreuen und beraten Sie Kunden und Interessenten im technischen "
-    },
-    {
-      "id": "arbeitnow:remote-account-executive-commercial-east-germany-446792",
-      "title": "Account Executive, Commercial - East Germany",
-      "org": "purestorage",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/purestorage/remote-account-executive-commercial-east-germany-446792",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796442918,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans th"
-    },
-    {
-      "id": "arbeitnow:head-of-talent-munich-457258",
-      "title": "Head of Talent",
-      "org": "Constructor",
+      "id": "arbeitnow:remote-senior-medical-monitor-france-12654",
+      "title": "Senior Medical Monitor",
+      "org": "Excelya",
       "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/head-of-talent-munich-457258",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/excelya/remote-senior-medical-monitor-france-12654",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796442188,
+      "postedAt": 1796469612,
       "tags": [
-        "G&A"
+        "Other",
+        "Pharmaceuticals",
+        "Operations",
+        "Remote"
       ],
-      "summary": "About You We’re looking for a Head of Talent who thrives in fast paced, evolving environments. You know how to set a talent strategy, and you’re also comfortable rolling up your sleeves to take on open roles yourself. You’ve led and grown recruiting teams that"
-    },
-    {
-      "id": "arbeitnow:remote-senior-product-manager-payments-finion-pay-328576",
-      "title": "(Senior) Product Manager Payments – Finion Pay (m/f/d)",
-      "org": "Sport Alliance GmbH",
-      "role": "marketing",
-      "location": "Remote (Germany)",
-      "url": "https://www.arbeitnow.com/jobs/companies/sport-alliance-gmbh/remote-senior-product-manager-payments-finion-pay-328576",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796440048,
-      "tags": [
-        "R&D | Product"
-      ],
-      "summary": "The Sport Alliance Group digitizes the fitness industry around the world and is Europe's leading software company for gyms and health facilities. More than 10,000 sports facilities rely on our software, and payments run through almost everything it does, e.g. "
-    },
-    {
-      "id": "arbeitnow:remote-senior-solutions-architect-66434",
-      "title": "Senior Solutions Architect",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-senior-solutions-architect-66434",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796432121,
-      "tags": [
-        "SA"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-applied-data-scientist-agentic-ai-squad-60140",
-      "title": "Applied Data Scientist - Agentic AI Squad",
-      "org": "Nory",
-      "role": "marketing",
-      "location": "UK - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nory/remote-applied-data-scientist-agentic-ai-squad-60140",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796452813,
-      "tags": [
-        "Builders"
-      ],
-      "summary": "Let's fix hospitality, for good. Hospitality is tough - margins are thin, waste is high, and teams are stretched. But it doesn't have to be this hard. That's why we built Nory . Our CEO, Conor, knows the pain first-hand. After founding and scaling Mad Egg in I"
-    },
-    {
-      "id": "arbeitnow:remote-product-engineer-agentic-ai-squad-295447",
-      "title": "Product Engineer - Agentic AI Squad",
-      "org": "Nory",
-      "role": "marketing",
-      "location": "UK - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nory/remote-product-engineer-agentic-ai-squad-295447",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796452813,
-      "tags": [
-        "Builders"
-      ],
-      "summary": "Let's fix hospitality, for good. Hospitality is tough - margins are thin, waste is high, and teams are stretched. But it doesn't have to be this hard. That's why we built Nory . Our CEO, Conor, knows the pain first-hand. After founding and scaling Mad Egg in I"
-    },
-    {
-      "id": "arbeitnow:senior-director-power-markets-policy-london-352489",
-      "title": "Senior Director Power Markets & Policy",
-      "org": "Volta",
-      "role": "marketing",
-      "location": "United Kingdom - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/volta/senior-director-power-markets-policy-london-352489",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796452811,
-      "tags": [
-        "Power & Energy"
-      ],
-      "summary": "About Volta Volta is the category-defining, fully vertically integrated AI infrastructure platform – from capital to clusters to software, under a founder-led enterprise. Our mission is The Utility of Compute™: AI infrastructure as dependable and available as "
+      "summary": "Redefine Medical Affairs and Writing. Empower Innovation. Build with Audacity. Join Excelya as Our Next RA Star! At Excelya , we don’t just work—we Excelyate . Across 24 countries, 900+ passionate professionals are shaping the future of healthcare with one bol"
     },
     {
       "id": "arbeitnow:remote-account-executive-public-sector-defense-421294",
@@ -377,23 +386,6 @@
         "Sales"
       ],
       "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans th"
-    },
-    {
-      "id": "arbeitnow:remote-technical-support-engineer-l2-paris-343391",
-      "title": "Technical Support Engineer, L2",
-      "org": "Lemonway",
-      "role": "marketing",
-      "location": "Poste à distance",
-      "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-343391",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796430697,
-      "tags": [
-        "Operations",
-        "Remote"
-      ],
-      "summary": "Lemonway est un établissement de paiement européen qui accompagne des marketplaces, plateformes de financement participatif et e-commerçants dans la gestion de leurs paiements, wallets et parcours KYC. Au sein de l’équipe Customer Services, le support L2 prend"
     },
     {
       "id": "arbeitnow:remote-software-test-engineer-bern-58095",
@@ -545,23 +537,6 @@
       "summary": "At Duna, we see the company as the second product we're building and are continually working to create a transparent, ambitious culture. We want this to be the place where you do your best work. Our mission is to redefine identity for the global economy. We're"
     },
     {
-      "id": "arbeitnow:remote-senior-ux-ui-designer-rotterdam-345297",
-      "title": "Senior UX/UI Designer",
-      "org": "All Your BI",
-      "role": "project",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/remote-senior-ux-ui-designer-rotterdam-345297",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796409094,
-      "tags": [
-        "Products & Labs",
-        "Remote"
-      ],
-      "summary": "Maybe you call yourself a Product Designer, a UX/UI Designer, a “can-we-move-this-button-two-pixels-left” specialist… or maybe you just call yourself Sam. Whatever you call yourself: we're building terminal.exe for container terminals worldwide, and you'll hel"
-    },
-    {
       "id": "remotive:1749306",
       "title": "Freelance Copywriter",
       "org": "Coalition Technologies",
@@ -702,22 +677,6 @@
         "insurance"
       ],
       "summary": "Job Title: Patient Care Advocate Job Location: Remote About Us: We are a dedicated team focused on improving access to affordable prescription medications for patients. By partnering with insurance companies, healthcare providers, and pharmacies, we work to re"
-    },
-    {
-      "id": "remotive:1185979",
-      "title": "Freelance Writer",
-      "org": "IAPWE",
-      "role": "marketing",
-      "location": "Worldwide",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
-      "source": "Remotive",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": "2026-11-04T16:53:35",
-      "tags": [
-        "REST"
-      ],
-      "summary": "Our organization is seeking content writers to create articles and blog posts on a variety of topics. The rate of pay is $20 per 100 words (this comes out to approximately $100 per article or $50 per hour). Some topics you may be asked to write about include t"
     }
   ]
 }
