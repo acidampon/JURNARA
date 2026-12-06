@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T20:40:04.241Z",
+  "updatedAt": "2026-12-06T07:46:27.531Z",
   "sourceCount": 2,
   "totalFetched": 315,
-  "relevantCount": 38,
+  "relevantCount": 39,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,148 +11,100 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:senior-account-strategist-berlin-23589",
-      "title": "Senior Account Strategist",
-      "org": "Taktile",
+      "id": "arbeitnow:remote-software-engineer-treasury-21336",
+      "title": "Software Engineer, Treasury",
+      "org": "Lithic",
       "role": "marketing",
-      "location": "Berlin Office",
-      "url": "https://www.arbeitnow.com/jobs/companies/taktile/senior-account-strategist-berlin-23589",
+      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
+      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-software-engineer-treasury-21336",
       "source": "Arbeitnow",
-      "remote": false,
+      "remote": true,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796496010,
+      "postedAt": 1796507732,
       "tags": [
-        "Business Development"
+        "Engineering"
       ],
-      "summary": "About Taktile Taktile enables financial institutions to transform into AI-native organizations that are increasingly powered by agents. With our modular Agentic Decision Platform, customers combine AI agents, rules, relevant context and human oversight to safe"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.&lt;/p&gt; &lt;p&gt;Our infrastructure powers card programs for 100+ innovative clients"
     },
     {
-      "id": "arbeitnow:junior-account-strategist-berlin-288219",
-      "title": "Junior Account Strategist",
-      "org": "Taktile",
-      "role": "training",
-      "location": "Berlin Office",
-      "url": "https://www.arbeitnow.com/jobs/companies/taktile/junior-account-strategist-berlin-288219",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796496010,
-      "tags": [
-        "Business Development"
-      ],
-      "summary": "About Taktile Taktile enables financial institutions to transform into AI-native organizations that are increasingly powered by agents. With our modular Agentic Decision Platform, customers combine AI agents, rules, relevant context and human oversight to safe"
-    },
-    {
-      "id": "arbeitnow:people-operations-advisor-london-437100",
-      "title": "People Operations Advisor",
-      "org": "Trainline",
-      "role": "hr",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/people-operations-advisor-london-437100",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796496013,
-      "tags": [
-        "People"
-      ],
-      "summary": "About us At Trainline, our purpose is to empower greener travel choices, connecting people and places. Trainline enables millions of travellers to find and book the best value tickets across carriers, fares, and journey options through our highly rated mobile "
-    },
-    {
-      "id": "arbeitnow:junior-account-strategist-london-11523",
-      "title": "Junior Account Strategist",
-      "org": "Taktile",
-      "role": "training",
-      "location": "London Office",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/taktile/junior-account-strategist-london-11523",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796496011,
-      "tags": [
-        "Business Development"
-      ],
-      "summary": "About Taktile Taktile enables financial institutions to transform into AI-native organizations that are increasingly powered by agents. With our modular Agentic Decision Platform, customers combine AI agents, rules, relevant context and human oversight to safe"
-    },
-    {
-      "id": "arbeitnow:senior-account-strategist-london-322315",
-      "title": "Senior Account Strategist",
-      "org": "Taktile",
+      "id": "arbeitnow:remote-senior-software-engineer-product-platform-334160",
+      "title": "Senior Software Engineer, Product Platform",
+      "org": "Lithic",
       "role": "marketing",
-      "location": "London Office",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/taktile/senior-account-strategist-london-322315",
+      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
+      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-product-platform-334160",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796507732,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.&lt;/p&gt; &lt;p&gt;Our infrastructure powers card programs for 100+ innovative clients"
+    },
+    {
+      "id": "arbeitnow:mlops-engineer-moorgate-378732",
+      "title": "MLOps Engineer",
+      "org": "Checkatrade",
+      "role": "marketing",
+      "location": "Moorgate London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/mlops-engineer-moorgate-378732",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796496011,
+      "postedAt": 1796528577,
       "tags": [
-        "Business Development"
+        "Research & Development"
       ],
-      "summary": "About Taktile Taktile enables financial institutions to transform into AI-native organizations that are increasingly powered by agents. With our modular Agentic Decision Platform, customers combine AI agents, rules, relevant context and human oversight to safe"
+      "summary": "Powering Great Work We started as the place to find a trusted trade. Now, as we shape the future of home improvement, we're building the tech to transform that landscape for everyone - better products, smarter data, AI where it actually helps - so trades can s"
     },
     {
-      "id": "arbeitnow:senior-cloud-engineer-bristol-45702",
-      "title": "Senior Cloud Engineer",
-      "org": "Graphcore",
-      "role": "hr",
-      "location": "Bristol",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-cloud-engineer-bristol-45702",
+      "id": "arbeitnow:commercial-specialist-moorgate-324153",
+      "title": "Commercial Specialist",
+      "org": "Checkatrade",
+      "role": "marketing",
+      "location": "Moorgate London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/commercial-specialist-moorgate-324153",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796486125,
+      "postedAt": 1796528577,
       "tags": [
-        "Cloud Platform"
+        "Sales"
       ],
-      "summary": "&lt;p style=\"line-height: 1;\"&gt;&lt;span style=\"font-size: 12pt; font-family: helvetica, arial, sans-serif;\"&gt;&lt;strong&gt;About the job&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt; &lt;p style=\"line-height: 1;\"&gt;&lt;span style=\"font-size: 12pt; font-family: he"
+      "summary": "Powering Great Work We started as the place to find a trusted trade. Now, as we shape the future of home improvement, we're building the tech to transform that landscape for everyone - better products, smarter data, AI where it actually helps - so trades can s"
     },
     {
-      "id": "arbeitnow:principal-hardware-test-engineer-bristol-299793",
-      "title": "Principal Hardware Test Engineer",
-      "org": "Graphcore",
+      "id": "arbeitnow:senior-fullstack-engineer-368140",
+      "title": "Senior Fullstack Engineer",
+      "org": "Oagaviationworldwide",
+      "role": "training",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/oagaviationworldwide/senior-fullstack-engineer-368140",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796518523,
+      "tags": [
+        "Software Engineering"
+      ],
+      "summary": "&lt;p&gt;&lt;span style=\"color: rgb(241, 196, 15);\"&gt;&lt;strong&gt;&lt;span data-contrast=\"none\"&gt;&lt;span data-ccp-parastyle=\"Normal1\" data-ccp-parastyle-defn=\"{\"ObjectId\":\"547fecc1-069e-5015-b28b-451b56143813|1\",\"ClassId\":1073872969,\"Properties\":[4697754"
+    },
+    {
+      "id": "arbeitnow:software-engineer-agentic-systems-united-kingdom-158652",
+      "title": "Software Engineer, Agentic Systems",
+      "org": "True Talent Solutions Partners",
       "role": "project",
-      "location": "Bristol",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-hardware-test-engineer-bristol-299793",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/software-engineer-agentic-systems-united-kingdom-158652",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796486125,
+      "postedAt": 1796517613,
       "tags": [
-        "PTD"
+        "Client Roles"
       ],
-      "summary": "&lt;p class=\"PDq2pG_selectionAnchorContainer\" data-start=\"135\" data-end=\"148\"&gt;&lt;strong&gt;About the job&lt;/strong&gt;&lt;/p&gt; &lt;p data-start=\"150\" data-end=\"237\"&gt;Define how Graphcore tests complex hardware before it reaches production and the fiel"
-    },
-    {
-      "id": "arbeitnow:robotics-integration-engineer-zurich-133942",
-      "title": "Robotics Integration Engineer",
-      "org": "Enactintelligence",
-      "role": "project",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/enactintelligence/robotics-integration-engineer-zurich-133942",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796420428,
-      "tags": [
-        "Technical Staff"
-      ],
-      "summary": "About Enact The next defining technological breakthrough will be in the physical world. We stand at a historical inflection point: bringing general-purpose intelligence into robotics. At Enact we rethink the entire robotic tech stack from model architectures a"
-    },
-    {
-      "id": "arbeitnow:mechanical-engineer-zurich-1038",
-      "title": "Mechanical Engineer",
-      "org": "Enactintelligence",
-      "role": "project",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/enactintelligence/mechanical-engineer-zurich-1038",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796420428,
-      "tags": [
-        "Technical Staff"
-      ],
-      "summary": "About Enact The next defining technological breakthrough will be in the physical world. We stand at a historical inflection point: bringing general-purpose intelligence into robotics. At Enact we rethink the entire robotic tech stack from model architectures a"
+      "summary": "About the Role Join a new AI-focused software engineering team within R&D at a B2B enterprise SaaS company. You will build and validate systems that enable AI agents to contribute to the full software development lifecycle, helping establish production-ready p"
     },
     {
       "id": "arbeitnow:senior-product-designer-ai-team-amsterdam-294918",
@@ -187,170 +139,259 @@
       "summary": "About us Tebi is building a modern connected hospitality operating system that helps entrepreneurs run their business more intelligently and smoothly. In one seamless platform, Tebi embeds sales, reservations, kitchen, inventory, and payments (as well as all t"
     },
     {
-      "id": "arbeitnow:remote-senior-partner-manager-channels-central-emea-453665",
-      "title": "Senior Partner Manager - Channels (Central EMEA)",
-      "org": "Datadog",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-channels-central-emea-453665",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796496927,
-      "tags": [
-        "Channels & Alliances"
-      ],
-      "summary": "&lt;p&gt;Our Channels &amp; Alliances Team’s charter builds and activates a strategic, differentiated and high-impact partner ecosystem for our best-of-breed multi-cloud monitoring product, one partner at a time. As a Senior&lt;strong&gt;&nbsp;&lt;/strong&gt;P"
-    },
-    {
-      "id": "arbeitnow:remote-us-tax-and-accounting-specialist-cpa-ea-part-time-129787",
-      "title": "US Tax and Accounting Specialist (CPA / EA), Part-time",
-      "org": "Ruby Labs",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/ruby-labs/remote-us-tax-and-accounting-specialist-cpa-ea-part-time-129787",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796485219,
-      "tags": [
-        "Operations"
-      ],
-      "summary": "About us Ruby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-l"
-    },
-    {
-      "id": "arbeitnow:remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-146586",
-      "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "hr",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-146586",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796484678,
-      "tags": [
-        "Customer Cluster Justice",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-263342",
-      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-263342",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796484678,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
-    },
-    {
-      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150",
-      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796484678,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
-    },
-    {
-      "id": "arbeitnow:remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-113468",
-      "title": "Senior Service Mesh Engineer – Linkerd & Multicluster (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-113468",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796484678,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
-    },
-    {
-      "id": "arbeitnow:werkstudent-content-creation-offenburg-154161",
-      "title": "Werkstudent (m/w/d) Content Creation",
-      "org": "Claudius Wurth Agrarberatung",
+      "id": "arbeitnow:seo-manager-berlin-171244",
+      "title": "SEO Manager (m/f/d)",
+      "org": "We Love X GmbH",
       "role": "marketing",
-      "location": "Offenburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/claudius-wurth-agrarberatung/werkstudent-content-creation-offenburg-154161",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796475659,
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "summary": "Als Werkstudent (m/w/d) im Bereich Content Creation bei Claudius Wurth Agrarberatung haben Sie die einzigartige Gelegenheit, Ihr Wissen und Ihre Kreativität in einem spezialisierten Beratungsunternehmen für die Landwirtschaft einzubringen. Unser Unternehmen, d"
-    },
-    {
-      "id": "arbeitnow:associate-project-finance-ipp-berlin-25583",
-      "title": "Associate Project Finance & IPP (m/w/d)",
-      "org": "Renergo GmbH",
-      "role": "project",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/renergo-gmbh/associate-project-finance-ipp-berlin-25583",
+      "url": "https://www.arbeitnow.com/jobs/companies/we-love-x-gmbh/seo-manager-berlin-171244",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796466662,
+      "postedAt": 1796531473,
       "tags": [
         "Remote",
-        "Controlling"
+        "Online Marketing"
       ],
-      "summary": "Remote (Deutschland) Vollzeit, unbefristet Die Rolle in Kürze Als rechte Hand unseres VP IPP & Finance machst du aus unseren PV- und Batteriespeicherprojekten finanzierbare Investments. Du verantwortest unsere Finanzmodelle, bist Ansprechpartner:in für Banken,"
+      "summary": "Über die Rolle Wir suchen einen SEO Manager, der unser Affiliate-Portfolio operativ vorantreibt und gezielt weiterentwickelt. Du arbeitest direkt mit einigen der größten Publishern der Welt zusammen, und deine Arbeit wird sich schnell in den Zahlen zeigen. Dei"
     },
     {
-      "id": "arbeitnow:remote-head-of-urology-2267",
-      "title": "Head of Urology",
-      "org": "Engagedmd",
+      "id": "arbeitnow:seo-manager-berlin-474258",
+      "title": "SEO Manager (m/f/d)",
+      "org": "We Love X GmbH",
       "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/engagedmd/remote-head-of-urology-2267",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/we-love-x-gmbh/seo-manager-berlin-474258",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796452812,
+      "postedAt": 1796531465,
       "tags": [
-        "Market Expansion"
+        "Remote",
+        "Online Marketing"
       ],
-      "summary": "We’re EngagedMD, a Patient Journey Management solution for specialty care that helps practices improve patient experience, reduce administrative burden, and convert more patients to care, faster. We’re looking for a driven leader with a proven track record of "
+      "summary": "About the Job We're looking for an SEO Manager to get hands-on with our affiliate portfolio and grow it. You'll work directly with some of the biggest publishers in the world, and your work will show up in the numbers — fast. You'll work across two areas: driv"
     },
     {
-      "id": "arbeitnow:account-director-dach-berlin-446377",
-      "title": "Account Director (DACH)",
-      "org": "Snyk",
+      "id": "arbeitnow:didnt-find-a-suitable-position-show-us-what-youve-got-with-an-unsolicited-application-berlin-141301",
+      "title": "Didn't find a suitable position? – Show Us What You’ve Got with an Unsolicited Application!",
+      "org": "Amperecloud GmbH",
       "role": "marketing",
-      "location": "Germany - Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/snyk/account-director-dach-berlin-446377",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/didnt-find-a-suitable-position-show-us-what-youve-got-with-an-unsolicited-application-berlin-141301",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796452812,
+      "postedAt": 1796531462,
       "tags": [
-        "GTM"
+        "Remote",
+        "IT"
       ],
-      "summary": "Unleash AI Innovators, Securely Software is being rewritten in real time. AI agents are starting to write more code than humans do, at a speed no security team has ever had to match, and that single shift is opening up the biggest opportunity our industry has "
+      "summary": "Job Description Are you ready to be part of an innovative team driving the clean energy transition? At Amperecloud, we are building the platform for automated production, trading and consumption across all forms and market players in renewable energy. As a Mar"
+    },
+    {
+      "id": "arbeitnow:client-success-manager-100-remote-hanover-176729",
+      "title": "Client Success Manager - 100% Remote (m/w/d)",
+      "org": "Digistore24",
+      "role": "marketing",
+      "location": "Hanover",
+      "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-176729",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796531461,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Jobbeschreibung EINSTIEGSGEHALT: 40.000–55.000 € BRUTTO-JAHRESGEHALT (ABHÄNGIG VON BERUFSERFAHRUNG UND QUALIFIKATION) Du bist erfahren in der Kundenbetreuung und hast es drauf, langfristige Beziehungen aufzubauen? Du kannst dich in technische Probleme deiner K"
+    },
+    {
+      "id": "arbeitnow:initiativbewerbung-berlin-208856",
+      "title": "Initiativbewerbung",
+      "org": "Leafworks GmbH",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/leafworks-gmbh/initiativbewerbung-berlin-208856",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796531460,
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "summary": "WER WIR SIND Wir sind ein junges, schnell wachsendes IT-Consulting Unternehmen. Für unsere Kunden sind wir Problemlöser in den Bereichen Customer Service, CRM und BI. Dies erreichen wir mit viel Kreativität, Transparenz und Ehrgeiz, was uns bei Kunden von Star"
+    },
+    {
+      "id": "arbeitnow:it-consultant-berlin-414919",
+      "title": "IT-Consultant (m/w/d)",
+      "org": "Leafworks GmbH",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/leafworks-gmbh/it-consultant-berlin-414919",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796531460,
+      "tags": [
+        "Remote",
+        "Consulting",
+        "Engineering"
+      ],
+      "summary": "WER WIR SIND Wir sind ein junges, schnell wachsendes IT-Consulting-Unternehmen. Für unsere Kunden sind wir Problemlöser in den Bereichen Customer Service, CRM und BI. Dies erreichen wir mit viel Kreativität, Transparenz und Ehrgeiz, was uns bei Kunden von Star"
+    },
+    {
+      "id": "arbeitnow:uk-nominee-director-remote-compliance-support-role-chalkhouse-green-390882",
+      "title": "UK Nominee Director (Remote, Compliance Support Role)",
+      "org": "Emplyfy",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/uk-nominee-director-remote-compliance-support-role-chalkhouse-green-390882",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796529098,
+      "tags": [
+        "Nominee Director",
+        "Remote"
+      ],
+      "summary": "An opportunity is available for a UK resident to act as a Nominee Director in support of corporate compliance requirements. This is a non-management position that does not involve operational decision-making or day-to-day business activities. The expected work"
+    },
+    {
+      "id": "arbeitnow:uk-nominee-director-part-time-remote-chalkhouse-green-220173",
+      "title": "UK Nominee Director (Part-Time, Remote)",
+      "org": "Emplyfy",
+      "role": "marketing",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/uk-nominee-director-part-time-remote-chalkhouse-green-220173",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796529098,
+      "tags": [
+        "Nominee Director",
+        "Remote"
+      ],
+      "summary": "We are seeking a reliable UK-based individual to serve as a Nominee Director to support company compliance requirements. This is a non-executive, non-operational position with minimal time commitment. The initial onboarding may require approximately 1-2 hours "
+    },
+    {
+      "id": "arbeitnow:remote-uk-nominee-director-chalkhouse-green-247318",
+      "title": "UK Nominee Director",
+      "org": "Emplyfy",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-uk-nominee-director-chalkhouse-green-247318",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796529098,
+      "tags": [
+        "Nominee Director",
+        "Remote"
+      ],
+      "summary": "About the Role: We are looking for a UK Nominee Director to support ongoing corporate compliance. This is a part-time, non-operational position with minimal involvement. The initial setup may require 1–2 hours in the first month, followed by occasional light t"
+    },
+    {
+      "id": "arbeitnow:remote-part-time-uk-nominee-director-needed-chalkhouse-green-85397",
+      "title": "Part-Time UK Nominee Director Needed",
+      "org": "Emplyfy",
+      "role": "hr",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-part-time-uk-nominee-director-needed-chalkhouse-green-85397",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796529098,
+      "tags": [
+        "Nominee Director",
+        "Remote"
+      ],
+      "summary": "We are looking for a UK resident to act as a Nominee Director for corporate compliance purposes. This role is entirely remote and requires very little time. The first month may involve around 1-2 hours to help complete initial setup and banking documentation. "
+    },
+    {
+      "id": "arbeitnow:flexible-remote-opportunity-uk-nominee-director-chalkhouse-green-63442",
+      "title": "Flexible Remote Opportunity: UK Nominee Director",
+      "org": "Emplyfy",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/flexible-remote-opportunity-uk-nominee-director-chalkhouse-green-63442",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796529098,
+      "tags": [
+        "Nominee Director",
+        "Remote"
+      ],
+      "summary": "Looking for a flexible role with minimal time commitment? We are seeking a UK-based Nominee Director to support a company's corporate compliance requirements. This is not an operational management position and does not involve day-to-day business activities. T"
+    },
+    {
+      "id": "arbeitnow:remote-uk-nominee-director-easy-part-time-opportunity-chalkhouse-green-236974",
+      "title": "Remote UK Nominee Director | Easy Part-Time Opportunity",
+      "org": "Emplyfy",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-uk-nominee-director-easy-part-time-opportunity-chalkhouse-green-236974",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796529098,
+      "tags": [
+        "Nominee Director",
+        "Remote"
+      ],
+      "summary": "We're looking for a UK resident to join us as a Nominee Director in a simple, low-commitment remote role. This position is ideal for someone who wants a small additional monthly income without the demands of regular work. The initial setup usually takes around"
+    },
+    {
+      "id": "arbeitnow:remote-uk-resident-required-for-nominee-director-position-chalkhouse-green-211305",
+      "title": "UK Resident Required for Nominee Director Position",
+      "org": "Emplyfy",
+      "role": "hr",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-uk-resident-required-for-nominee-director-position-chalkhouse-green-211305",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796529098,
+      "tags": [
+        "Nominee Director",
+        "Remote"
+      ],
+      "summary": "Earn a Monthly Retainer for Minimal Ongoing Involvement We are looking for a UK-based individual to act as a Nominee Director for an established company. This role is primarily administrative and compliance-focused, with very little time required once initial "
+    },
+    {
+      "id": "arbeitnow:remote-non-operational-nominee-director-chalkhouse-green-212767",
+      "title": "Remote Non-Operational Nominee Director",
+      "org": "Emplyfy",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-non-operational-nominee-director-chalkhouse-green-212767",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796529098,
+      "tags": [
+        "Nominee Director",
+        "Remote"
+      ],
+      "summary": "We are seeking a UK-based Nominee Director to support corporate compliance requirements. This is a remote, non-operational position and does not involve the day-to-day management or running of the business. The role requires very little time commitment. Initia"
+    },
+    {
+      "id": "arbeitnow:remote-partnerships-manager-north-west-264685",
+      "title": "Partnerships Manager (North West)",
+      "org": "Allica Bank",
+      "role": "marketing",
+      "location": "Remote, UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/remote-partnerships-manager-north-west-264685",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796528577,
+      "tags": [
+        "Distribution"
+      ],
+      "summary": "About Allica Bank Allica is the UK’s fastest growing company - and the fastest-growing financial technology (Fintech) firm ever. Our purpose is to help established SMEs, one of the last major underserved opportunities in Fintech. Established SMEs are the backb"
     },
     {
       "id": "arbeitnow:remote-senior-medical-monitor-france-12654",
@@ -519,22 +560,6 @@
         "Remote"
       ],
       "summary": "About Huzzle At Huzzle, we connect exceptional talent with top opportunities at leading companies across the UK, US, Canada, Europe, and Australia. Our clients include fast-growing startups, digital agencies, SaaS companies, and tech-enabled businesses across "
-    },
-    {
-      "id": "arbeitnow:remote-content-writer-37635",
-      "title": "Content Writer",
-      "org": "Duna",
-      "role": "marketing",
-      "location": "Remote (Europe)",
-      "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-content-writer-37635",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796420429,
-      "tags": [
-        "Growth"
-      ],
-      "summary": "At Duna, we see the company as the second product we're building and are continually working to create a transparent, ambitious culture. We want this to be the place where you do your best work. Our mission is to redefine identity for the global economy. We're"
     },
     {
       "id": "remotive:1749306",
