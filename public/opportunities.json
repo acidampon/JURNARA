@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:46:27.531Z",
+  "updatedAt": "2026-12-06T20:41:12.587Z",
   "sourceCount": 2,
-  "totalFetched": 315,
-  "relevantCount": 39,
+  "totalFetched": 314,
+  "relevantCount": 28,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -43,68 +43,132 @@
       "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.&lt;/p&gt; &lt;p&gt;Our infrastructure powers card programs for 100+ innovative clients"
     },
     {
-      "id": "arbeitnow:mlops-engineer-moorgate-378732",
-      "title": "MLOps Engineer",
-      "org": "Checkatrade",
-      "role": "marketing",
-      "location": "Moorgate London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/mlops-engineer-moorgate-378732",
+      "id": "arbeitnow:gnc-senior-engineer-lander-munich-191543",
+      "title": "GNC Senior Engineer-Lander",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/gnc-senior-engineer-lander-munich-191543",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796528577,
+      "postedAt": 1796582424,
       "tags": [
-        "Research & Development"
+        "US & Future Programs"
       ],
-      "summary": "Powering Great Work We started as the place to find a trusted trade. Now, as we shape the future of home improvement, we're building the tech to transform that landscape for everyone - better products, smarter data, AI where it actually helps - so trades can s"
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We want you as a talented Senior Guidance Navigation & Control Engineer to contribute to our lander GNC design in the frame of our future systems. You will work on all aspects of the GNC"
     },
     {
-      "id": "arbeitnow:commercial-specialist-moorgate-324153",
-      "title": "Commercial Specialist",
-      "org": "Checkatrade",
-      "role": "marketing",
-      "location": "Moorgate London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/commercial-specialist-moorgate-324153",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796528577,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "Powering Great Work We started as the place to find a trusted trade. Now, as we shape the future of home improvement, we're building the tech to transform that landscape for everyone - better products, smarter data, AI where it actually helps - so trades can s"
-    },
-    {
-      "id": "arbeitnow:senior-fullstack-engineer-368140",
-      "title": "Senior Fullstack Engineer",
-      "org": "Oagaviationworldwide",
+      "id": "arbeitnow:senior-ml-engineer-kimchi-inference-stack-optimization-475206",
+      "title": "Senior ML Engineer | Kimchi (Inference Stack Optimization)",
+      "org": "Kimchi",
       "role": "training",
       "location": "Location not specified",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/oagaviationworldwide/senior-fullstack-engineer-368140",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-475206",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796518523,
+      "postedAt": 1796572524,
       "tags": [
-        "Software Engineering"
+        "Technology"
       ],
-      "summary": "&lt;p&gt;&lt;span style=\"color: rgb(241, 196, 15);\"&gt;&lt;strong&gt;&lt;span data-contrast=\"none\"&gt;&lt;span data-ccp-parastyle=\"Normal1\" data-ccp-parastyle-defn=\"{\"ObjectId\":\"547fecc1-069e-5015-b28b-451b56143813|1\",\"ClassId\":1073872969,\"Properties\":[4697754"
+      "summary": "&lt;h4&gt;Why Kimchi?&lt;/h4&gt; &lt;p&gt;Great models are raw ingredients. Kimchi is what happens when you ferment them with good engineering. We started inside CAST AI helping companies run LLMs on their own Kubernetes clusters; today we run our own coding h"
     },
     {
-      "id": "arbeitnow:software-engineer-agentic-systems-united-kingdom-158652",
-      "title": "Software Engineer, Agentic Systems",
-      "org": "True Talent Solutions Partners",
-      "role": "project",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/software-engineer-agentic-systems-united-kingdom-158652",
+      "id": "arbeitnow:senior-applied-ml-engineer-kimchi-model-router-67884",
+      "title": "Senior Applied ML Engineer | Kimchi (Model Router)",
+      "org": "Kimchi",
+      "role": "training",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kimchi/senior-applied-ml-engineer-kimchi-model-router-67884",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796517613,
+      "postedAt": 1796572524,
       "tags": [
-        "Client Roles"
+        "Technology"
       ],
-      "summary": "About the Role Join a new AI-focused software engineering team within R&D at a B2B enterprise SaaS company. You will build and validate systems that enable AI agents to contribute to the full software development lifecycle, helping establish production-ready p"
+      "summary": "&lt;h4&gt;Why Kimchi?&lt;/h4&gt; &lt;p&gt;Great models are raw ingredients. Kimchi is what happens when you ferment them with good engineering. We started inside CAST AI helping companies run LLMs on their own Kubernetes clusters; today we run our own coding h"
+    },
+    {
+      "id": "arbeitnow:principal-machine-learning-engineer-driving-product-london-130941",
+      "title": "Principal Machine Learning Engineer, Driving Product",
+      "org": "Wayve",
+      "role": "training",
+      "location": "London, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/principal-machine-learning-engineer-driving-product-london-130941",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796550016,
+      "tags": [
+        "AV Engineering"
+      ],
+      "summary": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the t"
+    },
+    {
+      "id": "arbeitnow:propulsion-engineer-components-bordeaux-420192",
+      "title": "Propulsion Engineer - Components",
+      "org": "The Exploration Company",
+      "role": "support",
+      "location": "Bordeaux, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/propulsion-engineer-components-bordeaux-420192",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796582424,
+      "tags": [
+        "US & Future Programs"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. As a Propulsion Engineer - Components , you will own the technical follow-up of suppliers and manufacturing partners providing assigned secondary components for a cryogenic rocket engine"
+    },
+    {
+      "id": "arbeitnow:hil-engineer-huracan-rocket-engine-bordeaux-61372",
+      "title": "HIL Engineer — Huracan Rocket Engine",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Bordeaux, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/hil-engineer-huracan-rocket-engine-bordeaux-61372",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796582424,
+      "tags": [
+        "US & Future Programs"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. About the role The Exploration Company is developing Huracan, a cryogenic rocket engine. The engine integrates e-pumps, power electronics, valves, embedded software, and control systems."
+    },
+    {
+      "id": "arbeitnow:senior-ml-engineer-kimchi-inference-stack-optimization-156825",
+      "title": "Senior ML Engineer | Kimchi (Inference Stack Optimization)",
+      "org": "Kimchi",
+      "role": "training",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.fr/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-156825",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796572524,
+      "tags": [
+        "Technology"
+      ],
+      "summary": "&lt;h4&gt;Why Kimchi?&lt;/h4&gt; &lt;p&gt;Great models are raw ingredients. Kimchi is what happens when you ferment them with good engineering. We started inside CAST AI helping companies run LLMs on their own Kubernetes clusters; today we run our own coding h"
+    },
+    {
+      "id": "arbeitnow:senior-ml-engineer-kimchi-inference-stack-optimization-373134",
+      "title": "Senior ML Engineer | Kimchi (Inference Stack Optimization)",
+      "org": "Kimchi",
+      "role": "training",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.nl/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-373134",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796572524,
+      "tags": [
+        "Technology"
+      ],
+      "summary": "&lt;h4&gt;Why Kimchi?&lt;/h4&gt; &lt;p&gt;Great models are raw ingredients. Kimchi is what happens when you ferment them with good engineering. We started inside CAST AI helping companies run LLMs on their own Kubernetes clusters; today we run our own coding h"
     },
     {
       "id": "arbeitnow:senior-product-designer-ai-team-amsterdam-294918",
@@ -139,294 +203,123 @@
       "summary": "About us Tebi is building a modern connected hospitality operating system that helps entrepreneurs run their business more intelligently and smoothly. In one seamless platform, Tebi embeds sales, reservations, kitchen, inventory, and payments (as well as all t"
     },
     {
-      "id": "arbeitnow:seo-manager-berlin-171244",
-      "title": "SEO Manager (m/f/d)",
-      "org": "We Love X GmbH",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/we-love-x-gmbh/seo-manager-berlin-171244",
+      "id": "arbeitnow:senior-steuerberaterinin-bis-zu-100-remote-germany-301794",
+      "title": "Senior Steuerberaterin:in (bis zu 100% Remote)",
+      "org": "Integral De",
+      "role": "project",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/integral-de/senior-steuerberaterinin-bis-zu-100-remote-germany-301794",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796531473,
+      "postedAt": 1796582422,
       "tags": [
-        "Remote",
-        "Online Marketing"
+        "Tax & Accounting"
       ],
-      "summary": "Über die Rolle Wir suchen einen SEO Manager, der unser Affiliate-Portfolio operativ vorantreibt und gezielt weiterentwickelt. Du arbeitest direkt mit einigen der größten Publishern der Welt zusammen, und deine Arbeit wird sich schnell in den Zahlen zeigen. Dei"
+      "summary": "Senior Steuerberater:in (bis zu 100 % Remote) Mission Wir suchen eine:n erfahrene:n Senior Steuerberater:in, die/der gemeinsam mit uns die Schnittstelle zwischen Steuerfachwissen und Technologie neu definiert. Du übernimmst Verantwortung für operative Exzellen"
     },
     {
-      "id": "arbeitnow:seo-manager-berlin-474258",
-      "title": "SEO Manager (m/f/d)",
-      "org": "We Love X GmbH",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/we-love-x-gmbh/seo-manager-berlin-474258",
+      "id": "arbeitnow:remote-senior-salesforce-administrator-cologne-254236",
+      "title": "Senior Salesforce Administrator (f/m/d)",
+      "org": "Trusted Shops SE (DE)",
+      "role": "training",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/trusted-shops-se-de/remote-senior-salesforce-administrator-cologne-254236",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796531465,
+      "postedAt": 1796581875,
       "tags": [
-        "Remote",
-        "Online Marketing"
+        "Tech",
+        "Remote"
       ],
-      "summary": "About the Job We're looking for an SEO Manager to get hands-on with our affiliate portfolio and grow it. You'll work directly with some of the biggest publishers in the world, and your work will show up in the numbers — fast. You'll work across two areas: driv"
+      "summary": "Trusted Shops creates digital trust between people, businesses, and AI Agents. Every day, millions of consumers rely on our solutions to make confident online decisions, while businesses use our products to build trust, strengthen customer relationships, and g"
     },
     {
-      "id": "arbeitnow:didnt-find-a-suitable-position-show-us-what-youve-got-with-an-unsolicited-application-berlin-141301",
-      "title": "Didn't find a suitable position? – Show Us What You’ve Got with an Unsolicited Application!",
-      "org": "Amperecloud GmbH",
-      "role": "marketing",
+      "id": "arbeitnow:customer-success-manager-100-remote-berlin-441906",
+      "title": "Customer Success Manager (m/w/d) - 100% Remote",
+      "org": "ProviPanda GmbH",
+      "role": "support",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/didnt-find-a-suitable-position-show-us-what-youve-got-with-an-unsolicited-application-berlin-141301",
+      "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/customer-success-manager-100-remote-berlin-441906",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796531462,
-      "tags": [
-        "Remote",
-        "IT"
-      ],
-      "summary": "Job Description Are you ready to be part of an innovative team driving the clean energy transition? At Amperecloud, we are building the platform for automated production, trading and consumption across all forms and market players in renewable energy. As a Mar"
-    },
-    {
-      "id": "arbeitnow:client-success-manager-100-remote-hanover-176729",
-      "title": "Client Success Manager - 100% Remote (m/w/d)",
-      "org": "Digistore24",
-      "role": "marketing",
-      "location": "Hanover",
-      "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-176729",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796531461,
+      "postedAt": 1796581851,
       "tags": [
         "Remote",
         "Customer Service"
       ],
-      "summary": "Jobbeschreibung EINSTIEGSGEHALT: 40.000–55.000 € BRUTTO-JAHRESGEHALT (ABHÄNGIG VON BERUFSERFAHRUNG UND QUALIFIKATION) Du bist erfahren in der Kundenbetreuung und hast es drauf, langfristige Beziehungen aufzubauen? Du kannst dich in technische Probleme deiner K"
+      "summary": "ProviPanda ist ein wachsendes HR-Tech-Startup und mittlerweile die größte Sales-Job-App im DACH-Raum. Mit einem Team aus 15 Mitarbeitenden arbeiten wir daran, den Sales-HR-Markt zu revolutionieren und neu zu denken. Als Customer Success Manager bist du die zen"
     },
     {
-      "id": "arbeitnow:initiativbewerbung-berlin-208856",
-      "title": "Initiativbewerbung",
-      "org": "Leafworks GmbH",
-      "role": "training",
+      "id": "arbeitnow:cloud-engineer-mit-karriereambitionen-berlin-160484",
+      "title": "Cloud Engineer (m/w/d) mit Karriereambitionen!",
+      "org": "Auralis Group",
+      "role": "hr",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/leafworks-gmbh/initiativbewerbung-berlin-208856",
+      "url": "https://www.arbeitnow.com/jobs/companies/auralis-group/cloud-engineer-mit-karriereambitionen-berlin-160484",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796531460,
+      "postedAt": 1796580045,
       "tags": [
         "Remote",
-        "Software Development"
+        "System and Network Administration"
       ],
-      "summary": "WER WIR SIND Wir sind ein junges, schnell wachsendes IT-Consulting Unternehmen. Für unsere Kunden sind wir Problemlöser in den Bereichen Customer Service, CRM und BI. Dies erreichen wir mit viel Kreativität, Transparenz und Ehrgeiz, was uns bei Kunden von Star"
+      "summary": "Wir sind ein fast zwei Jahre altes IT Unternehmen, aktuell 90 MA, und suchen nun weiterhin Verstärkung, um Cloud-Projekte bei unseren Kunden durchzuführen. Aufgaben Du willst: Deine Arbeitszeiten selbst bestimmen? von zuhause aus arbeiten (remote)? den nächste"
     },
     {
-      "id": "arbeitnow:it-consultant-berlin-414919",
-      "title": "IT-Consultant (m/w/d)",
-      "org": "Leafworks GmbH",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/leafworks-gmbh/it-consultant-berlin-414919",
+      "id": "arbeitnow:remote-principal-test-engineer-cambridge-399523",
+      "title": "Principal Test Engineer",
+      "org": "VertiGIS Group",
+      "role": "marketing",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/vertigis-group/remote-principal-test-engineer-cambridge-399523",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796531460,
+      "postedAt": 1796571072,
+      "tags": [
+        "Product Development",
+        "Remote"
+      ],
+      "summary": "Principal Test Engineer Location: Remote within the UK (option to work from company HQ in Cambridge, UK) Employment Type: Full Time, Permanent About VertiGIS At VertiGIS, we help organisations unlock the full value of their geospatial data. Our solutions enabl"
+    },
+    {
+      "id": "arbeitnow:responsable-des-vues-et-creations-video-ia-et-ugc-bordeaux-353812",
+      "title": "Responsable des vues · ET Créations (vidéo, IA et UGC)",
+      "org": "Eva Travel",
+      "role": "marketing",
+      "location": "Bordeaux",
+      "url": "https://www.arbeitnow.fr/jobs/companies/eva-travel/responsable-des-vues-et-creations-video-ia-et-ugc-bordeaux-353812",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796569262,
       "tags": [
         "Remote",
-        "Consulting",
-        "Engineering"
+        "Social Media Manager"
       ],
-      "summary": "WER WIR SIND Wir sind ein junges, schnell wachsendes IT-Consulting-Unternehmen. Für unsere Kunden sind wir Problemlöser in den Bereichen Customer Service, CRM und BI. Dies erreichen wir mit viel Kreativität, Transparenz und Ehrgeiz, was uns bei Kunden von Star"
+      "summary": "Tu sais faire des vues ? Chez nous, chaque vue qualifiée te rapporte. ET Créations, c'est ma marque de mode : des pièces ajustables qu'on porte de mille façons. Notre produit phare, Ton Indispensable, est un haut qui se porte de dizaines de manières différente"
     },
     {
-      "id": "arbeitnow:uk-nominee-director-remote-compliance-support-role-chalkhouse-green-390882",
-      "title": "UK Nominee Director (Remote, Compliance Support Role)",
-      "org": "Emplyfy",
+      "id": "arbeitnow:directrice-ou-directeur-general-et-creations-mode-international-bordeaux-251704",
+      "title": "Directrice ou directeur général · ET Créations (mode, international)",
+      "org": "Eva Travel",
       "role": "project",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/uk-nominee-director-remote-compliance-support-role-chalkhouse-green-390882",
+      "location": "Bordeaux",
+      "url": "https://www.arbeitnow.fr/jobs/companies/eva-travel/directrice-ou-directeur-general-et-creations-mode-international-bordeaux-251704",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796529098,
+      "postedAt": 1796569262,
       "tags": [
-        "Nominee Director",
-        "Remote"
+        "Remote",
+        "Directors",
+        "Chief Executives"
       ],
-      "summary": "An opportunity is available for a UK resident to act as a Nominee Director in support of corporate compliance requirements. This is a non-management position that does not involve operational decision-making or day-to-day business activities. The expected work"
-    },
-    {
-      "id": "arbeitnow:uk-nominee-director-part-time-remote-chalkhouse-green-220173",
-      "title": "UK Nominee Director (Part-Time, Remote)",
-      "org": "Emplyfy",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/uk-nominee-director-part-time-remote-chalkhouse-green-220173",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796529098,
-      "tags": [
-        "Nominee Director",
-        "Remote"
-      ],
-      "summary": "We are seeking a reliable UK-based individual to serve as a Nominee Director to support company compliance requirements. This is a non-executive, non-operational position with minimal time commitment. The initial onboarding may require approximately 1-2 hours "
-    },
-    {
-      "id": "arbeitnow:remote-uk-nominee-director-chalkhouse-green-247318",
-      "title": "UK Nominee Director",
-      "org": "Emplyfy",
-      "role": "project",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-uk-nominee-director-chalkhouse-green-247318",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796529098,
-      "tags": [
-        "Nominee Director",
-        "Remote"
-      ],
-      "summary": "About the Role: We are looking for a UK Nominee Director to support ongoing corporate compliance. This is a part-time, non-operational position with minimal involvement. The initial setup may require 1–2 hours in the first month, followed by occasional light t"
-    },
-    {
-      "id": "arbeitnow:remote-part-time-uk-nominee-director-needed-chalkhouse-green-85397",
-      "title": "Part-Time UK Nominee Director Needed",
-      "org": "Emplyfy",
-      "role": "hr",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-part-time-uk-nominee-director-needed-chalkhouse-green-85397",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796529098,
-      "tags": [
-        "Nominee Director",
-        "Remote"
-      ],
-      "summary": "We are looking for a UK resident to act as a Nominee Director for corporate compliance purposes. This role is entirely remote and requires very little time. The first month may involve around 1-2 hours to help complete initial setup and banking documentation. "
-    },
-    {
-      "id": "arbeitnow:flexible-remote-opportunity-uk-nominee-director-chalkhouse-green-63442",
-      "title": "Flexible Remote Opportunity: UK Nominee Director",
-      "org": "Emplyfy",
-      "role": "project",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/flexible-remote-opportunity-uk-nominee-director-chalkhouse-green-63442",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796529098,
-      "tags": [
-        "Nominee Director",
-        "Remote"
-      ],
-      "summary": "Looking for a flexible role with minimal time commitment? We are seeking a UK-based Nominee Director to support a company's corporate compliance requirements. This is not an operational management position and does not involve day-to-day business activities. T"
-    },
-    {
-      "id": "arbeitnow:remote-uk-nominee-director-easy-part-time-opportunity-chalkhouse-green-236974",
-      "title": "Remote UK Nominee Director | Easy Part-Time Opportunity",
-      "org": "Emplyfy",
-      "role": "project",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-uk-nominee-director-easy-part-time-opportunity-chalkhouse-green-236974",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796529098,
-      "tags": [
-        "Nominee Director",
-        "Remote"
-      ],
-      "summary": "We're looking for a UK resident to join us as a Nominee Director in a simple, low-commitment remote role. This position is ideal for someone who wants a small additional monthly income without the demands of regular work. The initial setup usually takes around"
-    },
-    {
-      "id": "arbeitnow:remote-uk-resident-required-for-nominee-director-position-chalkhouse-green-211305",
-      "title": "UK Resident Required for Nominee Director Position",
-      "org": "Emplyfy",
-      "role": "hr",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-uk-resident-required-for-nominee-director-position-chalkhouse-green-211305",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796529098,
-      "tags": [
-        "Nominee Director",
-        "Remote"
-      ],
-      "summary": "Earn a Monthly Retainer for Minimal Ongoing Involvement We are looking for a UK-based individual to act as a Nominee Director for an established company. This role is primarily administrative and compliance-focused, with very little time required once initial "
-    },
-    {
-      "id": "arbeitnow:remote-non-operational-nominee-director-chalkhouse-green-212767",
-      "title": "Remote Non-Operational Nominee Director",
-      "org": "Emplyfy",
-      "role": "project",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-non-operational-nominee-director-chalkhouse-green-212767",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796529098,
-      "tags": [
-        "Nominee Director",
-        "Remote"
-      ],
-      "summary": "We are seeking a UK-based Nominee Director to support corporate compliance requirements. This is a remote, non-operational position and does not involve the day-to-day management or running of the business. The role requires very little time commitment. Initia"
-    },
-    {
-      "id": "arbeitnow:remote-partnerships-manager-north-west-264685",
-      "title": "Partnerships Manager (North West)",
-      "org": "Allica Bank",
-      "role": "marketing",
-      "location": "Remote, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/remote-partnerships-manager-north-west-264685",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796528577,
-      "tags": [
-        "Distribution"
-      ],
-      "summary": "About Allica Bank Allica is the UK’s fastest growing company - and the fastest-growing financial technology (Fintech) firm ever. Our purpose is to help established SMEs, one of the last major underserved opportunities in Fintech. Established SMEs are the backb"
-    },
-    {
-      "id": "arbeitnow:remote-senior-medical-monitor-france-12654",
-      "title": "Senior Medical Monitor",
-      "org": "Excelya",
-      "role": "training",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/excelya/remote-senior-medical-monitor-france-12654",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796469612,
-      "tags": [
-        "Other",
-        "Pharmaceuticals",
-        "Operations",
-        "Remote"
-      ],
-      "summary": "Redefine Medical Affairs and Writing. Empower Innovation. Build with Audacity. Join Excelya as Our Next RA Star! At Excelya , we don’t just work—we Excelyate . Across 24 countries, 900+ passionate professionals are shaping the future of healthcare with one bol"
-    },
-    {
-      "id": "arbeitnow:remote-account-executive-public-sector-defense-421294",
-      "title": "Account Executive, Public Sector - Defense",
-      "org": "purestorage",
-      "role": "marketing",
-      "location": "Paris; Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/purestorage/remote-account-executive-public-sector-defense-421294",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796442919,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans th"
+      "summary": "Plus d'un million d'euros de ventes, en partant de zéro. Maintenant, on fait exploser ET Créations à l'international, avec une toute petite équipe et l'IA. Je cherche la personne qui va diriger la marque avec moi. Tu as les compétences et tu as envie d'un gran"
     },
     {
       "id": "arbeitnow:remote-software-test-engineer-bern-58095",
@@ -444,70 +337,6 @@
         "Remote"
       ],
       "summary": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und ve"
-    },
-    {
-      "id": "arbeitnow:remote-senior-sales-manager-saas-mwd-bern-100507",
-      "title": "(Senior) Sales Manager SaaS (m|w|d)",
-      "org": "ANGEHEUERT GmbH",
-      "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/remote-senior-sales-manager-saas-mwd-bern-100507",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796452295,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert? Dann werde zur Speerspitze unserer Expansion in der Schweiz. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist d"
-    },
-    {
-      "id": "arbeitnow:remote-senior-new-business-manager-suisse-romande-saas-iot-genf-482689",
-      "title": "📈 (Senior) New Business Manager (h/f/d) | Suisse Romande ⚡ SaaS & IoT",
-      "org": "ANGEHEUERT GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/remote-senior-new-business-manager-suisse-romande-saas-iot-genf-482689",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796452295,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Tu veux donner du sens à ton travail commercial et contribuer à une mission à fort impact ? Tu parles couramment français et allemand et tu aimes conquérir de nouveaux clients ? Rejoins nous et participe activement au développement du marché suisse. Notre clie"
-    },
-    {
-      "id": "arbeitnow:remote-senior-new-business-manager-suisse-romande-saas-iot-lausanne-485576",
-      "title": "📈 (Senior) New Business Manager (h/f/d) | Suisse Romande ⚡ SaaS & IoT",
-      "org": "ANGEHEUERT GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/remote-senior-new-business-manager-suisse-romande-saas-iot-lausanne-485576",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796452295,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Tu veux donner du sens à ton travail commercial et contribuer à une mission à fort impact ? Tu parles couramment français et allemand et tu aimes conquérir de nouveaux clients ? Rejoins nous et participe activement au développement du marché suisse. Notre clie"
-    },
-    {
-      "id": "arbeitnow:remote-senior-new-business-manager-suisse-romande-saas-iot-neuchatel-88490",
-      "title": "📈 (Senior) New Business Manager (h/f/d) | Suisse Romande ⚡ SaaS & IoT",
-      "org": "ANGEHEUERT GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.ch/jobs/companies/angeheuert-gmbh/remote-senior-new-business-manager-suisse-romande-saas-iot-neuchatel-88490",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796452295,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Tu veux donner du sens à ton travail commercial et contribuer à une mission à fort impact ? Tu parles couramment français et allemand et tu aimes conquérir de nouveaux clients ? Rejoins nous et participe activement au développement du marché suisse. Notre clie"
     },
     {
       "id": "arbeitnow:senior-marketing-manager-seo-geo-social-for-a-dtc-brand-us-based-remote-netherlands-220470",
@@ -528,38 +357,20 @@
       "summary": "We are a high-growth e-commerce company, with deep experience building and scaling successful DTC brands. Our team operates in a high-performance environment, with approximately $1M per month in ad spend . We’re looking for an exceptional marketing operator wh"
     },
     {
-      "id": "arbeitnow:remote-senior-solutions-architect-nl-474938",
-      "title": "Senior Solutions Architect - NL",
-      "org": "gitlab",
+      "id": "remotive:1185979",
+      "title": "Freelance Writer",
+      "org": "IAPWE",
       "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-senior-solutions-architect-nl-474938",
-      "source": "Arbeitnow",
+      "location": "Worldwide",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+      "source": "Remotive",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796432123,
+      "postedAt": "2026-12-04T16:53:08",
       "tags": [
-        "SA"
+        "REST"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-senior-sales-development-representative-netherlands-123964",
-      "title": "Senior Sales Development Representative",
-      "org": "Huzzle",
-      "role": "project",
-      "location": "Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/huzzle/remote-senior-sales-development-representative-netherlands-123964",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796422812,
-      "tags": [
-        "Sales",
-        "Internet",
-        "Remote"
-      ],
-      "summary": "About Huzzle At Huzzle, we connect exceptional talent with top opportunities at leading companies across the UK, US, Canada, Europe, and Australia. Our clients include fast-growing startups, digital agencies, SaaS companies, and tech-enabled businesses across "
+      "summary": "Our organization is seeking content writers to create articles and blog posts on a variety of topics. The rate of pay is $20 per 100 words (this comes out to approximately $100 per article or $50 per hour). Some topics you may be asked to write about include t"
     },
     {
       "id": "remotive:1749306",
@@ -687,21 +498,20 @@
       "summary": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an "
     },
     {
-      "id": "remotive:2091168",
-      "title": "US Remote Patient Care Advocate (Customer Service)",
-      "org": "VXI Global Solutions",
+      "id": "arbeitnow:senior-go-to-market-manager-berlin-243202",
+      "title": "Senior Go-to-Market Manager (m/w/d)",
+      "org": "Pergolux",
       "role": "training",
-      "location": "USA",
-      "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
-      "source": "Remotive",
-      "remote": true,
+      "location": "Berlin | Global Team",
+      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/senior-go-to-market-manager-berlin-243202",
+      "source": "Arbeitnow",
+      "remote": false,
       "visaSponsorshipMentioned": false,
-      "postedAt": "2026-11-06T08:51:01",
+      "postedAt": 1796582422,
       "tags": [
-        "healthcare",
-        "insurance"
+        "Global Revenue"
       ],
-      "summary": "Job Title: Patient Care Advocate Job Location: Remote About Us: We are a dedicated team focused on improving access to affordable prescription medications for patients. By partnering with insurance companies, healthcare providers, and pharmacies, we work to re"
+      "summary": "As a Senior Go-To-Market Manager (m/w/d), you will own the global commercial success of PERGOLUX's tailormade pergolas, one of our biggest untapped growth opportunities. While roughly 70% of the market demands custom sizing, tailormade currently represents onl"
     }
   ]
 }
