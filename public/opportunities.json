@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T08:30:54.621Z",
+  "updatedAt": "2026-12-08T02:15:59.880Z",
   "sourceCount": 2,
   "totalFetched": 314,
-  "relevantCount": 26,
+  "relevantCount": 23,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,282 +11,221 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:remote-software-engineer-treasury-21336",
-      "title": "Software Engineer, Treasury",
-      "org": "Lithic",
+      "id": "arbeitnow:staff-applied-ai-engineer-autonomous-supply-chains-amsterdam-268144",
+      "title": "Staff Applied AI Engineer, Autonomous Supply Chains",
+      "org": "Flexport",
       "role": "marketing",
-      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
-      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-software-engineer-treasury-21336",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/flexport/staff-applied-ai-engineer-autonomous-supply-chains-amsterdam-268144",
       "source": "Arbeitnow",
-      "remote": true,
+      "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796507732,
+      "postedAt": 1796691319,
       "tags": [
         "Engineering"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.&lt;/p&gt; &lt;p&gt;Our infrastructure powers card programs for 100+ innovative clients"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Flexport:&nbsp;&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be mo"
     },
     {
-      "id": "arbeitnow:remote-senior-software-engineer-product-platform-334160",
-      "title": "Senior Software Engineer, Product Platform",
-      "org": "Lithic",
-      "role": "marketing",
-      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
-      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-product-platform-334160",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796507732,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.&lt;/p&gt; &lt;p&gt;Our infrastructure powers card programs for 100+ innovative clients"
-    },
-    {
-      "id": "arbeitnow:applied-ai-engineer-beneficial-deployments-clinical-development-rare-and-neglected-diseases-london-234048",
-      "title": "Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases)",
-      "org": "anthropic",
+      "id": "arbeitnow:remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-139678",
+      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
+      "org": "Kevin Kehr",
       "role": "training",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/applied-ai-engineer-beneficial-deployments-clinical-development-rare-and-neglected-diseases-london-234048",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-139678",
       "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796594121,
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796668292,
       "tags": [
-        "Applied AI"
+        "Remote"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
+      "summary": "Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching und einem klaren Weg i"
     },
     {
-      "id": "arbeitnow:propulsion-engineer-components-bordeaux-420192",
-      "title": "Propulsion Engineer - Components",
-      "org": "The Exploration Company",
-      "role": "support",
-      "location": "Bordeaux, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/propulsion-engineer-components-bordeaux-420192",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796582424,
-      "tags": [
-        "US & Future Programs"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. As a Propulsion Engineer - Components , you will own the technical follow-up of suppliers and manufacturing partners providing assigned secondary components for a cryogenic rocket engine"
-    },
-    {
-      "id": "arbeitnow:hil-engineer-huracan-rocket-engine-bordeaux-61372",
-      "title": "HIL Engineer — Huracan Rocket Engine",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Bordeaux, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/hil-engineer-huracan-rocket-engine-bordeaux-61372",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796582424,
-      "tags": [
-        "US & Future Programs"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. About the role The Exploration Company is developing Huracan, a cryogenic rocket engine. The engine integrates e-pumps, power electronics, valves, embedded software, and control systems."
-    },
-    {
-      "id": "arbeitnow:senior-ml-engineer-kimchi-inference-stack-optimization-156825",
-      "title": "Senior ML Engineer | Kimchi (Inference Stack Optimization)",
-      "org": "Kimchi",
-      "role": "training",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.fr/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-156825",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796572524,
-      "tags": [
-        "Technology"
-      ],
-      "summary": "&lt;h4&gt;Why Kimchi?&lt;/h4&gt; &lt;p&gt;Great models are raw ingredients. Kimchi is what happens when you ferment them with good engineering. We started inside CAST AI helping companies run LLMs on their own Kubernetes clusters; today we run our own coding h"
-    },
-    {
-      "id": "arbeitnow:senior-ml-engineer-kimchi-inference-stack-optimization-373134",
-      "title": "Senior ML Engineer | Kimchi (Inference Stack Optimization)",
-      "org": "Kimchi",
-      "role": "training",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.nl/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-373134",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796572524,
-      "tags": [
-        "Technology"
-      ],
-      "summary": "&lt;h4&gt;Why Kimchi?&lt;/h4&gt; &lt;p&gt;Great models are raw ingredients. Kimchi is what happens when you ferment them with good engineering. We started inside CAST AI helping companies run LLMs on their own Kubernetes clusters; today we run our own coding h"
-    },
-    {
-      "id": "arbeitnow:sales-manager-cloud-devops-remote-berlin-372830",
-      "title": "Sales Manager (m/w/d) Cloud & DevOps – Remote",
-      "org": "Stackmeister Gmbh",
+      "id": "arbeitnow:remote-senior-platform-engineer-berlin-253135",
+      "title": "Senior Platform Engineer (m/w/d)",
+      "org": "Recare Deutschland GmbH",
       "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackmeister-gmbh/sales-manager-cloud-devops-remote-berlin-372830",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-platform-engineer-berlin-253135",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796613184,
+      "postedAt": 1796668288,
       "tags": [
-        "Sales",
-        "Sales Manager",
-        "Account Executive",
-        "Cloud",
-        "DevOps"
+        "Engineering",
+        "Remote"
       ],
-      "summary": "Das Wichtigste in Kürze Standort: 100 % remote innerhalb Deutschlands möglich, gerne bist du aber in unseren schönen Büros in Berlin oder Rostock willkommen. Anstellung: Vollzeit, unbefristet Vergütung: 50.000–60.000 € Fixgehalt plus leistungsabhängigen Bonus "
+      "summary": "As one of the leading German HealthTech companies, we are reshaping discharge management – technology-driven, patient-centered, and free from bureaucracy. In addition to our market-leading SaaS platform, we develop AI solutions that radically simplify processe"
     },
     {
-      "id": "arbeitnow:account-executive-cloud-devops-remote-berlin-124602",
-      "title": "Account Executive (m/w/d) Cloud & DevOps – Remote",
-      "org": "Stackmeister Gmbh",
+      "id": "arbeitnow:werkstudent-content-creation-frankfurt-am-main-358580",
+      "title": "Werkstudent Content Creation (m/w/d)",
+      "org": "YZ Media",
       "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackmeister-gmbh/account-executive-cloud-devops-remote-berlin-124602",
+      "location": "Frankfurt am Main",
+      "url": "https://www.arbeitnow.com/jobs/companies/yz-media/werkstudent-content-creation-frankfurt-am-main-358580",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796613184,
+      "postedAt": 1796666446,
       "tags": [
-        "Account Executive",
-        "Sales",
-        "Sales Manager",
-        "Cloud",
-        "DevOps"
-      ],
-      "summary": "Das Wichtigste in Kürze Standort: 100 % remote innerhalb Deutschlands möglich, gerne bist du aber in unseren schönen Büros in Berlin oder Rostock willkommen. Anstellung: Vollzeit, unbefristet Vergütung: 50.000–60.000 € Fixgehalt plus leistungsabhängigen Bonus "
-    },
-    {
-      "id": "arbeitnow:senior-pr-manager-remote-oder-berlin-278905",
-      "title": "Senior PR Manager (m/w/d) – Remote oder Berlin",
-      "org": "Getpress Gmbh",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/getpress-gmbh/senior-pr-manager-remote-oder-berlin-278905",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796613184,
-      "tags": [
-        "PR",
-        "Public Relation",
-        "Strategie",
-        "Presse",
-        "Journalismus",
-        "Presse Pitch",
-        "Kommunikation",
-        "B2B",
-        "B2C",
-        "Kundenberatung",
-        "Account Management"
-      ],
-      "summary": "Overview PR steht vor einem strukturellen Bruch. Vertrauen verschiebt sich, Sichtbarkeit wird neu verteilt, KI wächst exponentiell. Wir bei getpress glauben, dass Reputation in den nächsten zehn Jahren der entscheidende Wettbewerbsvorsprung für Unternehmen wir"
-    },
-    {
-      "id": "arbeitnow:sales-executive-software-real-estate-100-remote-275063",
-      "title": "Sales Executive - Software Real Estate - 100% Remote",
-      "org": "Impower",
-      "role": "project",
-      "location": "Remote Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/impower/sales-executive-software-real-estate-100-remote-275063",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796613183,
-      "tags": [],
-      "summary": "Introduction Wir suchen jemanden mit Erfahrung in der Immobilienverwaltung, Hausverwaltung, WEG-Verwaltung, Mietverwaltung, Wohnungswirtschaft, im Property Management oder in einem vergleichbaren immobiliennahen Umfeld Standort: Deutschland Ost (Bsp: Berlin/Le"
-    },
-    {
-      "id": "arbeitnow:sales-executive-software-immobilienverwaltung-100-remote-434501",
-      "title": "Sales Executive - Software Immobilienverwaltung - 100% Remote",
-      "org": "Impower",
-      "role": "project",
-      "location": "Remote Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/impower/sales-executive-software-immobilienverwaltung-100-remote-434501",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796613183,
-      "tags": [],
-      "summary": "Introduction Wir suchen jemanden mit Erfahrung in der Immobilienverwaltung, Hausverwaltung, WEG-Verwaltung, Mietverwaltung, Wohnungswirtschaft, im Property Management oder in einem vergleichbaren immobiliennahen Umfeld Arbeitsmodell: 100 % remote in Deutschlan"
-    },
-    {
-      "id": "arbeitnow:remote-werkstudent-im-collections-dusseldorf-411999",
-      "title": "Werkstudent im Collections (m/w/d)",
-      "org": "Auxmoney Gmbh",
-      "role": "project",
-      "location": "Düsseldorf",
-      "url": "https://www.arbeitnow.com/jobs/companies/auxmoney-gmbh/remote-werkstudent-im-collections-dusseldorf-411999",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796613175,
-      "tags": [
-        "Werkstudent",
-        "Student",
-        "Nebenjob",
-        "Job",
-        "Teilzeit",
-        "Minijob",
-        "Telefonie",
-        "Homeoffice",
         "Remote",
-        "Deutschland",
-        "Kundenservice"
+        "Social Media Manager"
       ],
-      "summary": "Dein neues Team: Du willst im Studium nicht nur Theorie lernen, sondern echte Praxiserfahrung sammeln? Dann komm in unser Team! Hier übernimmst Du von Anfang an Verantwortung und unterstützt uns in spannenden Aufgaben rund um das Forderungsmanagement, von der "
+      "summary": "Wir richten unsere Marke Studentenstoff - bekannt aus Instagram - strategisch neu aus. Hierzu suchen wir Content Creator, welche langfristig mit uns zusammenarbeiten wollen und im Bestfall langfristig Management-Positionen übernehmen. Aufgaben Als Content Crea"
     },
     {
-      "id": "arbeitnow:remote-account-executive-m-wd-298987",
-      "title": "Account Executive (m/wd)",
-      "org": "Rapid Data",
+      "id": "arbeitnow:werkstudent-rpa-automatisierung-im-marketing-teilzeit-remote-oder-hybrid-hamburg-323852",
+      "title": "Werkstudent (m/w/d) RPA-Automatisierung im Marketing | Teilzeit | Remote oder Hybrid",
+      "org": "DIU MarTech Solutions GmbH",
       "role": "marketing",
-      "location": "Remote Germany - Schleswig-Holstein",
-      "url": "https://www.arbeitnow.com/jobs/companies/rapid-data/remote-account-executive-m-wd-298987",
+      "location": "Hamburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/diu-martech-solutions-gmbh/werkstudent-rpa-automatisierung-im-marketing-teilzeit-remote-oder-hybrid-hamburg-323852",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796613174,
-      "tags": [],
-      "summary": "Stellenbeschreibung Als Account Executive gewinnst du Bestattungshäuser als Kund:innen. Jeder Abschluss ist der Anfang: Ein kleines Team bekommt Zeit zurück, die es für Familien braucht. Wir wachsen und bauen unsere Plattform weiter aus. Viele Bestattungshäuse"
+      "postedAt": 1796655675,
+      "tags": [
+        "Software Development"
+      ],
+      "summary": "DIU ist IT-Dienstleister für MarTech-Lösungen (Marketing Technology: Technologien, mit denen Marketing- und Content-Prozesse geplant, automatisiert und ausgespielt werden) sowie AI & Cloud Services mit einer über 25-jährigen Tradition. An unseren zwei Standort"
     },
     {
-      "id": "arbeitnow:remote-principal-implementation-engineer-customer-support-361433",
-      "title": "Principal Implementation Engineer, Customer Support",
-      "org": "Bitwarden",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/bitwarden/remote-principal-implementation-engineer-customer-support-361433",
+      "id": "arbeitnow:grunderin-im-inkubator-fur-klima-und-gemeinwohl-berlin-296089",
+      "title": "Gründer:in im Inkubator für Klima und Gemeinwohl",
+      "org": "WE venture",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/we-venture/grunderin-im-inkubator-fur-klima-und-gemeinwohl-berlin-296089",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796626534,
+      "postedAt": 1796655674,
       "tags": [
-        "Customer Support"
+        "Remote",
+        "Directors",
+        "Chief Executives"
       ],
-      "summary": "&lt;p&gt;Bitwarden is the trusted identity security leader for millions of users worldwide, empowering enterprises, developers, and individuals to securely manage and share sensitive information anywhere. Bitwarden makes it easy for all users to extend robust "
+      "summary": "Einleitung Du suchst gerade ein Praktikum, hast aber eigentlich eine eigene Idee im Kopf, die gegen die Klimakrise oder ein gesellschaftliches Problem hilft? Dann teste sie, bevor du sie wieder vergisst. WE venture ist das kostenlose Gründungsprogramm von WE a"
     },
     {
-      "id": "arbeitnow:remote-senior-machine-learning-engineer-ml-recall-search-quality-66319",
-      "title": "Senior Machine Learning Engineer: ML Recall / Search Quality",
-      "org": "Constructor",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-senior-machine-learning-engineer-ml-recall-search-quality-66319",
+      "id": "arbeitnow:freelancer-als-kundenberater-eu-non-eu-gesucht-100-remote-hamburg-491312",
+      "title": "Freelancer als Kundenberater (m/w/d) EU & NON EU gesucht - 100 % Remote",
+      "org": "hey contact heroes GmbH",
+      "role": "support",
+      "location": "Hamburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/freelancer-als-kundenberater-eu-non-eu-gesucht-100-remote-hamburg-491312",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796593221,
+      "postedAt": 1796653866,
       "tags": [
-        "Engineering"
+        "Remote",
+        "Customer Service"
       ],
-      "summary": "About Us Launched in 2019, Constructor is an AI-first search and discovery platform that helps hundreds of millions of shoppers find the right products at the right time and enables leading global e-commerce companies to drive meaningful revenue and conversion"
+      "summary": "Du möchtest von überall auf der Welt arbeiten und dabei flexibel bleiben? - Dann bist du bei uns genau richtig! Wir suchen talentierte und motivierte Freelancer, die außerhalb der EU leben und arbeiten möchten! Wir gehören zu den führenden Anbietern für innova"
+    },
+    {
+      "id": "arbeitnow:founding-engineer-at-ai-legal-tech-berlin-327121",
+      "title": "Founding Engineer @ AI Legal Tech (m/f/d)",
+      "org": "Polara",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/polara/founding-engineer-at-ai-legal-tech-berlin-327121",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796652061,
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "summary": "About us We’re a team of serial entrepreneurs who have built and scaled companies before and we’re starting again. Our next venture tackles a problem every founder knows: protecting your brand is slow, expensive and confusing. We combine smart technology with "
+    },
+    {
+      "id": "arbeitnow:ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+      "title": "AI & Digital Operations Intern (f/m/d) - voluntary internship, up to 3 months",
+      "org": "Millibar Technologies",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796652061,
+      "tags": [
+        "Remote",
+        "Data Scientist"
+      ],
+      "summary": "About Millibar Technologies Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities. What you'll do Support the founder & team with researc"
+    },
+    {
+      "id": "arbeitnow:werkstudent-online-events-support-remote-berlin-104100",
+      "title": "Werkstudent Online Events & Support - remote (m/w/d)",
+      "org": "meetyoo conferencing GmbH",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/meetyoo-conferencing-gmbh/werkstudent-online-events-support-remote-berlin-104100",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796652061,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Teilzeit / Werkstudent (Remote & Berlin-Mitte) Die meetyoo conferencing GmbH ist professioneller Anbieter für Webcasts, virtuelle Events und Telefonkonferenzen. Über 3.000 Kunden aller Größenordnungen und Branchen setzen auf unsere Lösungen. Vom Berliner Offic"
+    },
+    {
+      "id": "arbeitnow:social-media-intern-voluntary-internship-up-to-3-months-berlin-268790",
+      "title": "Social Media Intern (f/m/d) - voluntary internship, up to 3 months",
+      "org": "Millibar Technologies",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/social-media-intern-voluntary-internship-up-to-3-months-berlin-268790",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796652061,
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "summary": "About Millibar Technologies Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities. What you will do You will shape and execute our social"
+    },
+    {
+      "id": "arbeitnow:pharmacien-contrat-freelance-anywhere-in-france-317446",
+      "title": "Pharmacien (contrat freelance) 🇫🇷",
+      "org": "Alan",
+      "role": "project",
+      "location": "Anywhere in France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/pharmacien-contrat-freelance-anywhere-in-france-317446",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796679613,
+      "tags": [
+        "Medical Team"
+      ],
+      "summary": "🐻 Qui est Alan ? En France, des millions de personnes renoncent aux soins faute de temps, d'accès ou de moyens. Alan est né pour changer ça, en combinant assurance santé et clinique virtuelle dans une seule application pour devenir un vrai partenaire santé. \ud83d"
+    },
+    {
+      "id": "arbeitnow:care-expert-france-anywhere-in-france-382301",
+      "title": "Care Expert - France 🇫🇷",
+      "org": "Alan",
+      "role": "training",
+      "location": "Anywhere in France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/care-expert-france-anywhere-in-france-382301",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796679612,
+      "tags": [
+        "Care"
+      ],
+      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe"
     },
     {
       "id": "arbeitnow:remote-ev-field-service-engineer-north-of-france-114023",
@@ -309,55 +248,71 @@
       "summary": "Your mission Bonjour et bienvenue à Sungrow! We are looking for an EV Field Service Engineer to help deliver reliable, high-performing charging solutions across North of France . Curious what this is all about? Let’s dive right in: Monitor commissioned EV char"
     },
     {
-      "id": "arbeitnow:remote-regional-sales-director-france-328837",
-      "title": "Regional Sales Director - France",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-regional-sales-director-france-328837",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796594124,
-      "tags": [
-        "EMEA - Enterprise"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:responsable-des-vues-et-creations-video-ia-et-ugc-bordeaux-353812",
-      "title": "Responsable des vues · ET Créations (vidéo, IA et UGC)",
-      "org": "Eva Travel",
-      "role": "marketing",
-      "location": "Bordeaux",
-      "url": "https://www.arbeitnow.fr/jobs/companies/eva-travel/responsable-des-vues-et-creations-video-ia-et-ugc-bordeaux-353812",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796569262,
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "summary": "Tu sais faire des vues ? Chez nous, chaque vue qualifiée te rapporte. ET Créations, c'est ma marque de mode : des pièces ajustables qu'on porte de mille façons. Notre produit phare, Ton Indispensable, est un haut qui se porte de dizaines de manières différente"
-    },
-    {
-      "id": "arbeitnow:directrice-ou-directeur-general-et-creations-mode-international-bordeaux-251704",
-      "title": "Directrice ou directeur général · ET Créations (mode, international)",
-      "org": "Eva Travel",
+      "id": "arbeitnow:java-amp-python-amp-edgecomputing-embedded-engineer-im-bahnumfeld-76084-winterthur-3373",
+      "title": "Java & Python & Edgecomputing/embedded Engineer im Bahnumfeld (76084)",
+      "org": "IQ Plus AG",
       "role": "project",
-      "location": "Bordeaux",
-      "url": "https://www.arbeitnow.fr/jobs/companies/eva-travel/directrice-ou-directeur-general-et-creations-mode-international-bordeaux-251704",
+      "location": "Winterthur",
+      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/java-amp-python-amp-edgecomputing-embedded-engineer-im-bahnumfeld-76084-winterthur-3373",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796569262,
+      "postedAt": 1796665660,
       "tags": [
         "Remote",
-        "Directors",
-        "Chief Executives"
+        "Software Development"
       ],
-      "summary": "Plus d'un million d'euros de ventes, en partant de zéro. Maintenant, on fait exploser ET Créations à l'international, avec une toute petite équipe et l'IA. Je cherche la personne qui va diriger la marque avec moi. Tu as les compétences et tu as envie d'un gran"
+      "summary": "Wir suchen einen erfahrenen Java & Python Engineer im Bahnumfeld. Das Projekt FISpro verfolgt das Ziel, eine moderne und zukunftsfähige zentrale und fahrzeugseitige Plattform für die Fahrgastinformation aufzubauen. Dazu zählen einheitliche und konsistente Info"
+    },
+    {
+      "id": "arbeitnow:remote-senior-integrity-engineer-tricht-19744",
+      "title": "Senior Integrity Engineer",
+      "org": "Intero Integrity Services",
+      "role": "training",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.nl/jobs/companies/intero-integrity-services/remote-senior-integrity-engineer-tricht-19744",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796689901,
+      "tags": [
+        "UT Inspection Business",
+        "Remote"
+      ],
+      "summary": "Senior Integrity Engineer Europe | Remote (hybrid near an Intero office) | 32-40 hours An inspection shows a client what is wrong. You show them what to do about it. Are you the integrity engineer people turn to when the inspection data is in and a decision ha"
+    },
+    {
+      "id": "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-387309",
+      "title": "Senior Product Designer (Remote in Europe)",
+      "org": "Finom",
+      "role": "marketing",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-387309",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796645271,
+      "tags": [
+        "Product Design"
+      ],
+      "summary": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking "
+    },
+    {
+      "id": "remotive:2091168",
+      "title": "US Remote Patient Care Advocate (Customer Service)",
+      "org": "VXI Global Solutions",
+      "role": "training",
+      "location": "USA",
+      "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
+      "source": "Remotive",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": "2026-12-05T15:00:35",
+      "tags": [
+        "healthcare",
+        "insurance"
+      ],
+      "summary": "Job Title: Patient Care Advocate Job Location: Remote About Us: We are a dedicated team focused on improving access to affordable prescription medications for patients. By partnering with insurance companies, healthcare providers, and pharmacies, we work to re"
     },
     {
       "id": "remotive:1185979",
@@ -472,33 +427,6 @@
         "Inside Sales"
       ],
       "summary": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
-    },
-    {
-      "id": "remotive:2091045",
-      "title": "Tier III Service Desk Engineer",
-      "org": "Unio Digital",
-      "role": "training",
-      "location": "Worldwide",
-      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-      "source": "Remotive",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": "2026-11-07T01:10:55",
-      "tags": [
-        "azure",
-        "cisco",
-        "security",
-        "video",
-        "documentation",
-        "hardware",
-        "helpdesk",
-        "onboarding",
-        "MSP",
-        "ticketing",
-        "Microsoft 365",
-        "IT systems"
-      ],
-      "summary": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an "
     }
   ]
 }
