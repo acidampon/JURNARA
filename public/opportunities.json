@@ -1,15 +1,159 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T02:15:59.880Z",
+  "updatedAt": "2026-12-08T18:44:26.008Z",
   "sourceCount": 2,
-  "totalFetched": 314,
-  "relevantCount": 23,
+  "totalFetched": 315,
+  "relevantCount": 49,
   "sources": [
     "Arbeitnow",
     "Remotive"
   ],
   "sourceErrors": [],
   "jobs": [
+    {
+      "id": "arbeitnow:principal-configuration-manager-munich-396091",
+      "title": "Principal Configuration Manager",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/principal-configuration-manager-munich-396091",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796733621,
+      "tags": [
+        "Finance"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. The Role As Principal Configuration Manager in our Digital team, you will own how TEC identifies, controls, accounts for and audits the configuration of its products across Nyx, Storm an"
+    },
+    {
+      "id": "arbeitnow:senior-software-system-engineer-munich-61822",
+      "title": "Senior Software System Engineer",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-software-system-engineer-munich-61822",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796733621,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are seeking a highly motivated and experienced Senior Software System Engineer to support the certification activities of the flight software for the Nyx program. You will work in a d"
+    },
+    {
+      "id": "arbeitnow:tps-intern-bordeaux-45542",
+      "title": "TPS Intern",
+      "org": "The Exploration Company",
+      "role": "training",
+      "location": "Bordeaux, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/tps-intern-bordeaux-45542",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796733620,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We want you as talented TPS Intern to help us in our mission by supporting the Thermal Protection System (TPS) team by developing tools and processes needed to refurbish and repair TPS m"
+    },
+    {
+      "id": "arbeitnow:python-software-engineer-candidates-based-in-the-netherlands-amsterdam-357450",
+      "title": "Python Software Engineer (Candidates Based in the Netherlands)",
+      "org": "Wypoon",
+      "role": "training",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/python-software-engineer-candidates-based-in-the-netherlands-amsterdam-357450",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796699321,
+      "tags": [
+        "Back-end"
+      ],
+      "summary": "Are you an experienced Python Software Engineer with a passion for developing high-quality, scalable back-end solutions? Join our team to work on challenging projects using cutting-edge technologies for leading companies in the Netherlands and Belgium! As part"
+    },
+    {
+      "id": "arbeitnow:mobile-developer-candidates-based-in-the-netherlands-only-amsterdam-369073",
+      "title": "Mobile Developer (Candidates Based in the Netherlands Only)",
+      "org": "Wypoon",
+      "role": "training",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/mobile-developer-candidates-based-in-the-netherlands-only-amsterdam-369073",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796699321,
+      "tags": [
+        "Mobile"
+      ],
+      "summary": "Are you a mobile developer with a passion for creating seamless user experiences? Join us as a Mobile Developer (iOS or Android) and help shape the next generation of mobile applications for leading global clients. Whether your expertise lies in Swift (iOS) or"
+    },
+    {
+      "id": "arbeitnow:machine-learning-engineer-cloud-mlops-genai-relocation-provided-amsterdam-126520",
+      "title": "Machine Learning Engineer – Cloud | MLOps | GenAI (Relocation provided)",
+      "org": "Wypoon",
+      "role": "training",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/machine-learning-engineer-cloud-mlops-genai-relocation-provided-amsterdam-126520",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796699321,
+      "tags": [
+        "Machine Learning Engineer"
+      ],
+      "summary": "Are you a Machine Learning Engineer with a passion for building real-world, production-grade AI solutions in the cloud? At Wypoon Technologies, we’re expanding our network of skilled ML Engineers to support leading clients across the Netherlands. From predicti"
+    },
+    {
+      "id": "arbeitnow:azure-devops-engineer-relocation-provided-amsterdam-5737",
+      "title": "Azure Devops Engineer (Relocation Provided)",
+      "org": "Wypoon",
+      "role": "training",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/azure-devops-engineer-relocation-provided-amsterdam-5737",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796699321,
+      "tags": [
+        "DevOps/Cloud Engineer"
+      ],
+      "summary": "Shape the Future of Digital Identity Management for our clients with Wypoon Technologies Are you a dedicated Azure DevOps Engineer ready to make an impact? Join us as an Azure DevOps Engineer and become a vital contributor to our mission of delivering robust a"
+    },
+    {
+      "id": "arbeitnow:ai-platform-engineer-azure-ai-infrastructure-relocation-provided-amsterdam-429921",
+      "title": "AI Platform Engineer – Azure & AI Infrastructure (Relocation Provided)",
+      "org": "Wypoon",
+      "role": "training",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/ai-platform-engineer-azure-ai-infrastructure-relocation-provided-amsterdam-429921",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796699321,
+      "tags": [
+        "DevOps/Cloud Engineer"
+      ],
+      "summary": "We are looking for an experienced AI Platform Engineer to join the AI Infrastructure team of a large enterprise organization in the Netherlands. The team provides the infrastructure, services and reusable capabilities that enable AI and Generative AI developme"
+    },
+    {
+      "id": "arbeitnow:ai-engineer-azure-generative-ai-relocation-provided-amsterdam-86584",
+      "title": "AI Engineer – Azure & Generative AI (Relocation Provided)",
+      "org": "Wypoon",
+      "role": "training",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/ai-engineer-azure-generative-ai-relocation-provided-amsterdam-86584",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796699321,
+      "tags": [
+        "AI Engineer"
+      ],
+      "summary": "Are you an AI Engineer passionate about building and deploying scalable AI solutions in real-world environments? At Wypoon Technologies, we're looking for experienced AI Engineers to help enterprise organizations develop, deploy, and scale innovative AI applic"
+    },
     {
       "id": "arbeitnow:staff-applied-ai-engineer-autonomous-supply-chains-amsterdam-268144",
       "title": "Staff Applied AI Engineer, Autonomous Supply Chains",
@@ -27,225 +171,488 @@
       "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Flexport:&nbsp;&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be mo"
     },
     {
-      "id": "arbeitnow:remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-139678",
-      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
-      "org": "Kevin Kehr",
-      "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-139678",
+      "id": "arbeitnow:senior-sap-btp-cloud-solution-architect-berlin-90586",
+      "title": "Senior SAP BTP Cloud Solution Architect (m/w/d)",
+      "org": "mi.ro Personalvermittlung",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/senior-sap-btp-cloud-solution-architect-berlin-90586",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796668292,
+      "postedAt": 1796745670,
       "tags": [
-        "Remote"
+        "Remote",
+        "SAP/ERP Consulting",
+        "Development"
       ],
-      "summary": "Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching und einem klaren Weg i"
+      "summary": "Ihre Aufgaben - SAP BTP Solution Architect In dieser anspruchsvollen und vielseitigen Position übernehmen Sie eine zentrale Rolle bei der Konzeption, Gestaltung und Umsetzung zukunftsorientierter Software- und Lösungsarchitekturen. Als erfahrener SAP BTP Solut"
     },
     {
-      "id": "arbeitnow:remote-senior-platform-engineer-berlin-253135",
-      "title": "Senior Platform Engineer (m/w/d)",
-      "org": "Recare Deutschland GmbH",
+      "id": "arbeitnow:remote-strategic-partnerships-lead-280261",
+      "title": "Strategic Partnerships Lead",
+      "org": "Mymoneymatters",
       "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/mymoneymatters/remote-strategic-partnerships-lead-280261",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796744428,
+      "tags": [
+        "Sales"
+      ],
+      "summary": "Money stress is the biggest productivity killer in the workplace - My Money Matters exists to change that. We're building an app that improves employees' finances automatically every pay day - giving them financial tools that directly improve their financial h"
+    },
+    {
+      "id": "arbeitnow:remote-director-of-marketing-berlin-338149",
+      "title": "Director of Marketing",
+      "org": "ScholarshipOwl",
+      "role": "training",
       "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-platform-engineer-berlin-253135",
+      "url": "https://www.arbeitnow.com/jobs/companies/scholarshipowl/remote-director-of-marketing-berlin-338149",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796668288,
+      "postedAt": 1796743886,
       "tags": [
-        "Engineering",
+        "Marketing",
         "Remote"
       ],
-      "summary": "As one of the leading German HealthTech companies, we are reshaping discharge management – technology-driven, patient-centered, and free from bureaucracy. In addition to our market-leading SaaS platform, we develop AI solutions that radically simplify processe"
+      "summary": "About ScholarshipOwl ScholarshipOwl is the largest scholarship marketplace in the US, using AI to connect 14 million students who are looking for scholarships with companies that are looking for students. Our mission is to make education financing more accessi"
     },
     {
-      "id": "arbeitnow:werkstudent-content-creation-frankfurt-am-main-358580",
-      "title": "Werkstudent Content Creation (m/w/d)",
-      "org": "YZ Media",
-      "role": "marketing",
-      "location": "Frankfurt am Main",
-      "url": "https://www.arbeitnow.com/jobs/companies/yz-media/werkstudent-content-creation-frankfurt-am-main-358580",
+      "id": "arbeitnow:remote-senior-product-manager-growth-cologne-366098",
+      "title": "Senior Product Manager Growth (f/m/d)",
+      "org": "Trusted Shops SE (DE)",
+      "role": "training",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/trusted-shops-se-de/remote-senior-product-manager-growth-cologne-366098",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796666446,
+      "postedAt": 1796743884,
       "tags": [
-        "Remote",
-        "Social Media Manager"
+        "Tech",
+        "Remote"
       ],
-      "summary": "Wir richten unsere Marke Studentenstoff - bekannt aus Instagram - strategisch neu aus. Hierzu suchen wir Content Creator, welche langfristig mit uns zusammenarbeiten wollen und im Bestfall langfristig Management-Positionen übernehmen. Aufgaben Als Content Crea"
+      "summary": "Trusted Shops creates digital trust between people, businesses, and AI Agents. Every day, millions of consumers rely on our solutions to make confident online decisions, while businesses use our products to build trust, strengthen customer relationships, and g"
     },
     {
-      "id": "arbeitnow:werkstudent-rpa-automatisierung-im-marketing-teilzeit-remote-oder-hybrid-hamburg-323852",
-      "title": "Werkstudent (m/w/d) RPA-Automatisierung im Marketing | Teilzeit | Remote oder Hybrid",
-      "org": "DIU MarTech Solutions GmbH",
-      "role": "marketing",
-      "location": "Hamburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/diu-martech-solutions-gmbh/werkstudent-rpa-automatisierung-im-marketing-teilzeit-remote-oder-hybrid-hamburg-323852",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796655675,
-      "tags": [
-        "Software Development"
-      ],
-      "summary": "DIU ist IT-Dienstleister für MarTech-Lösungen (Marketing Technology: Technologien, mit denen Marketing- und Content-Prozesse geplant, automatisiert und ausgespielt werden) sowie AI & Cloud Services mit einer über 25-jährigen Tradition. An unseren zwei Standort"
-    },
-    {
-      "id": "arbeitnow:grunderin-im-inkubator-fur-klima-und-gemeinwohl-berlin-296089",
-      "title": "Gründer:in im Inkubator für Klima und Gemeinwohl",
-      "org": "WE venture",
+      "id": "arbeitnow:microsoft-principle-project-manager-berlin-436251",
+      "title": "Microsoft Principle Project Manager (m/w/d)",
+      "org": "mi.ro Personalvermittlung",
       "role": "project",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/we-venture/grunderin-im-inkubator-fur-klima-und-gemeinwohl-berlin-296089",
+      "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/microsoft-principle-project-manager-berlin-436251",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796655674,
+      "postedAt": 1796743855,
       "tags": [
         "Remote",
-        "Directors",
-        "Chief Executives"
+        "Project Management"
       ],
-      "summary": "Einleitung Du suchst gerade ein Praktikum, hast aber eigentlich eine eigene Idee im Kopf, die gegen die Klimakrise oder ein gesellschaftliches Problem hilft? Dann teste sie, bevor du sie wieder vergisst. WE venture ist das kostenlose Gründungsprogramm von WE a"
+      "summary": "Krisenprojekte | Microsoft-Technologien | Turnaround-Management Hier übernehmen Sie Verantwortung für strategisch wichtige Microsoft-Großprojekte, die aus dem Takt geraten sind – und bringen sie mit Ihrer Erfahrung, Führungskraft und klarem Kurs zurück auf Erf"
     },
     {
-      "id": "arbeitnow:freelancer-als-kundenberater-eu-non-eu-gesucht-100-remote-hamburg-491312",
-      "title": "Freelancer als Kundenberater (m/w/d) EU & NON EU gesucht - 100 % Remote",
-      "org": "hey contact heroes GmbH",
+      "id": "arbeitnow:it-krisenmanager-all-genders-gesucht-bring-grossprojekte-zuruck-auf-kurs-berlin-49022",
+      "title": "IT-Krisenmanager (all genders) gesucht: Bring Großprojekte zurück auf Kurs!",
+      "org": "mi.ro Personalvermittlung",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/it-krisenmanager-all-genders-gesucht-bring-grossprojekte-zuruck-auf-kurs-berlin-49022",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796743855,
+      "tags": [
+        "Remote",
+        "Project Management"
+      ],
+      "summary": "(Senior) IT-Program Manager (all genders) – Ihre Expertise ist gefragt, wenn andere nicht mehr weiter wissen\" Willkommen im Havariemanagement für Softwareentwicklungs- und Integrationsprojekte. Aufgaben Als erfahrener Projekt- oder Program Manager für Software"
+    },
+    {
+      "id": "arbeitnow:senior-it-projectmanager-all-genders-microsoft-grossprojekte-berlin-300417",
+      "title": "Senior IT-Projectmanager (all genders): Microsoft-Großprojekte",
+      "org": "mi.ro Personalvermittlung",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/senior-it-projectmanager-all-genders-microsoft-grossprojekte-berlin-300417",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796743855,
+      "tags": [
+        "Remote",
+        "Project Management"
+      ],
+      "summary": "Diese Position ist weit mehr als klassische Projektleitung. Hier übernehmen Sie die eigenständige Gesamtverantwortung für strategisch bedeutende Microsoft-Großprojekte. Mit Ihrer Erfahrung, ausgeprägten Führungskompetenz und einem souveränen Blick für das Wese"
+    },
+    {
+      "id": "arbeitnow:softwareprojekt-retter-gesucht-bring-kritische-projekte-zuruck-auf-erfolgskurs-berlin-368124",
+      "title": "Softwareprojekt-Retter (m/w/d) gesucht: Bring kritische Projekte zurück auf Erfolgskurs",
+      "org": "mi.ro Personalvermittlung",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/softwareprojekt-retter-gesucht-bring-kritische-projekte-zuruck-auf-erfolgskurs-berlin-368124",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796743854,
+      "tags": [
+        "Remote",
+        "Project Management"
+      ],
+      "summary": "IT-Turnaround Manager (all genders): Übernimm das Steuer, wenn Millionenprojekte ins Wanken geraten! Aufgaben Als versierter Projekt- oder Programmmanager übernimmst Du eine Schlüsselrolle bei der Neuausrichtung anspruchsvoller IT-Projekte im Softwarebereich –"
+    },
+    {
+      "id": "arbeitnow:freelance-german-speaking-usability-test-moderator-berlin-235273",
+      "title": "Freelance German-Speaking Usability Test Moderator",
+      "org": "Global App Testing",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/global-app-testing/freelance-german-speaking-usability-test-moderator-berlin-235273",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796742068,
+      "tags": [
+        "Remote",
+        "Media",
+        "Screen and Web Design"
+      ],
+      "summary": "About Global App Testing Global App Testing provides on-demand crowdtesting by combining automation and intelligent crowdsourcing with over 60,000 professional testers across 150+ countries. Leading brands rely on this approach for fast and accurate test resul"
+    },
+    {
+      "id": "arbeitnow:senior-backend-engineer-berlin-1887",
+      "title": "Senior Backend Engineer",
+      "org": "Medicoda",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/medicoda/senior-backend-engineer-berlin-1887",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796742067,
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "summary": "About Medicoda Growing cost pressure in the German healthcare system presents hospitals with a major challenge: they must meet increasingly complex requirements to receive full and accurate payment for the care they provide. At the same time, more than 80 perc"
+    },
+    {
+      "id": "arbeitnow:junior-technical-b2b-support-elektrotechnik-im-innendienst-berlin-140164",
+      "title": "Junior Technical B2B Support / Elektrotechnik im Innendienst (m/w/d)",
+      "org": "1KOMMA5˚",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/junior-technical-b2b-support-elektrotechnik-im-innendienst-berlin-140164",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796738468,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "1KOMMA5° Bei 1KOMMA5° verfolgen wir eine Vision: Living on wind and sunlight forever for free . Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei? Wir bringen regionales Handwerk und skalierbare Software zusammen: Solar, Speicher, W"
+    },
+    {
+      "id": "arbeitnow:customer-success-manager-enova-editor-berlin-195200",
+      "title": "Customer Success Manager (m/w/d) eNoVA-Editor",
+      "org": "N12h Digital GmbH",
       "role": "support",
-      "location": "Hamburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/freelancer-als-kundenberater-eu-non-eu-gesucht-100-remote-hamburg-491312",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/n12h-digital-gmbh/customer-success-manager-enova-editor-berlin-195200",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796653866,
+      "postedAt": 1796738467,
       "tags": [
         "Remote",
         "Customer Service"
       ],
-      "summary": "Du möchtest von überall auf der Welt arbeiten und dabei flexibel bleiben? - Dann bist du bei uns genau richtig! Wir suchen talentierte und motivierte Freelancer, die außerhalb der EU leben und arbeiten möchten! Wir gehören zu den führenden Anbietern für innova"
+      "summary": "Über N12h Digital GmbH Wir sind die N12h GmbH aus Stuttgart und machen Verwaltungen, Hochschulen und Unternehmen digitaler. Wir beraten, unterstützen im Betrieb, schulen und bauen Lösungen mit formcycle und n8n - und nun den eNoVA-Editor. Über den Job Das eNoV"
     },
     {
-      "id": "arbeitnow:founding-engineer-at-ai-legal-tech-berlin-327121",
-      "title": "Founding Engineer @ AI Legal Tech (m/f/d)",
-      "org": "Polara",
+      "id": "arbeitnow:senior-sea-google-ads-account-manager-berlin-12705",
+      "title": "Senior SEA / Google Ads Account Manager (m/w/d)",
+      "org": "A-LEVEL",
       "role": "marketing",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/polara/founding-engineer-at-ai-legal-tech-berlin-327121",
+      "url": "https://www.arbeitnow.com/jobs/companies/a-level/senior-sea-google-ads-account-manager-berlin-12705",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796652061,
+      "postedAt": 1796736721,
       "tags": [
         "Remote",
-        "Software Development"
+        "Online Marketing"
       ],
-      "summary": "About us We’re a team of serial entrepreneurs who have built and scaled companies before and we’re starting again. Our next venture tackles a problem every founder knows: protecting your brand is slow, expensive and confusing. We combine smart technology with "
+      "summary": "Du führst ein eigenes Portfolio von rund 8–10 E-Commerce-Kunden ab 1 Mio. € Jahresumsatz – von der Kontostrategie bis zum Kundencall. Für die Online-Shops, mit denen wir arbeiten, ist Google Ads kein Kanal unter vielen. Es ist einer ihrer wichtigsten Umsatzmot"
     },
     {
-      "id": "arbeitnow:ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
-      "title": "AI & Digital Operations Intern (f/m/d) - voluntary internship, up to 3 months",
-      "org": "Millibar Technologies",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+      "id": "arbeitnow:remote-vp-federal-strategy-partnership-183124",
+      "title": "VP Federal Strategy & Partnership",
+      "org": "Replit",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/replit/remote-vp-federal-strategy-partnership-183124",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796652061,
+      "postedAt": 1796733622,
       "tags": [
-        "Remote",
-        "Data Scientist"
+        "Corporate Affairs"
       ],
-      "summary": "About Millibar Technologies Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities. What you'll do Support the founder & team with researc"
+      "summary": "Replit is the agentic software creation platform that enables anyone to build applications using natural language. With millions of users worldwide, Replit is democratizing software development by removing traditional barriers to application creation. About th"
     },
     {
-      "id": "arbeitnow:werkstudent-online-events-support-remote-berlin-104100",
-      "title": "Werkstudent Online Events & Support - remote (m/w/d)",
-      "org": "meetyoo conferencing GmbH",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/meetyoo-conferencing-gmbh/werkstudent-online-events-support-remote-berlin-104100",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796652061,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "summary": "Teilzeit / Werkstudent (Remote & Berlin-Mitte) Die meetyoo conferencing GmbH ist professioneller Anbieter für Webcasts, virtuelle Events und Telefonkonferenzen. Über 3.000 Kunden aller Größenordnungen und Branchen setzen auf unsere Lösungen. Vom Berliner Offic"
-    },
-    {
-      "id": "arbeitnow:social-media-intern-voluntary-internship-up-to-3-months-berlin-268790",
-      "title": "Social Media Intern (f/m/d) - voluntary internship, up to 3 months",
-      "org": "Millibar Technologies",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/social-media-intern-voluntary-internship-up-to-3-months-berlin-268790",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796652061,
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "summary": "About Millibar Technologies Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities. What you will do You will shape and execute our social"
-    },
-    {
-      "id": "arbeitnow:pharmacien-contrat-freelance-anywhere-in-france-317446",
-      "title": "Pharmacien (contrat freelance) 🇫🇷",
-      "org": "Alan",
+      "id": "arbeitnow:project-manager-sap-fully-remote-munich-361882",
+      "title": "Project Manager SAP (m/w/d) - fully remote",
+      "org": "Roadsurfer",
       "role": "project",
-      "location": "Anywhere in France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alan/pharmacien-contrat-freelance-anywhere-in-france-317446",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/project-manager-sap-fully-remote-munich-361882",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796679613,
+      "postedAt": 1796733621,
       "tags": [
-        "Medical Team"
+        "Product"
       ],
-      "summary": "🐻 Qui est Alan ? En France, des millions de personnes renoncent aux soins faute de temps, d'accès ou de moyens. Alan est né pour changer ça, en combinant assurance santé et clinique virtuelle dans une seule application pour devenir un vrai partenaire santé. \ud83d"
+      "summary": "Why roadsurfer? TEAM SPIRIT & TEAM EVENTS: Look forward to a collegial atmosphere with flat hierarchies, lots of fun and great team spirit FLEX WORK & WORKATION: You are flexible in terms of working hours. Our Flex Work Policy enables you to work from abroad i"
     },
     {
-      "id": "arbeitnow:care-expert-france-anywhere-in-france-382301",
-      "title": "Care Expert - France 🇫🇷",
-      "org": "Alan",
-      "role": "training",
-      "location": "Anywhere in France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alan/care-expert-france-anywhere-in-france-382301",
+      "id": "arbeitnow:remote-head-of-security-173751",
+      "title": "Head of Security",
+      "org": "Rillet",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/rillet/remote-head-of-security-173751",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796679612,
+      "postedAt": 1796733621,
       "tags": [
-        "Care"
+        "Engineering"
       ],
-      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe"
+      "summary": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams. We help companies au"
     },
     {
-      "id": "arbeitnow:remote-ev-field-service-engineer-north-of-france-114023",
-      "title": "EV Field Service Engineer (North of France)",
-      "org": "Sungrow Europe - Welcome traveler!",
-      "role": "training",
-      "location": "France - remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/sungrow-europe-welcome-traveler/remote-ev-field-service-engineer-north-of-france-114023",
+      "id": "arbeitnow:remote-account-manager-germany-106106",
+      "title": "Account Manager, Germany (m/w/d)",
+      "org": "Pallon.com",
+      "role": "marketing",
+      "location": "Germany / Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/palloncom/remote-account-manager-germany-106106",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796613173,
+      "postedAt": 1796733619,
       "tags": [
-        "EV Charging",
-        "stations",
-        "charging",
-        "electrical",
-        "engineering"
+        "Sales"
       ],
-      "summary": "Your mission Bonjour et bienvenue à Sungrow! We are looking for an EV Field Service Engineer to help deliver reliable, high-performing charging solutions across North of France . Curious what this is all about? Let’s dive right in: Monitor commissioned EV char"
+      "summary": "💧 About Pallon At Pallon, a spin-off from ETH Zurich, we build AI that automatically codes defects in sewer and manhole inspection videos and helps cities decide when and how to rehabilitate their pipes. By providing more precise, objective data, we help fix "
+    },
+    {
+      "id": "arbeitnow:remote-business-analyst-440521",
+      "title": "Business Analyst",
+      "org": "Ideasoft",
+      "role": "project",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-business-analyst-440521",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796733618,
+      "tags": [
+        "BA / Product Management"
+      ],
+      "summary": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep blockchain expertise with "
+    },
+    {
+      "id": "arbeitnow:remote-open-application-join-our-talent-community-384853",
+      "title": "Open Application – Join Our Talent Community",
+      "org": "Ideasoft",
+      "role": "project",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-open-application-join-our-talent-community-384853",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796733618,
+      "tags": [
+        "Talent Pool"
+      ],
+      "summary": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep blockchain expertise with "
+    },
+    {
+      "id": "arbeitnow:remote-nodejs-engineer-blockchain-experience-383696",
+      "title": "Node.js Engineer (blockchain experience)",
+      "org": "Ideasoft",
+      "role": "training",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-nodejs-engineer-blockchain-experience-383696",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796733618,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep blockchain expertise with "
+    },
+    {
+      "id": "arbeitnow:remote-frontend-engineer-310503",
+      "title": "Frontend Engineer",
+      "org": "Ideasoft",
+      "role": "project",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-frontend-engineer-310503",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796733618,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep blockchain expertise with "
+    },
+    {
+      "id": "arbeitnow:senior-sap-ewm-berater-berlin-82342",
+      "title": "Senior SAP-EWM-Berater (m/w/d)",
+      "org": "NXT Hero GmbH",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/nxt-hero-gmbh/senior-sap-ewm-berater-berlin-82342",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796733057,
+      "tags": [
+        "Remote",
+        "SAP/ERP Consulting",
+        "Development"
+      ],
+      "summary": "Für ein international tätiges IT-Beratungshaus mit Schwerpunkt auf SAP-Transformationen suchen wir einen erfahrenen SAP-EWM-Berater. Du arbeitest direkt in Kundenprojekten und begleitest Unternehmen bei der Konzeption und Umsetzung moderner Lagerlogistiklösung"
+    },
+    {
+      "id": "arbeitnow:performance-marketing-managerin-meta-google-ads-teilzeit-oder-freelance-remote-moglich-berlin-332060",
+      "title": "Performance Marketing Manager:in (Meta & Google Ads) – Teilzeit oder Freelance, remote möglich",
+      "org": "flowbild",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/flowbild/performance-marketing-managerin-meta-google-ads-teilzeit-oder-freelance-remote-moglich-berlin-332060",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796731271,
+      "tags": [
+        "Remote",
+        "Online Marketing"
+      ],
+      "summary": "Über flowbild flowbild ist eine Video- und Social-Media-Agentur am Bodensee. Wir produzieren Content, der gut aussieht und verkauft – und suchen jemanden, der unsere Kampagnen dahinter sauber steuert. Teilzeit (10–15 h/Woche) oder auf Freelance-Basis, remote o"
+    },
+    {
+      "id": "arbeitnow:customer-success-manager-uk-london-285815",
+      "title": "Customer Success Manager (UK)",
+      "org": "Onestock",
+      "role": "training",
+      "location": "Remote - UKI",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/onestock/customer-success-manager-uk-london-285815",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796744429,
+      "tags": [
+        "Customer Success"
+      ],
+      "summary": "Join OneStock: Let’s shape the future of retail together! 🚀 The Context A French software vendor and European leader, OneStock develops a business-critical Order Management System (OMS) for the retail industry. Our mission: unify physical and digital stocks t"
+    },
+    {
+      "id": "arbeitnow:remote-technical-customer-support-engineer-uk-386361",
+      "title": "Technical Customer Support Engineer, UK",
+      "org": "Hercules",
+      "role": "support",
+      "location": "Remote - UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hercules/remote-technical-customer-support-engineer-uk-386361",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796744427,
+      "tags": [
+        "Customer Support"
+      ],
+      "summary": "What are we looking for? We’re hiring a Technical Support Engineer to help our top customers successful build and scale their apps. What will you do? Help resolve issues with customer apps: Our customers are non-technical. When Hercules' AI agent fails them, t"
+    },
+    {
+      "id": "arbeitnow:remote-sales-development-representative-iberia-325667",
+      "title": "Sales Development Representative, Iberia",
+      "org": "Constructor",
+      "role": "training",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-development-representative-iberia-325667",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796744427,
+      "tags": [
+        "Sales"
+      ],
+      "summary": "About Us Constructor is the next-generation platform for search and discovery in ecommerce, built to explicitly optimize for metrics like revenue, conversion rate, and profit. Our search engine is entirely invented in-house utilizing transformers and generativ"
+    },
+    {
+      "id": "arbeitnow:remote-responsable-commercial-epi-h-f-bordeaux-442329",
+      "title": "Responsable commercial EPI H/F",
+      "org": "RH Partners",
+      "role": "project",
+      "location": "Poste à distance",
+      "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/remote-responsable-commercial-epi-h-f-bordeaux-442329",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796711480,
+      "tags": [
+        "Commerce et Vente",
+        "Remote"
+      ],
+      "summary": "L’entreprise Notre client est un groupe belge reconnu à l’échelle européenne pour son expertise dans les équipements de protection individuelle. À travers sa marque SIP Protection, il conçoit des vêtements et équipements techniques dédiés aux professionnels de"
+    },
+    {
+      "id": "arbeitnow:remote-responsable-commercial-epi-h-f-dijon-184434",
+      "title": "Responsable commercial EPI H/F",
+      "org": "RH Partners",
+      "role": "project",
+      "location": "Poste à distance",
+      "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/remote-responsable-commercial-epi-h-f-dijon-184434",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796711480,
+      "tags": [
+        "Commerce et Vente",
+        "Remote"
+      ],
+      "summary": "L’entreprise Notre client est un groupe belge reconnu à l’échelle européenne pour son expertise dans les équipements de protection individuelle. À travers sa marque SIP Protection, il conçoit des vêtements et équipements techniques dédiés aux professionnels de"
+    },
+    {
+      "id": "arbeitnow:ai-operations-monitor-digital-operations-incident-response-zurich-389442",
+      "title": "AI Operations Monitor – Digital Operations & Incident Response",
+      "org": "Lightly AG",
+      "role": "support",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796727662,
+      "tags": [
+        "Remote",
+        "Applications Administration"
+      ],
+      "summary": "Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and visual inspection. We’re l"
     },
     {
       "id": "arbeitnow:java-amp-python-amp-edgecomputing-embedded-engineer-im-bahnumfeld-76084-winterthur-3373",
@@ -282,20 +689,31 @@
       "summary": "Senior Integrity Engineer Europe | Remote (hybrid near an Intero office) | 32-40 hours An inspection shows a client what is wrong. You show them what to do about it. Are you the integrity engineer people turn to when the inspection data is in and a decision ha"
     },
     {
-      "id": "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-387309",
-      "title": "Senior Product Designer (Remote in Europe)",
-      "org": "Finom",
-      "role": "marketing",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-387309",
-      "source": "Arbeitnow",
+      "id": "remotive:2091045",
+      "title": "Tier III Service Desk Engineer",
+      "org": "Unio Digital",
+      "role": "training",
+      "location": "Worldwide",
+      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+      "source": "Remotive",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796645271,
+      "postedAt": "2026-12-07T01:10:52",
       "tags": [
-        "Product Design"
+        "azure",
+        "cisco",
+        "security",
+        "video",
+        "documentation",
+        "hardware",
+        "helpdesk",
+        "onboarding",
+        "MSP",
+        "ticketing",
+        "Microsoft 365",
+        "IT systems"
       ],
-      "summary": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking "
+      "summary": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an "
     },
     {
       "id": "remotive:2091168",
@@ -427,6 +845,22 @@
         "Inside Sales"
       ],
       "summary": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
+    },
+    {
+      "id": "arbeitnow:head-of-accounting-berlin-331203",
+      "title": "Head of Accounting",
+      "org": "Pergolux",
+      "role": "project",
+      "location": "Berlin | Global Team",
+      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/head-of-accounting-berlin-331203",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796733620,
+      "tags": [
+        "Finance"
+      ],
+      "summary": "As Head of Accounting , you will lead and shape the group-wide accounting function, ensuring accurate, compliant, and timely financial reporting across all PERGOLUX entities. This role carries end-to-end responsibility for group and local accounting, team lead"
     }
   ]
 }
