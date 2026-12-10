@@ -1,15 +1,83 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:39:22.000Z",
+  "updatedAt": "2026-12-10T03:18:33.054Z",
   "sourceCount": 2,
   "totalFetched": 313,
-  "relevantCount": 34,
+  "relevantCount": 39,
   "sources": [
     "Arbeitnow",
     "Remotive"
   ],
   "sourceErrors": [],
   "jobs": [
+    {
+      "id": "arbeitnow:research-scientist-intern-reward-models-reinforcement-learning-london-128081",
+      "title": "Research Scientist Intern - Reward Models & Reinforcement Learning",
+      "org": "Wayve",
+      "role": "training",
+      "location": "London, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/research-scientist-intern-reward-models-reinforcement-learning-london-128081",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796863210,
+      "tags": [
+        "Simulation",
+        "Evaluation",
+        "Validation"
+      ],
+      "summary": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the t"
+    },
+    {
+      "id": "arbeitnow:research-scientist-intern-gaia-world-models-london-196538",
+      "title": "Research Scientist Intern - GAIA World Models",
+      "org": "Wayve",
+      "role": "training",
+      "location": "London, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/research-scientist-intern-gaia-world-models-london-196538",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796863210,
+      "tags": [
+        "Simulation",
+        "Evaluation",
+        "Validation"
+      ],
+      "summary": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the t"
+    },
+    {
+      "id": "arbeitnow:senior-data-scientist-cardiff-391158",
+      "title": "Senior Data Scientist",
+      "org": "Monzo",
+      "role": "training",
+      "location": "Cardiff",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/senior-data-scientist-cardiff-391158",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796853326,
+      "tags": [
+        "Data"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;&lt;em&gt;🚀 We’re on a mission to make money work for everyone.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;We’re waving goodbye to the complicated and confusing ways of traditional banking.&lt;/p&gt; &"
+    },
+    {
+      "id": "arbeitnow:senior-credit-analyst-flex-200620",
+      "title": "Senior Credit Analyst, Flex",
+      "org": "Monzo",
+      "role": "training",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/senior-credit-analyst-flex-200620",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796853326,
+      "tags": [
+        "Borrowing"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;&lt;em&gt;🚀 We’re on a mission to make money work for everyone.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;We’re waving goodbye to the complicated and confusing ways of traditional banking.&lt;/p&gt; &"
+    },
     {
       "id": "arbeitnow:graduate-fpga-engineer-2027-start-amsterdam-467154",
       "title": "Graduate FPGA Engineer (2027 Start)",
@@ -27,456 +95,476 @@
       "summary": "&lt;p data-local-id=\"6618a4c09482\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\" data-pm-slice=\"1 1 []\"&gt;&nbsp;&lt;/p&gt; &lt;p data-renderer-start-pos=\"1\" data-local-id=\"f161c5e0e159\"&gt;As an"
     },
     {
-      "id": "arbeitnow:remote-b2b-marketing-india-341853",
-      "title": "B2B Marketing - India",
-      "org": "ElevenLabs",
+      "id": "arbeitnow:remote-senior-sales-development-representative-dach-koln-114471",
+      "title": "Senior Sales Development Representative DACH",
+      "org": "N2JSoft",
       "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-b2b-marketing-india-341853",
+      "location": "Poste à distance",
+      "url": "https://www.arbeitnow.com/jobs/companies/n2jsoft/remote-senior-sales-development-representative-dach-koln-114471",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796809211,
+      "postedAt": 1796862690,
       "tags": [
-        "Growth"
+        "Marketing",
+        "Remote"
       ],
-      "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-grow"
+      "summary": "N2JSoft ist ein schnell wachsendes, französisches B2B-SaaS-Fintech . Über 220 Mitarbeiter treiben die Digitalisierung von Finanzprozessen voran. Mit über 20.000 Kunden und mehr als 1 Million Nutzern in 98 Ländern ist unsere innovative Lösung N2F auf dem europä"
     },
     {
-      "id": "arbeitnow:remote-software-engineer-applied-ai-464399",
-      "title": "Software Engineer, Applied AI",
-      "org": "Circuithub",
-      "role": "project",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-applied-ai-464399",
+      "id": "arbeitnow:remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-393729",
+      "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "hr",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-393729",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796809208,
+      "postedAt": 1796853095,
       "tags": [
-        "Software Engineering"
+        "Customer Cluster Justice",
+        "Remote"
       ],
-      "summary": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world o"
+      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
     },
     {
-      "id": "arbeitnow:remote-software-engineer-product-324943",
-      "title": "Software Engineer, Product",
-      "org": "Circuithub",
-      "role": "support",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-product-324943",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796809208,
-      "tags": [
-        "Software Engineering"
-      ],
-      "summary": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world o"
-    },
-    {
-      "id": "arbeitnow:remote-software-engineer-front-end-design-153695",
-      "title": "Software Engineer, Front End & Design",
-      "org": "Circuithub",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-front-end-design-153695",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796809208,
-      "tags": [
-        "Software Engineering"
-      ],
-      "summary": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world o"
-    },
-    {
-      "id": "arbeitnow:remote-software-engineer-computer-vision-168372",
-      "title": "Software Engineer, Computer Vision",
-      "org": "Circuithub",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-computer-vision-168372",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796809208,
-      "tags": [
-        "Software Engineering"
-      ],
-      "summary": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world o"
-    },
-    {
-      "id": "arbeitnow:remote-software-engineer-robotics-387379",
-      "title": "Software Engineer, Robotics",
-      "org": "Circuithub",
-      "role": "project",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-robotics-387379",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796809208,
-      "tags": [
-        "Software Engineering"
-      ],
-      "summary": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world o"
-    },
-    {
-      "id": "arbeitnow:remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-439045",
-      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
-      "org": "Kevin Kehr",
+      "id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-161969",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+      "org": "virtual7 GmbH",
       "role": "training",
       "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-439045",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-161969",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796808677,
+      "postedAt": 1796853095,
       "tags": [
+        "Customer Cluster Defense & Public Security",
         "Remote"
       ],
-      "summary": "Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching und einem klaren Weg i"
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
     },
     {
-      "id": "arbeitnow:remote-engineering-manager-search-engine-all-genders-berlin-283902",
-      "title": "Engineering Manager, Search Engine (all genders)",
-      "org": "Distribusion Technologies",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-engineering-manager-search-engine-all-genders-berlin-283902",
+      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-344524",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-344524",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796808675,
+      "postedAt": 1796853095,
       "tags": [
-        "Technology",
+        "Customer Cluster Defense & Public Security",
         "Remote"
       ],
-      "summary": "About us Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail an"
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
     },
     {
-      "id": "arbeitnow:freelance-content-manager-b2b-webseiten-b2b-it-saas-hamburg-135507",
-      "title": "Freelance Content Manager B2B Webseiten (m/w/d) - B2B-IT & SaaS",
-      "org": "Leadeffect GmbH",
-      "role": "marketing",
-      "location": "Hamburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/leadeffect-gmbh/freelance-content-manager-b2b-webseiten-b2b-it-saas-hamburg-135507",
+      "id": "arbeitnow:remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-495602",
+      "title": "Senior Service Mesh Engineer – Linkerd & Multicluster (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-495602",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796808667,
+      "postedAt": 1796853095,
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
+    },
+    {
+      "id": "arbeitnow:crm-manager-klaviyo-100-remote-elsdorf-32024",
+      "title": "CRM Manager (Klaviyo) | 100 % Remote (m/w/d)",
+      "org": "Bendt Brothers",
+      "role": "marketing",
+      "location": "Elsdorf",
+      "url": "https://www.arbeitnow.com/jobs/companies/bendt-brothers/crm-manager-klaviyo-100-remote-elsdorf-32024",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796851838,
       "tags": [
         "Remote",
-        "Social Media Manager"
+        "CRM",
+        "Direct Marketing"
       ],
-      "summary": "Über uns: Die Leadeffect GmbH mit Sitz in Hamburg unterstützt mehr als 70 IT-Unternehmen als langfristiger Online-Marketing-Partner; schwerpunktmäßig in den Bereichen Webdesign, SEO, SEA, LinkedIn und E-Mail-Marketing. Wir arbeiten vollständig remote und setze"
+      "summary": "NUR VOLLZEIT! Du lebst Marketing, kennst Klaviyo in- und auswendig und willst die Person sein, ohne die bei gestandenen D2C-Brands keine Mail rausgeht? Klingt gut? Dann bist du bei uns genau richtig. Hey, wir sind Bendt Brothers. Zwei Brüder, ein Fokus: E-Mail"
     },
     {
-      "id": "arbeitnow:freelance-seo-geo-manager-ai-search-ki-sichtbarkeit-hamburg-284064",
-      "title": "Freelance SEO & GEO Manager (m/w/d) - AI Search & KI-Sichtbarkeit",
-      "org": "Leadeffect GmbH",
-      "role": "marketing",
-      "location": "Hamburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/leadeffect-gmbh/freelance-seo-geo-manager-ai-search-ki-sichtbarkeit-hamburg-284064",
+      "id": "arbeitnow:remote-senior-vfx-artist-germany-35547",
+      "title": "Senior VFX Artist",
+      "org": "Keywords Intl1",
+      "role": "project",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-vfx-artist-germany-35547",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796806869,
+      "postedAt": 1796851210,
+      "tags": [
+        "Art/Creative",
+        "Create",
+        "Remote"
+      ],
+      "summary": "Forgotten Empires is a full-service game developer focused on Windows PC games. Our team consists of 90+ passionate individuals from around the globe, each of whom brings a unique skill set and perspective to the table. Since 2022 we are part of Keywords Studi"
+    },
+    {
+      "id": "arbeitnow:remote-sales-engineer-101340",
+      "title": "Sales Engineer",
+      "org": "Artemis",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-sales-engineer-101340",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796841616,
+      "tags": [
+        "GTM"
+      ],
+      "summary": "Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves effectively in an era where AI is fighting AI on the cyber battlefield. Our platform brings a new approach to the $100B security operations market, building a live m"
+    },
+    {
+      "id": "arbeitnow:senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
+      "title": "Senior Customer Operations Manager (m/w/d) – Vollzeit, deutschlandweit im Home Office",
+      "org": "Hrmony GmbH",
+      "role": "support",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796837448,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Dein typischer Arbeitstag bei Hrmony? Könnte so aussehen: Ein Firmenkunde meldet sich mit einem komplizierten Sonderfall bei der Abrechnung. Statt einer langen Mail-Kette greifst du zum Hörer, klärst die Situation im direkten Gespräch und entscheidest selbst, "
+    },
+    {
+      "id": "arbeitnow:practice-lead-business-applications-berlin-30416",
+      "title": "Practice Lead Business Applications (m/w/d)",
+      "org": "demicon GmbH",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/demicon-gmbh/practice-lead-business-applications-berlin-30416",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796837448,
+      "tags": [
+        "Remote",
+        "Project Management"
+      ],
+      "summary": "Remote (Deutschland) | Vollzeit | unbefristet Als Practice Lead übernimmst du die volle Ownership für das operative Rückgrat unseres Erfolgs. Du führst dein Team mit Entscheidungsstärke und einem klaren Anspruch an High-Performance, während du unsere Standards"
+    },
+    {
+      "id": "arbeitnow:content-seo-manager-website-technisches-seo-geo-berlin-204191",
+      "title": "Content & SEO Manager Website, technisches SEO/GEO",
+      "org": "mika",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/mika/content-seo-manager-website-technisches-seo-geo-berlin-204191",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796833861,
       "tags": [
         "Remote",
         "Online Marketing"
       ],
-      "summary": "Über uns: Die Leadeffect GmbH mit Sitz in Hamburg unterstützt mehr als 70 IT-Unternehmen als langfristiger Online-Marketing-Partner; schwerpunktmäßig in den Bereichen Webdesign, SEO, SEA, LinkedIn und E-Mail-Marketing. Wir arbeiten vollständig remote und setze"
+      "summary": "Ziel der Rolle Kleine und mittlere Unternehmen in Deutschland stecken zu viel Zeit und Geld in die Buchhaltung, die Umsatzsteuer und den Jahresabschluss. Mit mika erledigen sie das mit einem KI-Agenten, und ausgebildete Buchhalter sorgen für die Qualitätskontr"
     },
     {
-      "id": "arbeitnow:werkstudent-business-development-marketing-berlin-382567",
-      "title": "Werkstudent Business Development & Marketing (m/w/d)",
-      "org": "U-Glow GmbH",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/u-glow-gmbh/werkstudent-business-development-marketing-berlin-382567",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796806868,
-      "tags": [
-        "Remote",
-        "Business Development"
-      ],
-      "summary": "100 % Remote | Start: ab sofort | Dauer: bis zu 12 Monate Du möchtest verstehen, wie ein junges Technologieunternehmen neue Märkte erschließt, Kunden gewinnt und seine Go-to-Market-Aktivitäten aufbaut? Dann werde Teil von U-Glow / prelytics und unterstütze uns"
-    },
-    {
-      "id": "arbeitnow:senior-it-architect-insurance-berlin-128532",
-      "title": "(Senior) IT-Architect Insurance (m/w/d)",
-      "org": "AAA Auctor Actor Advisor GmbH",
+      "id": "arbeitnow:senior-programmatic-advertising-specialist-berlin-322718",
+      "title": "(Senior) Programmatic Advertising Specialist (m/w/d)",
+      "org": "hurra.com",
       "role": "training",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/aaa-auctor-actor-advisor-gmbh/senior-it-architect-insurance-berlin-128532",
+      "url": "https://www.arbeitnow.com/jobs/companies/hurracom/senior-programmatic-advertising-specialist-berlin-322718",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796806868,
+      "postedAt": 1796833859,
       "tags": [
         "Remote",
-        "Consulting",
-        "Engineering"
+        "Online Marketing"
       ],
-      "summary": "Was uns ausmacht 3A ist eine führende Unternehmensberatung für die Versicherungsbranche. Seit über 20 Jahren sind wir erfolgreich und wurden mehrfach ausgezeichnet, unter anderem von Handelsblatt, brand eins und Statista als eine der besten Unternehmensberatun"
+      "summary": "100% remote innerhalb Deutschlands - Eine räumliche Nähe zu Stuttgart, Hamburg oder München ist von Vorteil, aber keine Voraussetzung. Du verbindest fundierte Programmatic-Erfahrung mit einem Blick für die gesamte Mediaplanung? Du steuerst Kampagnen eigenständ"
     },
     {
-      "id": "arbeitnow:werde-strategin-fur-resilienz-als-isms-consultant-berlin-323253",
-      "title": "Werde Strateg:in für Resilienz - als ISMS Consultant (m/w/d)",
-      "org": "NAVIRO",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/naviro/werde-strategin-fur-resilienz-als-isms-consultant-berlin-323253",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796805070,
-      "tags": [
-        "Remote",
-        "IT Security"
-      ],
-      "summary": "🧠 Werde Strateg:in für Resilienz – als ISMS Consultant (m/w/d) Remote, Hybrid oder vor Ort in Karlsruhe | ab sofort | unbefristet 🛰️ Warum deine Mission zählt Informationssicherheit ist längst kein Randthema mehr – sie ist zentraler Bestandteil von Resilienz"
-    },
-    {
-      "id": "arbeitnow:studentische-hilfskraft-youtube-channel-management-berlin-89612",
-      "title": "Studentische Hilfskraft YouTube Channel Management (m/w/d)",
-      "org": "Little Dot Studios Deutschland",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/little-dot-studios-deutschland/studentische-hilfskraft-youtube-channel-management-berlin-89612",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796805069,
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "summary": "Little Dot Studios Deutschland ist ein mehrfach ausgezeichnetes Multi-Plattform-Produktionsunternehmen, Social-Media-Agentur und digitales Mediennetzwerk. Als Social Media Agentur bieten wir ein umfassendes Leistungsportfolio und zählen zu den weltweit führend"
-    },
-    {
-      "id": "arbeitnow:werkstudent-growth-development-fitness-berlin-463744",
-      "title": "Werkstudent Growth & Development Fitness (m/w/d)",
-      "org": "Zirkla GmbH",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/zirkla-gmbh/werkstudent-growth-development-fitness-berlin-463744",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796803250,
-      "tags": [
-        "Remote",
-        "Business Development"
-      ],
-      "summary": "Deine Mission: Gewinne die ersten 100 Coaches für unsere App. Wie? Das findest du heraus. Zirkla ist eine App, in der Coaches ihre Coachees persönlich begleiten. Wir starten jetzt und suchen Menschen, die von Anfang an mitgestalten wollen. Du bekommst keinen f"
-    },
-    {
-      "id": "arbeitnow:remote-senior-data-scientist-research-eu-uk-berlin-14591",
-      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-      "org": "Makersite GmbH",
+      "id": "arbeitnow:remote-director-channels-global-systems-integrators-emea-60547",
+      "title": "Director, Channels - Global Systems Integrators (EMEA)",
+      "org": "Datadog",
       "role": "training",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-14591",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796787086,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "summary": "Senior Data Scientist - Research (m/f/x) Location: EU (Remote) Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empowe"
-    },
-    {
-      "id": "arbeitnow:remote-germany-working-student-in-financial-consulting-frankfurt-54356",
-      "title": "Germany | Working Student in Financial Consulting",
-      "org": "True North Partners LLP",
-      "role": "project",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/true-north-partners-llp/remote-germany-working-student-in-financial-consulting-frankfurt-54356",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796787086,
-      "tags": [
-        "T1_1 | ESG | WW | Justyna & Lizette",
-        "Remote"
-      ],
-      "summary": "Who we are True North Partners LLP is an independent consulting firm with offices in Amsterdam, Dubai, Frankfurt, Johannesburg, Lisbon, London, Madrid, Singapore and Vienna. We have extensive global experience and industry recognition in the financial services"
-    },
-    {
-      "id": "arbeitnow:remote-senior-customer-service-operations-enablement-manager-germany-463614",
-      "title": "Senior Customer Service Operations & Enablement Manager (m/f/d)",
-      "org": "Hilobyaktiia",
-      "role": "training",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-senior-customer-service-operations-enablement-manager-germany-463614",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796786412,
-      "tags": [
-        "Customer Service",
-        "Medical Devices",
-        "Customer Support",
-        "Remote"
-      ],
-      "summary": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the effects of high blood pressure. Our mission is to make this a"
-    },
-    {
-      "id": "arbeitnow:werkstudent-growth-development-yoga-berlin-243950",
-      "title": "Werkstudent Growth & Development Yoga (m/w/d)",
-      "org": "Zirkla GmbH",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/zirkla-gmbh/werkstudent-growth-development-yoga-berlin-243950",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796783431,
-      "tags": [
-        "Remote",
-        "Business Development"
-      ],
-      "summary": "Deine Mission: Gewinne die ersten 100 Coaches für unsere App. Wie? Das findest du heraus. Zirkla ist eine App, in der Coaches ihre Coachees persönlich begleiten. Wir starten jetzt und suchen Menschen, die von Anfang an mitgestalten wollen. Du bekommst keinen f"
-    },
-    {
-      "id": "arbeitnow:remote-senior-account-executive-enterprise-sales-public-accounts-293105",
-      "title": "Senior Account Executive, Enterprise Sales (Public Accounts)",
-      "org": "veeamsoftware",
-      "role": "marketing",
       "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-senior-account-executive-enterprise-sales-public-accounts-293105",
+      "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-director-channels-global-systems-integrators-emea-60547",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796777718,
+      "postedAt": 1796831720,
       "tags": [
-        "Field Sales",
-        "Central 1000030"
+        "Channels & Alliances"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;div class=\"elementToProof\"&gt; &lt;p&gt;Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe "
+      "summary": "&lt;p&gt;As the Director of GSI Channels you will drive incremental revenue for Datadog by building and scaling a highly capable partner community.&nbsp; In this role, you will be responsible for managing Principal Partner Managers (individual contributors) wi"
     },
     {
-      "id": "arbeitnow:remote-system-engineering-manager-commercial-298672",
-      "title": "System Engineering Manager, Commercial",
-      "org": "purestorage",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/purestorage/remote-system-engineering-manager-commercial-298672",
+      "id": "arbeitnow:freelance-recruiter-auf-provisionsbasis-hanover-454123",
+      "title": "Freelance Recruiter (m/w/d) – auf Provisionsbasis",
+      "org": "Uvvo UG (haftungsbeschränkt)",
+      "role": "hr",
+      "location": "Hanover",
+      "url": "https://www.arbeitnow.com/jobs/companies/uvvo-ug-haftungsbeschrankt/freelance-recruiter-auf-provisionsbasis-hanover-454123",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796777718,
+      "postedAt": 1796830259,
+      "tags": [
+        "Remote",
+        "Recruitment and Selection"
+      ],
+      "summary": "Uvvo ist eine Recruiting-Plattform, die Unternehmen in Deutschland mit passenden Kandidaten verbindet. Wir suchen selbstständige Recruiter, Personalvermittler und Recruiting-Partner, die Zugang zu qualifizierten Kandidaten haben und diese für aktuelle Vakanzen"
+    },
+    {
+      "id": "arbeitnow:customer-success-manager-ai-deployments-berlin-122401",
+      "title": "Customer Success Manager (AI Deployments)",
+      "org": "Logistica OS",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/logistica-os/customer-success-manager-ai-deployments-berlin-122401",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796828462,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "About Us Logistics is a $12 trillion industry powered by hard-working people, yet much of its operational work is still manual and running on tribal knowledge. We believe another software tool won’t solve this, but we need to change how work gets done in logis"
+    },
+    {
+      "id": "arbeitnow:head-of-performance-marketing-bei-livom-berlin-307970",
+      "title": "Head of Performance Marketing (m/w/d) bei Livom",
+      "org": "livom möbel ag",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/livom-mobel-ag/head-of-performance-marketing-bei-livom-berlin-307970",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796826658,
+      "tags": [
+        "Remote",
+        "Online Marketing"
+      ],
+      "summary": "Wir wollen mit Livom zu einer der grössten Sofa Brands in Europa wachsen. Livom baut Sofas, die mit dem Leben mithalten: modular, jederzeit umstellbar, mit abnehmbaren und waschbaren Bezügen. Damit sind wir zu einer 8-stelligen D2C-Brand gewachsen. Wir verkauf"
+    },
+    {
+      "id": "arbeitnow:remote-medical-director-212189",
+      "title": "Medical Director",
+      "org": "Summittherapeutics",
+      "role": "training",
+      "location": "Oxford, Dublin, Ireland, Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/summittherapeutics/remote-medical-director-212189",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796864122,
+      "tags": [
+        "Clinical Development & Sciences"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;About Summit:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Summit Therapeutics Inc. is a biopharmaceutical oncology company with a mission focused on improving quality of life, increasing potenti"
+    },
+    {
+      "id": "arbeitnow:remote-director-clinical-scientist-9062",
+      "title": "Director, Clinical Scientist",
+      "org": "Summittherapeutics",
+      "role": "training",
+      "location": "Oxford, Dublin, Ireland, Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/summittherapeutics/remote-director-clinical-scientist-9062",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796864122,
+      "tags": [
+        "Clinical Development & Sciences"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;About Summit:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Summit Therapeutics Inc. is a biopharmaceutical oncology company with a mission focused on improving quality of life, increasing potenti"
+    },
+    {
+      "id": "arbeitnow:remote-principal-pathway-manager-419095",
+      "title": "Principal Pathway Manager",
+      "org": "Oviva",
+      "role": "training",
+      "location": "Remote UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/oviva/remote-principal-pathway-manager-419095",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796863214,
+      "tags": [
+        "Medical and Evidence"
+      ],
+      "summary": "Why Oviva? At Oviva, we’re on a mission to make sustainable, personalized, clinically effective care accessible to everyone as we build Europe’s leading AI-powered chronic care platform. Our digital programmes help people manage weight-related illnesses by foc"
+    },
+    {
+      "id": "arbeitnow:channel-account-manager-emea-london-92845",
+      "title": "Channel Account Manager, EMEA",
+      "org": "Netboxlabs",
+      "role": "marketing",
+      "location": "UK, Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/netboxlabs/channel-account-manager-emea-london-92845",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796863214,
       "tags": [
         "Sales"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans th"
+      "summary": "NetBox Labs is seeking a Channel Account Manager (CAM) to play a key role in the growth and expansion of our partner business. You will report to the VP of Partnerships. Your mandate is simple to state and demanding to execute: drive NetBox Labs revenue by mak"
     },
     {
-      "id": "arbeitnow:financial-controller-ai-enabled-finance-operations-london-303309",
-      "title": "Financial Controller | AI Enabled Finance Operations",
-      "org": "Pencil",
-      "role": "training",
-      "location": "United Kingdom - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/pencil/financial-controller-ai-enabled-finance-operations-london-303309",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796809211,
-      "tags": [
-        "Strategic Operations"
-      ],
-      "summary": "At Pencil, we are driving innovation in advertising technology through our state-of-the-art SaaS product, which harnesses Generative AI to redefine content creation. Our mission is to make AI the default in advertising without replacing creative people. To ach"
-    },
-    {
-      "id": "arbeitnow:remote-senior-customer-service-operations-enablement-manager-france-351848",
-      "title": "Senior Customer Service Operations & Enablement Manager (m/f/d)",
-      "org": "Hilobyaktiia",
-      "role": "training",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-customer-service-operations-enablement-manager-france-351848",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796804415,
-      "tags": [
-        "Customer Service",
-        "Medical Devices",
-        "Customer Support",
-        "Remote"
-      ],
-      "summary": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the effects of high blood pressure. Our mission is to make this a"
-    },
-    {
-      "id": "arbeitnow:remote-staff-solutions-architect-ai-subject-matter-expert-432141",
-      "title": "Staff Solutions Architect, AI Subject Matter Expert",
-      "org": "gitlab",
+      "id": "arbeitnow:associate-general-counsel-b2b-enterprise-london-350779",
+      "title": "Associate General Counsel, B2B Enterprise",
+      "org": "Higgsfield",
       "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-staff-solutions-architect-ai-subject-matter-expert-432141",
+      "location": "Remote, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/higgsfield/associate-general-counsel-b2b-enterprise-london-350779",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796766918,
+      "postedAt": 1796863212,
       "tags": [
-        "SA"
+        "G&A"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+      "summary": "Why work at Higgsfield AI? Higgsfield AI is the fastest-scaling generative AI company in history, hitting $1B in annual revenue run rate, 40M+ users worldwide, 6M+ generations per day, and powering 390 of Fortune 500 brands. We're building at the absolute fron"
     },
     {
-      "id": "arbeitnow:ai-operations-monitor-digital-operations-incident-response-zurich-389442",
-      "title": "AI Operations Monitor – Digital Operations & Incident Response",
-      "org": "Lightly AG",
-      "role": "support",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
+      "id": "arbeitnow:senior-retention-lifecycle-strategist-london-119605",
+      "title": "Senior Retention & Lifecycle Strategist",
+      "org": "Frosted",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/frosted/senior-retention-lifecycle-strategist-london-119605",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796727662,
+      "postedAt": 1796851838,
       "tags": [
         "Remote",
-        "Applications Administration"
+        "CRM",
+        "Direct Marketing"
       ],
-      "summary": "Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and visual inspection. We’re l"
+      "summary": "Frosted is a retention marketing agency with 6 years behind us, a team of 30 and 120+ brands, including David Beckham's IM8 and Laila Ali. We work with the top 1% of Shopify and DTC brands, helping them build long-term customer relationships and drive sustaina"
     },
     {
-      "id": "arbeitnow:remote-staff-solutions-architect-ai-subject-matter-expert-279399",
-      "title": "Staff Solutions Architect, AI Subject Matter Expert",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-staff-solutions-architect-ai-subject-matter-expert-279399",
+      "id": "arbeitnow:staff-product-designer-paris-74967",
+      "title": "Staff Product Designer",
+      "org": "Pennylane SAS",
+      "role": "project",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/staff-product-designer-paris-74967",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796766919,
+      "postedAt": 1796863212,
       "tags": [
-        "SA"
+        "Product"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+      "summary": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France and Europe? Do you thrive in a trustful, fast-paced environment? Do you feel like our Design principles are aligned with your vision ? Then Pennylane might be the right "
     },
     {
-      "id": "arbeitnow:remote-solutions-architect-nl-322627",
-      "title": "Solutions Architect - NL",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-solutions-architect-nl-322627",
+      "id": "arbeitnow:security-engineer-junior-grc-anywhere-in-france-89646",
+      "title": "Security Engineer Junior - GRC",
+      "org": "Alan",
+      "role": "project",
+      "location": "Anywhere in France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-engineer-junior-grc-anywhere-in-france-89646",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796766919,
+      "postedAt": 1796830814,
       "tags": [
-        "SA"
+        "Corporate"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe"
+    },
+    {
+      "id": "arbeitnow:remote-software-test-engineer-bern-497135",
+      "title": "Software Test Engineer",
+      "org": "SwissPeak Partners GmbH",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-497135",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796820703,
+      "tags": [
+        "Software Engineering",
+        "Remote"
+      ],
+      "summary": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und ve"
+    },
+    {
+      "id": "arbeitnow:senior-google-ads-specialist-international-e-commerce-remote-asap-467497",
+      "title": "Senior Google Ads Specialist | International E-commerce | Remote ASAP",
+      "org": "EnnovationHUB",
+      "role": "marketing",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.nl/jobs/companies/ennovationhub/senior-google-ads-specialist-international-e-commerce-remote-asap-467497",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796841086,
+      "tags": [
+        "Marketing",
+        "Remote"
+      ],
+      "summary": "ennovationHUB is a rapidly growing international e-commerce group operating in the home & living category, with a strong focus on furniture. From our hubs in Belgrade, Barcelona, and London, we serve customers across the UK, North America, EU, and APAC. As we "
+    },
+    {
+      "id": "arbeitnow:remote-data-engineering-manager-rotterdam-130261",
+      "title": "Data Engineering Manager",
+      "org": "All Your BI",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/remote-data-engineering-manager-rotterdam-130261",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796830286,
+      "tags": [
+        "Delivery",
+        "Remote"
+      ],
+      "summary": "Maybe you call yourself a Lead Data Engineer, Engineering Manager, Pipeline Whisperer, Senior Unblocker-in-Chief… or maybe you just call yourself Sam. Whatever title you use, you'll become the captain and technical owner of one of our data engineering teams, a"
+    },
+    {
+      "id": "arbeitnow:remote-retail-program-lead-s4-hana-senior-role-netherlands-282997",
+      "title": "Retail Program Lead-S4/HANA-Senior Role",
+      "org": "Infosys Consulting Europe",
+      "role": "training",
+      "location": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/infosys-consulting-europe/remote-retail-program-lead-s4-hana-senior-role-netherlands-282997",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796811609,
+      "tags": [
+        "Consulting",
+        "Management Consulting",
+        "Digital Platforms",
+        "Remote"
+      ],
+      "summary": "About Us Do you want to boost your career and collaborate with expert, talented colleagues to solve and deliver against our clients' most important challenges? We are growing and are looking for people to join our team. You'll be part of an entrepreneurial, hi"
     },
     {
       "id": "remotive:2091045",
