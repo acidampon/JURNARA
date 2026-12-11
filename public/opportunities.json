@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T23:02:16.020Z",
+  "updatedAt": "2026-12-11T15:21:06.989Z",
   "sourceCount": 2,
-  "totalFetched": 314,
-  "relevantCount": 51,
+  "totalFetched": 313,
+  "relevantCount": 37,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,196 +11,100 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:security-architect-applied-ai-munich-337780",
-      "title": "Security Architect, Applied AI",
-      "org": "anthropic",
-      "role": "training",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/anthropic/security-architect-applied-ai-munich-337780",
+      "id": "arbeitnow:remote-client-delivery-lead-payments-388396",
+      "title": "Client Delivery Lead - Payments",
+      "org": "Kraken",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.nl/jobs/companies/kraken/remote-client-delivery-lead-payments-388396",
       "source": "Arbeitnow",
-      "remote": false,
+      "remote": true,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796928920,
+      "postedAt": 1796971212,
       "tags": [
-        "Applied AI"
+        "Delivery Tech"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
+      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
     },
     {
-      "id": "arbeitnow:enterprise-account-executive-retail-and-consumer-brands-munich-416085",
-      "title": "Enterprise Account Executive, Retail and Consumer Brands",
-      "org": "anthropic",
+      "id": "arbeitnow:senior-growth-marketer-0-to-1-12-months-fixed-term-contract-renewable-188003",
+      "title": "Senior Growth Marketer, 0-to-1 (12-months Fixed-Term Contract – Renewable)",
+      "org": "Goodnotes",
       "role": "training",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/anthropic/enterprise-account-executive-retail-and-consumer-brands-munich-416085",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/goodnotes/senior-growth-marketer-0-to-1-12-months-fixed-term-contract-renewable-188003",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796928919,
+      "postedAt": 1796993717,
+      "tags": [
+        "Business Team"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Good Systems is the parent company behind Goodnotes, where millions of people capture and develop their ideas.&lt;br&gt;Goodnotes is where we started, and it’s now the foundation for a growing family of products. By re"
+    },
+    {
+      "id": "arbeitnow:sales-evergreen-moorgate-279002",
+      "title": "Sales Evergreen",
+      "org": "Checkatrade",
+      "role": "marketing",
+      "location": "Moorgate London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/sales-evergreen-moorgate-279002",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796992810,
       "tags": [
         "Sales"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
+      "summary": "Powering Great Work We started as the place to find a trusted trade. Now, as we shape the future of home improvement, we're building the tech to transform that landscape for everyone - better products, smarter data, AI where it actually helps - so trades can s"
     },
     {
-      "id": "arbeitnow:enterprise-account-executive-digital-native-business-munich-41090",
-      "title": "Enterprise Account Executive, Digital Native Business - Munich",
-      "org": "anthropic",
+      "id": "arbeitnow:staff-soc-architect-bristol-266662",
+      "title": "Staff SoC Architect",
+      "org": "Graphcore",
+      "role": "marketing",
+      "location": "Bristol",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/staff-soc-architect-bristol-266662",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1796982919,
+      "tags": [
+        "Architecture"
+      ],
+      "summary": "&lt;div class=\"text-base my-auto mx-auto pt-12 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var("
+    },
+    {
+      "id": "arbeitnow:senior-ai-ml-engineer-london-14569",
+      "title": "Senior AI/ML Engineer",
+      "org": "Limbic",
       "role": "training",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/anthropic/enterprise-account-executive-digital-native-business-munich-41090",
+      "location": "UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/limbic/senior-ai-ml-engineer-london-14569",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796928919,
+      "postedAt": 1796982011,
       "tags": [
-        "Sales"
+        "AI & Research"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
+      "summary": "Take ownership of the AI behind our clinical products in the US: an AI therapist delivering end-to-end care, and AI assessment used by healthcare providers. About Limbic Limbic’s vision is to ensure the highest quality therapy is accessible to everyone, everyw"
     },
     {
-      "id": "arbeitnow:enterprise-account-executive-cyber-munich-49169",
-      "title": "Enterprise Account Executive, Cyber",
-      "org": "anthropic",
+      "id": "arbeitnow:senior-kubernetes-and-observability-specialist-relocation-provided-amsterdam-353156",
+      "title": "Senior Kubernetes and Observability Specialist (Relocation Provided)",
+      "org": "Wypoon",
       "role": "training",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/anthropic/enterprise-account-executive-cyber-munich-49169",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/wypoon/senior-kubernetes-and-observability-specialist-relocation-provided-amsterdam-353156",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1796928919,
+      "postedAt": 1796958421,
       "tags": [
-        "Sales"
+        "DevOps/Cloud Engineer"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
-    },
-    {
-      "id": "arbeitnow:staff-site-reliability-engineer-wiesbaden-germany-relocation-provided-91818",
-      "title": "Staff Site Reliability Engineer (Wiesbaden, Germany) - Relocation Provided",
-      "org": "Onebrief",
-      "role": "hr",
-      "location": "Wiesbaden, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/onebrief/staff-site-reliability-engineer-wiesbaden-germany-relocation-provided-91818",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796917218,
-      "tags": [
-        "Infrastructure & Security"
-      ],
-      "summary": "Consequential Work. Dedicated People. About Onebrief Onebrief builds collaboration and AI-powered workflow software for military planning and operational coordination. Military planning is complex by nature, requiring teams to coordinate information, people, a"
-    },
-    {
-      "id": "arbeitnow:security-architect-applied-ai-london-416330",
-      "title": "Security Architect, Applied AI",
-      "org": "anthropic",
-      "role": "training",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/security-architect-applied-ai-london-416330",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796928920,
-      "tags": [
-        "Applied AI"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
-    },
-    {
-      "id": "arbeitnow:enterprise-account-executive-insurance-london-298592",
-      "title": "Enterprise Account Executive - Insurance",
-      "org": "anthropic",
-      "role": "training",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/enterprise-account-executive-insurance-london-298592",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796928920,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
-    },
-    {
-      "id": "arbeitnow:enterprise-account-executive-banking-london-160449",
-      "title": "Enterprise Account Executive - Banking",
-      "org": "anthropic",
-      "role": "training",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/enterprise-account-executive-banking-london-160449",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796928920,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
-    },
-    {
-      "id": "arbeitnow:community-engagement-manager-data-centres-united-kingdom-london-425823",
-      "title": "Community Engagement Manager, Data Centres (United Kingdom)",
-      "org": "anthropic",
-      "role": "training",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/community-engagement-manager-data-centres-united-kingdom-london-425823",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796928919,
-      "tags": [
-        "Public Policy"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
-    },
-    {
-      "id": "arbeitnow:applied-ai-architect-industries-london-165444",
-      "title": "Applied AI Architect, Industries",
-      "org": "anthropic",
-      "role": "training",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/applied-ai-architect-industries-london-165444",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796928919,
-      "tags": [
-        "Applied AI"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
-    },
-    {
-      "id": "arbeitnow:security-architect-applied-ai-paris-239016",
-      "title": "Security Architect, Applied AI",
-      "org": "anthropic",
-      "role": "training",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/anthropic/security-architect-applied-ai-paris-239016",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796928920,
-      "tags": [
-        "Applied AI"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
-    },
-    {
-      "id": "arbeitnow:head-of-southern-europe-mea-applied-ai-paris-54397",
-      "title": "Head of Southern Europe & MEA, Applied AI",
-      "org": "anthropic",
-      "role": "training",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/anthropic/head-of-southern-europe-mea-applied-ai-paris-54397",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796928920,
-      "tags": [
-        "Applied AI"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
+      "summary": "We are seeking a highly skilled Senior Kubernetes and Observability Specialist to design, implement, and optimize observability solutions for large-scale cloud-native platforms. You will focus on improving the visibility, reliability, and performance of multi-"
     },
     {
       "id": "arbeitnow:senior-quality-engineer-amsterdam-497868",
@@ -219,398 +123,287 @@
       "summary": "We are Skytree Skytree enables a transition to a world with cleaner Air for everyone. We do this by developing and deploying smart technology that captures atmospheric carbon dioxide, enabling its use or storage to combat climate change and aid society and bus"
     },
     {
-      "id": "arbeitnow:sales-engineering-manager-amsterdam-92121",
-      "title": "Sales Engineering Manager",
-      "org": "Stream",
+      "id": "arbeitnow:beraterin-fur-transformation-prozessoptimierung-und-organisationsentwicklung-berlin-156936",
+      "title": "Berater:in für Transformation, Prozessoptimierung und Organisationsentwicklung (m/w/d)",
+      "org": "AviloX GmbH",
       "role": "training",
-      "location": "Amsterdam office",
-      "url": "https://www.arbeitnow.nl/jobs/companies/stream/sales-engineering-manager-amsterdam-92121",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1796874018,
-      "tags": [
-        "Customer Success"
-      ],
-      "summary": "About Stream Stream powers real-time Chat , Video , Activity Feeds , and AI Moderation for more than 1 billion end users across 4,000+ apps, from Strava and Bumble to eBay and Patreon. Our platform processes billions of API requests per month and supports appl"
-    },
-    {
-      "id": "arbeitnow:remote-account-executive-enterprise-logistics-transportation-440288",
-      "title": "Account Executive, Enterprise - Logistics & Transportation",
-      "org": "purestorage",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/purestorage/remote-account-executive-enterprise-logistics-transportation-440288",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/avilox-gmbh/beraterin-fur-transformation-prozessoptimierung-und-organisationsentwicklung-berlin-156936",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796939721,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans th"
-    },
-    {
-      "id": "arbeitnow:remote-technical-product-manager-393388",
-      "title": "Technical Product Manager",
-      "org": "Swarmaero",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-technical-product-manager-393388",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796938811,
-      "tags": [
-        "Legion"
-      ],
-      "summary": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command & Control"
-    },
-    {
-      "id": "arbeitnow:remote-product-designer-18890",
-      "title": "Product Designer",
-      "org": "Swarmaero",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-product-designer-18890",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796938811,
-      "tags": [
-        "Legion"
-      ],
-      "summary": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command & Control"
-    },
-    {
-      "id": "arbeitnow:technische-r-berater-in-im-vertrieb-plz-gebiet-4-2-oder-987-saarbrucken-218921",
-      "title": "Technische/r Berater/in (m/w/d) im Vertrieb PLZ Gebiet 4, 2 oder 9,8,7",
-      "org": "TMCE Deutschland GmbH",
-      "role": "project",
-      "location": "Saarbrücken",
-      "url": "https://www.arbeitnow.com/jobs/companies/tmce-deutschland-gmbh/technische-r-berater-in-im-vertrieb-plz-gebiet-4-2-oder-987-saarbrucken-218921",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796938227,
+      "postedAt": 1796994061,
       "tags": [
         "Remote",
-        "Sales Engineer"
+        "Business Consulting"
       ],
-      "summary": "TMCE, Landwirtschaft mal anders. Seit 30 Jahren sind wir bei TMCE dabei, naqchhaltige und innovative Lösungen für die Bodendüngung, Tierernährung und Verwertung von Gülle und Mist zu entwickeln und zu verkaufen. Unser Konzept? Ein Kreislauf, der auf Mineralien"
+      "summary": "Wir suchen Verstärkung! 💪 💻+🧳Remote mit Reisetätigkeit insb. Großraum Leipzig-Dresden-Berlin 🕑 32-40h/Woche Über uns AviloX begleitet als Beratung für Transformation Unternehmen und öffentliche Organisationen bei strategischer und kultureller Neuausrichtun"
     },
     {
-      "id": "arbeitnow:senior-ai-engineer-grafana-ai-ml-germany-remote-60354",
-      "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
-      "org": "grafanalabs",
-      "role": "marketing",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.com/jobs/companies/grafanalabs/senior-ai-engineer-grafana-ai-ml-germany-remote-60354",
+      "id": "arbeitnow:remote-senior-partner-manager-alliances-dach-129453",
+      "title": "Senior Partner Manager - Alliances (DACH)",
+      "org": "Datadog",
+      "role": "training",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-alliances-dach-129453",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796928920,
+      "postedAt": 1796993716,
       "tags": [
-        "R&D: Artificial Intelligence (AI)"
+        "Channels & Alliances"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
+      "summary": "&lt;p&gt;As a Senior Cloud Alliance Manager, you will lead and expand our Regional Strategic Partnership with key Cloud Providers. In this role, you will be responsible for driving joint go-to-market initiatives, deepening technical integrations, executing agr"
     },
     {
-      "id": "arbeitnow:ai-staff-application-security-engineer-germany-remote-486836",
-      "title": "AI Staff Application Security Engineer | Germany | Remote",
-      "org": "grafanalabs",
-      "role": "marketing",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.com/jobs/companies/grafanalabs/ai-staff-application-security-engineer-germany-remote-486836",
+      "id": "arbeitnow:remote-director-enterprise-sales-germany-42987",
+      "title": "Director, Enterprise Sales (Germany)",
+      "org": "Datadog",
+      "role": "training",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-director-enterprise-sales-germany-42987",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796928920,
+      "postedAt": 1796993716,
       "tags": [
-        "R&D: Security"
+        "Enterprise Sales"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
+      "summary": "&lt;p&gt;Our Director, Enterprise Sales will provide strategy, mentorship, and guidance for a team of Enterprise Sales Executives who are responsible for driving new business through the full sales cycle.&lt;/p&gt; &lt;p&gt;&lt;em&gt;At Datadog, we place value"
     },
     {
-      "id": "arbeitnow:creative-strategist-100-remote-funfstelliges-monatsgehalt-provision-berlin-160718",
-      "title": "Creative Strategist (m/w/d) | 100 % Remote | Fünfstelliges Monatsgehalt + Provision",
-      "org": "Just Hiring",
+      "id": "arbeitnow:remote-senior-sap-consultant-germany-berlin-281393",
+      "title": "Senior SAP Consultant - Germany",
+      "org": "Yopeso Romania SRL",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/yopeso-romania-srl/remote-senior-sap-consultant-germany-berlin-281393",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796993488,
+      "tags": [
+        "Finance",
+        "Remote"
+      ],
+      "summary": "Yopeso has been developing a diverse range of software products, from large-scale applications to smaller solutions, for 20 years. With a growing team of over 300 employees across five locations, we are dedicated to fostering a culture of growth, transparency,"
+    },
+    {
+      "id": "arbeitnow:remote-accounting-manager-accounts-payable-all-genders-216492",
+      "title": "Accounting Manager – Accounts Payable (all genders)",
+      "org": "Glow25",
+      "role": "project",
+      "location": "Remote - Germany Only",
+      "url": "https://www.arbeitnow.com/jobs/companies/glow25/remote-accounting-manager-accounts-payable-all-genders-216492",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796992816,
+      "tags": [
+        "Finance / Legal / BI"
+      ],
+      "summary": "Willkommen bei Glow25! Wir sind ein dynamisches Berliner Beauty- und Pro-Aging-Unternehmen. Unsere Mission: Glow-Momente, die bleiben. Bei uns funktioniert Zahlen pünktlich – weil du dafür sorgst. Als Accounting Manager (all genders) Accounts Payable (Kreditor"
+    },
+    {
+      "id": "arbeitnow:campaign-manager-remote-full-time-or-part-time-80-berlin-66124",
+      "title": "Campaign Manager Remote/ Full Time or Part-Time (80%) (m/f/d)",
+      "org": "Stenon GmbH",
       "role": "marketing",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/just-hiring/creative-strategist-100-remote-funfstelliges-monatsgehalt-provision-berlin-160718",
+      "url": "https://www.arbeitnow.com/jobs/companies/stenon-gmbh/campaign-manager-remote-full-time-or-part-time-80-berlin-66124",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796918447,
+      "postedAt": 1796992251,
       "tags": [
         "Remote",
         "Online Marketing"
       ],
-      "summary": "Deine Ads verkaufen, aber dein Gehalt bleibt gleich, egal wie gut sie laufen? Und statt dich richtig in eine Brand reinzudenken, springst du zwischen zehn Kunden hin und her? Dann lies weiter. Für eine der erfolgreichsten Supplement-Brands aus den USA suchen w"
+      "summary": "About Stenon GmbH Founded in 2018 and headquartered in Potsdam, Germany, Stenon pioneered the world’s leading real-time soil data infrastructure—replacing weeks-long lab testing with instant, lab-grade analytics in the field. We are on a mission to democratize"
     },
     {
-      "id": "arbeitnow:remote-marketing-manager-fertility-27265",
-      "title": "Marketing Manager, Fertility",
-      "org": "Engagedmd",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/engagedmd/remote-marketing-manager-fertility-27265",
+      "id": "arbeitnow:qualitatsmanager-in-im-customer-service-mit-100-home-office-hamburg-411374",
+      "title": "Qualitätsmanager/in (m/w/d) im Customer Service mit 100% Home-Office",
+      "org": "hey contact heroes GmbH",
+      "role": "training",
+      "location": "Hamburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/qualitatsmanager-in-im-customer-service-mit-100-home-office-hamburg-411374",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796917217,
+      "postedAt": 1796985075,
       "tags": [
-        "Marketing"
+        "Remote",
+        "Quality Management"
       ],
-      "summary": "You’re a well-rounded marketing professional who knows how to translate complex products into compelling messaging, enable sales teams, and execute marketing initiatives that drive business growth. We’re EngagedMD, a Patient Journey Management solution for spe"
+      "summary": "Arbeitsort: innerhalb der EU (100 % remote möglich) Du brennst für Qualität im Kundenservice und hast ein gutes Auge fürs Detail? Dann suchen wir genau dich! Als Qualitätsmanager (m/w/d) bei den hey contact heroes stellst du sicher, dass unsere Servicequalität"
     },
     {
-      "id": "arbeitnow:remote-account-executive-germany-485098",
-      "title": "Account Executive",
-      "org": "Huzzle",
-      "role": "marketing",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/huzzle/remote-account-executive-germany-485098",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796916010,
-      "tags": [
-        "Sales",
-        "Internet",
-        "Remote"
-      ],
-      "summary": "Job Summary About Huzzle At Huzzle, we connect exceptional talent with top opportunities at leading companies across the UK, US, Canada, Europe, and Australia. Our clients include fast-growing startups, digital agencies, SaaS companies, and tech-enabled busine"
-    },
-    {
-      "id": "arbeitnow:remote-1251-android-developer-for-navigation-app-germany-157937",
-      "title": "1251 Android Developer for Navigation App",
-      "org": "Intetics 2",
-      "role": "project",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/intetics-2/remote-1251-android-developer-for-navigation-app-germany-157937",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796916007,
-      "tags": [
-        "Information Technology and Services",
-        "GIS",
-        "Remote"
-      ],
-      "summary": "Intetics Inc., a global technology company providing custom software development and digital solutions, is looking for an Android Developer to join a short-term navigation application project. Project Description We are looking for an Android Developer to inde"
-    },
-    {
-      "id": "arbeitnow:senior-data-engineer-schwerpunkt-databricks-berlin-185913",
-      "title": "Senior Data Engineer (m/w/d) – Schwerpunkt Databricks",
+      "id": "arbeitnow:senior-business-development-manager-software-engineering-services-berlin-13889",
+      "title": "Senior Business Development Manager (m/w/d) Software Engineering Services",
       "org": "Windhoff Group",
       "role": "marketing",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/windhoff-group/senior-data-engineer-schwerpunkt-databricks-berlin-185913",
+      "url": "https://www.arbeitnow.com/jobs/companies/windhoff-group/senior-business-development-manager-software-engineering-services-berlin-13889",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796914861,
+      "postedAt": 1796983255,
       "tags": [
         "Remote",
-        "Data Processing",
-        "Data Engineer"
+        "Business Development"
       ],
-      "summary": "Seit über 25 Jahren verwandeln wir bei der Windhoff Group Daten in echte Geschäftschancen – von klassischer Business Intelligence bis zur KI-getriebenen Automatisierung. Dabei denken wir ganzheitlich: Wir begleiten unsere Kunden End-to-End, von der Strategie ü"
+      "summary": "Sich. Gemeinsam. Entwickeln. Seit 30 Jahren sind wir als Dienstleister neben dem Bereich Data & AI auch in der Welt des Embedded Software Engineerings zuhause. In der Business Unit Software Engineering Services, kurz SES, entwickeln, verbinden und qualifiziere"
     },
     {
-      "id": "arbeitnow:werkstudent-customer-support-erneuerbare-energien-glatten-284167",
-      "title": "Werkstudent Customer Support Erneuerbare Energien (m/w/d)",
-      "org": "PluginEnergy GmbH",
-      "role": "support",
-      "location": "Glatten",
-      "url": "https://www.arbeitnow.com/jobs/companies/pluginenergy-gmbh/werkstudent-customer-support-erneuerbare-energien-glatten-284167",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796914861,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "summary": "Die PluginEnergy GmbH ist ein junges Start-Up im Bereich Photovoltaik Systeme und hat sich zum Ziel gesetzt JEDEM Menschen die Möglichkeit zu geben seinen eigenen Ökostrom herstellen zu können. Wir entwickeln und vertreiben innovative Energielösung für den Bal"
-    },
-    {
-      "id": "arbeitnow:remote-director-of-strategic-accounts-emerging-enterprise-20500",
-      "title": "Director of Strategic Accounts - Emerging Enterprise",
-      "org": "tanium",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tanium/remote-director-of-strategic-accounts-emerging-enterprise-20500",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796939719,
-      "tags": [
-        "Emerging Enterprise Sales"
-      ],
-      "summary": "&lt;p&gt;&lt;strong&gt;&lt;span class=\"TextRun SCXW18716329 BCX0\" lang=\"EN-US\" data-contrast=\"auto\"&gt;&lt;span class=\"NormalTextRun SCXW18716329 BCX0\" data-ccp-parastyle=\"heading 1\"&gt;D&lt;/span&gt;&lt;span class=\"NormalTextRun SCXW18716329 BCX0\" data-ccp-pa"
-    },
-    {
-      "id": "arbeitnow:simulation-and-control-engineer-remote-maintenance-oxford-116291",
-      "title": "Simulation and Control Engineer, Remote Maintenance",
-      "org": "Proxima Fusion GmbH",
-      "role": "project",
-      "location": "Oxford",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/proxima-fusion-gmbh/simulation-and-control-engineer-remote-maintenance-oxford-116291",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796938812,
-      "tags": [
-        "Stellarator Engineering"
-      ],
-      "summary": "WHO WE ARE At Proxima Fusion, we're driven by a bold mission – to redefine the future of sustainable energy. Our unique concept, built upon the groundbreaking W7-X stellarator and the latest advances in technology, paves the way for commercially viable fusion "
-    },
-    {
-      "id": "arbeitnow:remote-net-full-stack-developer-bromley-18529",
-      "title": ".NET Full-Stack Developer",
-      "org": "Bromcom Computers Plc",
+      "id": "arbeitnow:remote-senior-cloud-engineer-cologne-104568",
+      "title": "Senior Cloud Engineer (f/m/d)",
+      "org": "Trusted Shops SE (DE)",
       "role": "training",
       "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-net-full-stack-developer-bromley-18529",
+      "url": "https://www.arbeitnow.com/jobs/companies/trusted-shops-se-de/remote-senior-cloud-engineer-cologne-104568",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796938314,
+      "postedAt": 1796981486,
       "tags": [
-        "Software & QA",
+        "Tech",
         "Remote"
       ],
-      "summary": "Bromcom is a leading provider of cloud-based software solutions for the education sector. We develop innovative Management Information Systems (MIS), Finance and Analytics solutions that support schools, Multi-Academy Trusts (MATs) and Local Authorities across"
+      "summary": "Trusted Shops creates digital trust between people, businesses, and AI Agents. Every day, millions of consumers rely on our solutions to make confident online decisions, while businesses use our products to build trust, strengthen customer relationships, and g"
     },
     {
-      "id": "arbeitnow:remote-staff-backend-engineer-sf-extensibility-and-ecosystem-386572",
-      "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-386572",
+      "id": "arbeitnow:remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-308865",
+      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
+      "org": "Kevin Kehr",
+      "role": "training",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-308865",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796928923,
+      "postedAt": 1796981485,
       "tags": [
-        "AI Engineering"
+        "Remote"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+      "summary": "Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching und einem klaren Weg i"
     },
     {
-      "id": "arbeitnow:remote-senior-product-manager-billing-engine-platforms-monetization-375856",
-      "title": "Senior Product Manager, Billing Engine & Platforms Monetization",
-      "org": "gitlab",
+      "id": "arbeitnow:remote-senior-cloud-security-engineer-koln-137872",
+      "title": "Senior Cloud Security Engineer (m/f/d)",
+      "org": "epilot GmbH",
+      "role": "training",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-cloud-security-engineer-koln-137872",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796981481,
+      "tags": [
+        "Tech",
+        "Remote"
+      ],
+      "summary": "Are you ready to be a technology leader in the SaaS space? Join epilot! More than 200 energy suppliers and grid operators in Germany and Austria run on epilot, the energy XRM. Many of them are critical infrastructure, and together they trust us with the data o"
+    },
+    {
+      "id": "arbeitnow:freelance-webdesigner-berlin-477320",
+      "title": "Freelance Webdesigner (m/w/d)",
+      "org": "vOffice Software",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/voffice-software/freelance-webdesigner-berlin-477320",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796981458,
+      "tags": [
+        "Remote",
+        "Web Development"
+      ],
+      "summary": "Über vOffice Die agentische Buchungssoftware von vOffice macht die professionelle Verwaltung und Vermarktung von Ferienunterkünften zum Kinderspiel. Für unsere Kunden erstellen wir moderne Websites, über die Gäste ihre Unterkunft finden und direkt buchen: schn"
+    },
+    {
+      "id": "arbeitnow:delivery-manager-berlin-246910",
+      "title": "Delivery Manager (m/w/d)",
+      "org": "FourEnergy GmbH",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/fourenergy-gmbh/delivery-manager-berlin-246910",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796979666,
+      "tags": [
+        "Remote",
+        "Project Management"
+      ],
+      "summary": "Delivery Manager (m/w/d) Bei der FourEnergy GmbH suchen wir leidenschaftliche Macher, die mit voller Energie und Tatendrang an die Arbeit gehen. Du bist jemand, der nicht nur über Ziele spricht, sondern für sie brennt und sie mit unermüdlichem Einsatz verfolgt"
+    },
+    {
+      "id": "arbeitnow:social-media-manager-schwerpunkt-meta-ads-performance-marketing-berlin-462401",
+      "title": "Social Media Manager (m/w/d) – Schwerpunkt Meta Ads & Performance Marketing",
+      "org": "Horn Druck & Verlag KG",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/horn-druck-verlag-kg/social-media-manager-schwerpunkt-meta-ads-performance-marketing-berlin-462401",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796977855,
+      "tags": [
+        "Remote",
+        "Online Marketing"
+      ],
+      "summary": "Über die Horn Druck & Verlag KG Die Horn Druck & Verlag KG ist ein traditionsreiches, seit 1986 bestehendes Unternehmen mit Fokussierung auf die Fitness- und Gesundheitsbranche. Wir beraten unsere Kunden innovativ, kreativ und individuell mit maßgeschneiderten"
+    },
+    {
+      "id": "arbeitnow:remote-director-enterprise-sales-public-sector-370766",
+      "title": "Director, Enterprise Sales (Public Sector)",
+      "org": "Datadog",
       "role": "training",
       "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-product-manager-billing-engine-platforms-monetization-375856",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/remote-director-enterprise-sales-public-sector-370766",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796928922,
+      "postedAt": 1796993716,
       "tags": [
-        "Monetization & Analytics"
+        "Enterprise Sales"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+      "summary": "&lt;p&gt;Our Director, Enterprise Sales will provide strategy, mentorship, and guidance for a team of Enterprise Sales Executives who are responsible for driving new business through the full sales cycle.&lt;/p&gt; &lt;p&gt;&lt;em&gt;At Datadog, we place value"
     },
     {
-      "id": "arbeitnow:remote-senior-backend-engineer-419205",
-      "title": "Senior Backend Engineer",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-419205",
+      "id": "arbeitnow:remote-senior-sap-consultant-uk-london-296230",
+      "title": "Senior SAP Consultant - UK",
+      "org": "Yopeso Romania SRL",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/yopeso-romania-srl/remote-senior-sap-consultant-uk-london-296230",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796928922,
+      "postedAt": 1796993488,
       "tags": [
-        "Engineering - Generalist"
+        "Finance",
+        "Remote"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+      "summary": "Yopeso has been developing a diverse range of software products, from large-scale applications to smaller solutions, for 20 years. With a growing team of over 300 employees across five locations, we are dedicated to fostering a culture of growth, transparency,"
     },
     {
-      "id": "arbeitnow:remote-intermediate-backend-engineer-301847",
-      "title": "Intermediate Backend Engineer",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-intermediate-backend-engineer-301847",
+      "id": "arbeitnow:field-marketing-manager-anywhere-in-france-441102",
+      "title": "Field Marketing Manager",
+      "org": "Alan",
+      "role": "training",
+      "location": "Anywhere in France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/field-marketing-manager-anywhere-in-france-441102",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796928922,
+      "postedAt": 1796982011,
       "tags": [
-        "Engineering - Generalist"
+        "Sales 🇫🇷"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-engineering-manager-switchboard-161742",
-      "title": "Engineering Manager, Switchboard",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-switchboard-161742",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796928922,
-      "tags": [
-        "Platforms Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-associate-backend-engineer-381608",
-      "title": "Associate Backend Engineer",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-associate-backend-engineer-381608",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796928922,
-      "tags": [
-        "Engineering - Generalist"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:senior-ai-engineer-grafana-ai-ml-united-kingdom-remote-493771",
-      "title": "Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote",
-      "org": "grafanalabs",
-      "role": "marketing",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/grafanalabs/senior-ai-engineer-grafana-ai-ml-united-kingdom-remote-493771",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796928920,
-      "tags": [
-        "R&D: Artificial Intelligence (AI)"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
-    },
-    {
-      "id": "arbeitnow:ai-staff-application-security-engineer-uk-remote-461419",
-      "title": "AI Staff Application Security Engineer | UK | Remote",
-      "org": "grafanalabs",
-      "role": "marketing",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/grafanalabs/ai-staff-application-security-engineer-uk-remote-461419",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796928920,
-      "tags": [
-        "R&D: Security"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
+      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe"
     },
     {
       "id": "arbeitnow:remote-principal-competitive-strategist-383057",
@@ -629,20 +422,38 @@
       "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans th"
     },
     {
-      "id": "arbeitnow:senior-marketing-manager-paris-76617",
-      "title": "Senior Marketing Manager",
-      "org": "Yubo",
+      "id": "arbeitnow:hr-teamassistentin-payroll-transformationsprojekt-zurich-48564",
+      "title": "HR-Teamassistent:in (Payroll-Transformationsprojekt)",
+      "org": "Coopers Group AG",
       "role": "training",
-      "location": "Paris - Full Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/yubo/senior-marketing-manager-paris-76617",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/hr-teamassistentin-payroll-transformationsprojekt-zurich-48564",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1796928015,
+      "postedAt": 1796979666,
       "tags": [
-        "Brand Marketing"
+        "Remote",
+        "Administration"
       ],
-      "summary": "Who we are Yubo is the instantly social, social app: the leading real-time social discovery platform where you can meet new people for friendship, crushes and community. Our mission is to help young adults find community - whoever they are, wherever they are a"
+      "summary": "................ Für unseren Kunden in Zürich (remote), suchen wir eine:n erfahrene:n, motivierte:n und aufgeschlossene:n HR-Teamassistent:in für Payroll-Transformationsprojekt. Deine Aufgaben: Unterstützung des HR-Teams bei der Umsetzung eines umfassenden Pay"
+    },
+    {
+      "id": "arbeitnow:remote-senior-vfx-artist-netherlands-172432",
+      "title": "Senior VFX Artist",
+      "org": "Keywords Intl1",
+      "role": "project",
+      "location": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/keywords-intl1/remote-senior-vfx-artist-netherlands-172432",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1796973613,
+      "tags": [
+        "Create",
+        "Remote"
+      ],
+      "summary": "Forgotten Empires is a full-service game developer focused on Windows PC games. Our team consists of 90+ passionate individuals from around the globe, each of whom brings a unique skill set and perspective to the table. Since 2022 we are part of Keywords Studi"
     },
     {
       "id": "arbeitnow:remote-network-consultant-medior-senior-gouda-497145",
@@ -693,39 +504,6 @@
         "Revenue Growth"
       ],
       "summary": "monday.com is the AI work platform powering the most ambitious teams. 250,000+ customers across departments use us to bring people, workflows, and AI agents together on one flexible platform where AI doesn't just assist, it executes. We move fast, build things"
-    },
-    {
-      "id": "arbeitnow:remote-cg-art-director-ai-driven-amsterdam-221694",
-      "title": "CG Art Director (AI-Driven)",
-      "org": "INDG",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.nl/jobs/companies/indg/remote-cg-art-director-ai-driven-amsterdam-221694",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796873488,
-      "tags": [
-        "INDG",
-        "Remote"
-      ],
-      "summary": "INDG is looking for a CG Art Director to lead the visual direction of CGI stills, animations, and interactive product experiences for global brands. You will connect creative intent with CGI and AI-assisted execution. The role sits between product storytelling"
-    },
-    {
-      "id": "arbeitnow:remote-senior-commercial-customer-success-manager-dutch-speaking-283046",
-      "title": "(Senior) Commercial Customer Success Manager (d/f/m) - Dutch Speaking",
-      "org": "Vivenu",
-      "role": "training",
-      "location": "Hybrid/Remote Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/vivenu/remote-senior-commercial-customer-success-manager-dutch-speaking-283046",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1796873219,
-      "tags": [
-        "Customer Experience"
-      ],
-      "summary": "Redefine the future of live entertainment tech Welcome to vivenu, the global leader in event ticketing tech and one of the world’s fastest-growing live entertainment tech firms. We are transforming event ticketing for global leaders like the Grammys, the Golde"
     },
     {
       "id": "remotive:2086540",
