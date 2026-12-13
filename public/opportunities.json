@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T04:38:50.569Z",
+  "updatedAt": "2026-12-13T21:54:02.341Z",
   "sourceCount": 2,
   "totalFetched": 312,
-  "relevantCount": 50,
+  "relevantCount": 41,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,20 +11,68 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:data-engineer-london-290379",
-      "title": "Data Engineer",
-      "org": "Kraken",
+      "id": "arbeitnow:manufacturing-engineer-production-planner-space-sector-dusseldorf-206148",
+      "title": "Manufacturing Engineer - Production Planner Space Sector",
+      "org": "The Exploration Company",
       "role": "training",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/data-engineer-london-290379",
+      "location": "Düsseldorf",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/manufacturing-engineer-production-planner-space-sector-dusseldorf-206148",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797122412,
+      "postedAt": 1797187218,
       "tags": [
-        "Tech Development"
+        "MAIT"
       ],
-      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. At The Exploration Company, we develop, manufacture, and operate Nyx — a modular, reusable orbital spacecraft designed to be refueled in orbit and transport cargo, with crewed missions p"
+    },
+    {
+      "id": "arbeitnow:senior-project-manager-avionics-gnc-flight-software-munich-158835",
+      "title": "Senior Project Manager : Avionics, GNC & Flight Software",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-project-manager-avionics-gnc-flight-software-munich-158835",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797187218,
+      "tags": [
+        "Program"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. The Avionics, Guidance, Navigation and Control (GNC), and Flight Software (FSW) functions are central to the safe and reliable operation of the vehicle. Together, they provide the electr"
+    },
+    {
+      "id": "arbeitnow:thermal-analysis-engineer-munich-204287",
+      "title": "Thermal Analysis Engineer",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/thermal-analysis-engineer-munich-204287",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797187218,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Here at The Exploration Company we are developing, producing, and operating Nyx, a modular and reusable space orbital vehicle that can eventually be refueled in orbit, and which carries "
+    },
+    {
+      "id": "arbeitnow:valve-test-engineer-bordeaux-54065",
+      "title": "Valve Test Engineer",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Bordeaux, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/valve-test-engineer-bordeaux-54065",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797187214,
+      "tags": [
+        "MAIT"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We want you as a highly talented Valve Test Engineer II, to help us advance our mission by leading cryogenic valve testing for our high-thrust engine. You will be the primary engineer re"
     },
     {
       "id": "arbeitnow:senior-backend-engineer-golang-paris-based-307694",
@@ -43,20 +91,176 @@
       "summary": "About Voodoo Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ "
     },
     {
-      "id": "arbeitnow:customer-success-manager-southern-europe-paris-276136",
-      "title": "Customer Success Manager, Southern Europe",
-      "org": "anthropic",
-      "role": "training",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/anthropic/customer-success-manager-southern-europe-paris-276136",
+      "id": "arbeitnow:klaviyo-account-manager-e-mail-sms-retention-spremberg-27526",
+      "title": "Klaviyo Account Manager (d/w/m) | E-Mail & SMS Retention",
+      "org": "Email Scales Agency",
+      "role": "marketing",
+      "location": "Spremberg",
+      "url": "https://www.arbeitnow.com/jobs/companies/email-scales-agency/klaviyo-account-manager-e-mail-sms-retention-spremberg-27526",
       "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797090926,
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797193849,
+      "tags": [
+        "Remote",
+        "CRM",
+        "Direct Marketing"
+      ],
+      "summary": "Du gibst morgens die Kampagne frei, die du mit deinem Kunden geplant hast. Mittags geht sie an Hunderttausende Abonnenten raus, und abends siehst du in Klaviyo, wie die Bestellungen reinlaufen. Ziemlich guter Arbeitstag, oder? Bei uns startest du nicht mit Pro"
+    },
+    {
+      "id": "arbeitnow:werkstudent-growth-associate-berlin-465460",
+      "title": "Werkstudent Growth Associate (m/w/d)",
+      "org": "Eneto GmbH",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/eneto-gmbh/werkstudent-growth-associate-berlin-465460",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797192037,
+      "tags": [
+        "Remote",
+        "Business Development"
+      ],
+      "summary": "Bei Eneto machen wir moderne Klimaanlagen- und Heizlösungen schnell, einfach und bezahlbar zugänglich. Mit hochwertigen Markenprodukten, klaren Prozessen und transparenten Festpreisen kommen Kunden ohne Aufwand zur optimalen Lösung. Über 70.000 Kundenerfahrung"
+    },
+    {
+      "id": "arbeitnow:remote-senior-data-scientist-research-eu-uk-berlin-124242",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+      "org": "Makersite GmbH",
+      "role": "training",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-124242",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797186679,
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "summary": "Senior Data Scientist - Research (m/f/x) Location: EU (Remote) Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empowe"
+    },
+    {
+      "id": "arbeitnow:ux-ui-designer-e-commerce-cro-berlin-348584",
+      "title": "UX/UI Designer (m/w/d) – E-Commerce & CRO",
+      "org": "Sectionheroes",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-348584",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797161443,
+      "tags": [
+        "Remote",
+        "Media",
+        "Screen and Web Design"
+      ],
+      "summary": "100 % Remote | Vollzeit | Festanstellung | ab sofort Stell dir vor, dein Design verschwindet nicht im Backlog, sondern ist eine Woche später live im Shop einer Brand, die du aus Instagram kennst. Und der A/B-Test zeigt: 30.000 € mehr Umsatz im Monat. Genau sol"
+    },
+    {
+      "id": "arbeitnow:mediengestalter-webdesign-e-commerce-berlin-71787",
+      "title": "Mediengestalter (m/w/d) – Webdesign & E-Commerce",
+      "org": "Sectionheroes",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/mediengestalter-webdesign-e-commerce-berlin-71787",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797161443,
+      "tags": [
+        "Remote",
+        "Media",
+        "Screen and Web Design"
+      ],
+      "summary": "100 % Remote | Vollzeit | Festanstellung | ab sofort Stell dir vor, du gestaltest statt des nächsten Flyers die Produktseite einer Brand, die du aus Instagram kennst, und ein paar Wochen später zeigt dein A/B-Test: 30.000 € mehr Umsatz im Monat. Genau solche E"
+    },
+    {
+      "id": "arbeitnow:e-commerce-manager-schwerpunkt-design-cro-berlin-251106",
+      "title": "E-Commerce Manager (m/w/d) – Schwerpunkt Design & CRO",
+      "org": "Sectionheroes",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/e-commerce-manager-schwerpunkt-design-cro-berlin-251106",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797161443,
+      "tags": [
+        "Remote",
+        "Online Marketing"
+      ],
+      "summary": "100 % Remote | Vollzeit | Festanstellung | ab sofort Stell dir vor, du gestaltest die Produktseite einer Brand, die du aus Instagram kennst, und ein paar Wochen später zeigt dein A/B-Test: 30.000 € mehr Umsatz im Monat. Genau solche Ergebnisse liefern wir, und"
+    },
+    {
+      "id": "arbeitnow:remote-senior-sap-abap-developer-architect-product-development-berlin-202108",
+      "title": "(Senior) SAP ABAP Developer/Architect – Product Development (m/w/d)",
+      "org": "Natuvion GmbH",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-abap-developer-architect-product-development-berlin-202108",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797154331,
+      "tags": [
+        "Product Development",
+        "Remote"
+      ],
+      "summary": "Als (Senior) SAP ABAP Developer/Architect – Produktentwicklung (m/w/d) gestaltest du die Zukunft unserer Produktfamilie und Transformationsplattform Natuvion DCS (Data Conversion Suite). Dabei arbeitest du an der Schnittstelle zur unserem Transformationsgeschä"
+    },
+    {
+      "id": "arbeitnow:assistenz-der-geschaftsfuhrung-founders-associate-reichartshausen-81225",
+      "title": "Assistenz der Geschäftsführung / Founder's Associate (m/w/d)",
+      "org": "Peters und Partner",
+      "role": "hr",
+      "location": "Reichartshausen",
+      "url": "https://www.arbeitnow.com/jobs/companies/peters-und-partner/assistenz-der-geschaftsfuhrung-founders-associate-reichartshausen-81225",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797154253,
+      "tags": [
+        "Remote",
+        "Business Operations"
+      ],
+      "summary": "Remote von überall auf der Welt, direkt an der Seite von zwei Gründern, die schon über 20 Firmen aufgebaut haben. Über uns Wir bauen Firmen um Menschen herum, die eine gute Idee haben und sie selbst vorantreiben wollen. Unsere beiden Gründer sind Venture-Archi"
+    },
+    {
+      "id": "arbeitnow:remote-senior-performance-marketing-manager-all-genders-d2c-beauty-berlin-321440",
+      "title": "Senior Performance Marketing Manager (all genders) – D2C Beauty",
+      "org": "Maniko Nails GmbH",
+      "role": "marketing",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/maniko-nails-gmbh/remote-senior-performance-marketing-manager-all-genders-d2c-beauty-berlin-321440",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797132697,
+      "tags": [
+        "Marketing",
+        "Remote"
+      ],
+      "summary": "Position: Vollzeit (40h) Ort: Remote in Deutschland oder Office Berlin Start Datum: ab sofort oder nach Vereinbarung Sprachen: Sehr gutes Deutsch und Englisch Du willst Media nicht nur verwalten, sondern profitables Wachstum über drei Märkte selbst steuern? Da"
+    },
+    {
+      "id": "arbeitnow:remote-senior-sales-manager-live-entertainment-81236",
+      "title": "(Senior) Sales Manager (d/f/m) – Live Entertainment",
+      "org": "Vivenu",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/vivenu/remote-senior-sales-manager-live-entertainment-81236",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797131248,
       "tags": [
         "Sales"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
+      "summary": "Gestalte die Zukunft von Live-Entertainment-Tech Willkommen bei vivenu – dem globalen Vorreiter für Event-Ticketing-Technologie und einem der weltweit schnellst wachsenden Tech-Unternehmen im Live-Entertainment. Wir revolutionieren Ticketing für internationale"
     },
     {
       "id": "arbeitnow:supply-chain-co-founder-head-of-product-100-remote-duisburg-81416",
@@ -155,351 +359,36 @@
       "summary": "&lt;p&gt;Willst Du, dass Deine Arbeit eine echte Bedeutung &amp; spürbare Auswirkung für uns als Gesellschaft hat? Hast Du Lust mit einem großartigen Team eine sichere, digitale Zukunft aufzubauen?&lt;/p&gt; &lt;p&gt;&lt;span style=\"color: rgb(222, 220, 0);\"&g"
     },
     {
-      "id": "arbeitnow:remote-senior-python-backend-engineer-berlin-317769",
-      "title": "Senior Python Backend Engineer (m/f/x)",
-      "org": "Makersite GmbH",
-      "role": "hr",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-317769",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797111088,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "summary": "Job Title: (Senior) Python Engineer (m/f/x) Location: EU (Remote) Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empo"
-    },
-    {
-      "id": "arbeitnow:remote-ai-solution-architect-nurnberg-mittelfranken-5526",
-      "title": "AI Solution Architect (m/w/d)",
-      "org": "virtual7 GmbH",
+      "id": "arbeitnow:remote-dental-field-trainer-birmingham-349505",
+      "title": "Dental Field Trainer - Birmingham",
+      "org": "Dandy",
       "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-5526",
+      "location": "United Kingdom - Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dandy/remote-dental-field-trainer-birmingham-349505",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797111086,
+      "postedAt": 1797176413,
       "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
+        "Commercial"
       ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
+      "summary": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through te"
     },
     {
-      "id": "arbeitnow:remote-senior-oracle-data-engineer-karlsruhe-454497",
-      "title": "Senior Oracle Data Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-454497",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797111086,
-      "tags": [
-        "Customer Cluster Finance",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:remote-detection-security-automation-engineer-bonn-67942",
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-67942",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797111086,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
-    },
-    {
-      "id": "arbeitnow:remote-director-consulting-public-sector-karlsruhe-308877",
-      "title": "Director Consulting Public Sector (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-director-consulting-public-sector-karlsruhe-308877",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797111086,
-      "tags": [
-        "Core Cluster Sales",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-374990",
-      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-374990",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797111086,
-      "tags": [
-        "Customer Cluster Healthcare",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:web-developer-full-time-berlin-377627",
-      "title": "Web Developer | Full Time (m/w/d)",
-      "org": "CONROO GmbH",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/web-developer-full-time-berlin-377627",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797103832,
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "summary": "🚧 Picture logistics that run like clockwork – fast, smart, and seamless. Autonomous logistics does not start with self-driving trucks. It starts with CONROO. At CONROO, we are building an intelligent infrastructure that drives terminals and depots towards aut"
-    },
-    {
-      "id": "arbeitnow:remote-senior-systems-engineer-enterprise-germany-245222",
-      "title": "Senior Systems Engineer, Enterprise (Germany)",
-      "org": "purestorage",
+      "id": "arbeitnow:remote-principal-cinematic-producer-production-188218",
+      "title": "Principal Cinematic Producer - Production",
+      "org": "Firesprite",
       "role": "marketing",
       "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/purestorage/remote-senior-systems-engineer-enterprise-germany-245222",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/firesprite/remote-principal-cinematic-producer-production-188218",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797101721,
+      "postedAt": 1797134121,
       "tags": [
-        "Sales"
+        "Firesprite"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans th"
-    },
-    {
-      "id": "arbeitnow:remote-founding-product-engineer-ai-full-stack-322115",
-      "title": "Founding Product Engineer, AI & Full-stack",
-      "org": "Eleve Talent",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/eleve-talent/remote-founding-product-engineer-ai-full-stack-322115",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797100810,
-      "tags": [
-        "Sonder Health"
-      ],
-      "summary": "About the Company Sonder Health is tackling a $25B crisis in hospital operations. Each year, millions of hospitalized patients who are medically ready to leave can't get discharged because coordinating post-acute care (skilled nursing, rehab, home health) is s"
-    },
-    {
-      "id": "arbeitnow:remote-selbststandiger-handelsvertreter-vertrieb-landwirtschaftliche-software-munchen-434664",
-      "title": "selbstständiger Handelsvertreter (m/w/d) Vertrieb landwirtschaftliche Software",
-      "org": "Wimex-Gruppe",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/wimex-gruppe/remote-selbststandiger-handelsvertreter-vertrieb-landwirtschaftliche-software-munchen-434664",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797100280,
-      "tags": [
-        "geo-konzept GmbH",
-        "Remote"
-      ],
-      "summary": "Die geo-konzept GmbH (ein Partnerunternehmen der Wimex Group) steht bereits seit 1992 für zuverlässige und robuste Sensorik, GPS- und GIS-Technologien für die Agrar- und Forstwirtschaft sowie die Steinindustrie. Das Unternehmen zählt zu den Marktführern im Ber"
-    },
-    {
-      "id": "arbeitnow:senior-social-media-managerin-berlin-39515",
-      "title": "Senior Social Media Manager:in (m/w/d)",
-      "org": "brandneo GmbH",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/brandneo-gmbh/senior-social-media-managerin-berlin-39515",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797091248,
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "summary": "Wir sind eine Social-first Kreativagentur mit Standorten in Dortmund und Hamburg. Seit 2019 entwickeln wir starke Inhalte und Kampagnen für große Marken, NGOs und ambitionierte Startups - immer dort, wo Menschen wirklich aufmerksam sind: in Social Media. Unser"
-    },
-    {
-      "id": "arbeitnow:remote-test-automation-engineer-258895",
-      "title": "Test Automation Engineer (f/m/d)",
-      "org": "ecosio",
-      "role": "training",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-258895",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797090928,
-      "tags": [
-        "Web App Development"
-      ],
-      "summary": "&lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solut"
-    },
-    {
-      "id": "arbeitnow:remote-account-executive-public-sector-germany-police-polizei-155042",
-      "title": "Account Executive - Public Sector Germany - Police (Polizei)",
-      "org": "celonis",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-account-executive-public-sector-germany-police-polizei-155042",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797090924,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise "
-    },
-    {
-      "id": "arbeitnow:remote-account-executive-public-sector-germany-defense-bundeswehr-149788",
-      "title": "Account Executive - Public Sector Germany - Defense (Bundeswehr)",
-      "org": "celonis",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-account-executive-public-sector-germany-defense-bundeswehr-149788",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797090924,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise "
-    },
-    {
-      "id": "arbeitnow:mobility-co-founder-head-of-product-100-remote-coventry-67635",
-      "title": "Mobility Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Coventry",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-coventry-67635",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797123320,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:medtech-co-founder-head-of-product-100-remote-nottingham-89706",
-      "title": "MedTech Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Nottingham",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/medtech-co-founder-head-of-product-100-remote-nottingham-89706",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797123320,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:healthtech-co-founder-head-of-product-100-remote-liverpool-179263",
-      "title": "HealthTech Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Liverpool",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/healthtech-co-founder-head-of-product-100-remote-liverpool-179263",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797123320,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:ai-infrastructure-co-founder-head-of-product-100-remote-brighton-433283",
-      "title": "AI Infrastructure Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Brighton",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/ai-infrastructure-co-founder-head-of-product-100-remote-brighton-433283",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797123320,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:remote-senior-geospatial-consultant-fme-cambridge-475456",
-      "title": "Senior Geospatial Consultant (FME)",
-      "org": "VertiGIS Group",
-      "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/vertigis-group/remote-senior-geospatial-consultant-fme-cambridge-475456",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797123090,
-      "tags": [
-        "Professional Service",
-        "Remote"
-      ],
-      "summary": "Senior Geospatial Consultant (FME) Location: UK (VertiGIS HQ is in Cambridge, UK - Hybrid Working Available) or Ireland (Remote Working) Employment Type: Full Time, Permanent About VertiGIS At VertiGIS, we help organisations unlock the full value of their geos"
-    },
-    {
-      "id": "arbeitnow:remote-senior-full-stack-engineer-295505",
-      "title": "Senior Full Stack Engineer",
-      "org": "Kraken",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/remote-senior-full-stack-engineer-295505",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797122412,
-      "tags": [
-        "Tech Development"
-      ],
-      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
-    },
-    {
-      "id": "arbeitnow:remote-mid-market-account-executive-uki-308330",
-      "title": "Mid-Market Account Executive UK&I",
-      "org": "Bitwarden",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/bitwarden/remote-mid-market-account-executive-uki-308330",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797112520,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "&lt;p&gt;Bitwarden is the trusted identity security leader for millions of users worldwide, empowering enterprises, developers, and individuals to securely manage and share sensitive information anywhere. Bitwarden makes it easy for all users to extend robust "
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Firesprite is a visionary game development studio where immersive experiences meet unforgettable storytelling. We build showcase titles for PlayStation platforms as part of the PlayStation Studios family.&lt;br&gt;&lt;"
     },
     {
       "id": "arbeitnow:space-tech-co-founder-head-of-product-100-remote-toulouse-415133",
@@ -580,40 +469,6 @@
         "EWOR"
       ],
       "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:remote-stage-ia-generative-creation-de-videos-dactivite-physique-adaptee-apa-bordeaux-298045",
-      "title": "Stage – IA générative & création de vidéos d’Activité Physique Adaptée (APA)",
-      "org": "RH Partners",
-      "role": "training",
-      "location": "Poste à distance",
-      "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/remote-stage-ia-generative-creation-de-videos-dactivite-physique-adaptee-apa-bordeaux-298045",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797067880,
-      "tags": [
-        "Informatique",
-        "Remote"
-      ],
-      "summary": "My GOOD LIFE recrute ! Rejoignez un projet innovant à l’intersection de l’intelligence artificielle, de la vidéo et de l’Activité Physique Adaptée My GOOD LIFE développe des solutions et des contenus visant à promouvoir l’Activité Physique Adaptée auprès de di"
-    },
-    {
-      "id": "arbeitnow:independent-business-development-partner-zurich-344958",
-      "title": "Independent Business Development Partner",
-      "org": "Sakinatou Agency",
-      "role": "marketing",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/sakinatou-agency/independent-business-development-partner-zurich-344958",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797125438,
-      "tags": [
-        "Remote",
-        "Business Development"
-      ],
-      "summary": "About the opportunity We are a growing digital marketing company based in Switzerland, helping businesses strengthen their online presence, develop their brand identity and attract new customers. Our services include: Website design and development Social medi"
     },
     {
       "id": "arbeitnow:senior-solution-engineer-dach-bern-153525",
@@ -714,21 +569,31 @@
       "summary": "About Huzzle At Huzzle, we connect exceptional talent with top opportunities at leading companies across the UK, US, Canada, Europe, and Australia. Our clients include fast-growing startups, digital agencies, SaaS companies, and tech-enabled businesses across "
     },
     {
-      "id": "arbeitnow:remote-solution-architect-amsterdam-469417",
-      "title": "Solution Architect Amsterdam",
-      "org": "Stichting GGZ inGeest",
-      "role": "project",
-      "location": "Werken op afstand",
-      "url": "https://www.arbeitnow.nl/jobs/companies/stichting-ggz-ingeest/remote-solution-architect-amsterdam-469417",
-      "source": "Arbeitnow",
+      "id": "remotive:1680495",
+      "title": "Remote Office Assistant",
+      "org": "Coalition Technologies",
+      "role": "training",
+      "location": "Worldwide",
+      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+      "source": "Remotive",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797057116,
+      "postedAt": "2026-12-11T20:18:13",
       "tags": [
-        "Ondersteunende diensten",
-        "Remote"
+        "CSS",
+        "excel",
+        "frontend",
+        "git",
+        "html",
+        "illustrator",
+        "magento",
+        "photoshop",
+        "php",
+        "shopify",
+        "wordpress",
+        "MySQL"
       ],
-      "summary": "Als Solution Architect bij GGZ inGeest help je onze zorgprofessionals hun werk beter en slimmer te doen – met betrouwbare, veilige en goed geïntegreerde informatiesystemen. Jij bent de schakel tussen strategie en uitvoering, en vertaalt onze organisatiedoelen "
+      "summary": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal operations tasks. This role is ideal for someone with strong commun"
     },
     {
       "id": "remotive:2086540",
