@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:41:02.947Z",
+  "updatedAt": "2026-12-16T21:12:45.913Z",
   "sourceCount": 2,
-  "totalFetched": 311,
-  "relevantCount": 44,
+  "totalFetched": 312,
+  "relevantCount": 28,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,294 +11,110 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:senior-software-engineer-c-nms-berlin-49502",
-      "title": "Senior Software Engineer, C++ | NMS",
-      "org": "Ninjaone",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/ninjaone/senior-software-engineer-c-nms-berlin-49502",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797382522,
-      "tags": [
-        "Development"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h3&gt;About us&lt;/h3&gt; &lt;p&gt;NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries&lt;br&gt;&lt;br&gt;The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous p"
-    },
-    {
-      "id": "arbeitnow:director-partnerships-europe-111903",
-      "title": "Director Partnerships, Europe",
-      "org": "Cloudbedsthirdpartyboard",
-      "role": "training",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.com/jobs/companies/cloudbedsthirdpartyboard/director-partnerships-europe-111903",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797382519,
-      "tags": [
-        "Strategic Partnerships"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;𝗪𝗵𝗮𝘁 𝗠𝗮𝗸𝗲𝘀 𝗖𝗹𝗼𝘂𝗱𝗯𝗲𝗱𝘀 𝗨𝗻𝗶𝗾𝘂𝗲&lt;/p&gt; &lt;p&gt;At &lt;a href=\"https://www.cloudbeds.com/\"&gt;Cloudbeds&lt;/a&gt;, we're not just building software, we're transforming hospitality. Our platform p"
-    },
-    {
-      "id": "arbeitnow:quality-assurance-specialist-production-munich-1044",
-      "title": "Quality Assurance Specialist - Production (m/f/d)",
+      "id": "arbeitnow:senior-people-operations-specialist-munich-437682",
+      "title": "Senior People Operations Specialist (m/f/d)",
       "org": "TYTAN Technologies GmbH",
-      "role": "training",
+      "role": "marketing",
       "location": "Munich, Bayern, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/quality-assurance-specialist-production-munich-1044",
+      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-people-operations-specialist-munich-437682",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797370307,
+      "postedAt": 1797436286,
       "tags": [
-        "Operations"
+        "People and Culture"
       ],
       "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything"
     },
     {
-      "id": "arbeitnow:senior-ux-researcher-designer-leeds-109020",
-      "title": "Senior UX Researcher/ Designer",
-      "org": "Genio",
-      "role": "training",
-      "location": "Leeds",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/genio/senior-ux-researcher-designer-leeds-109020",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797404129,
-      "tags": [
-        "Learner Experience"
-      ],
-      "summary": "&lt;h2&gt;&lt;strong&gt;Hi 👋 we’re Genio. We create beautifully simple learning tools that boost knowledge, skills, and confidence.&lt;/strong&gt;&lt;/h2&gt; &lt;ul&gt; &lt;li&gt;There’s 90+ of us around the UK with our HQ in Leeds.&lt;/li&gt; &lt;li&gt;Our s"
-    },
-    {
-      "id": "arbeitnow:senior-growth-marketer-leeds-200938",
-      "title": "Senior Growth Marketer",
-      "org": "Genio",
-      "role": "training",
-      "location": "Leeds",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/genio/senior-growth-marketer-leeds-200938",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797404129,
-      "tags": [
-        "Learner Experience"
-      ],
-      "summary": "&lt;h2&gt;&lt;strong&gt;Hi 👋 we’re Genio. We create beautifully simple learning tools that boost knowledge, skills, and confidence.&lt;/strong&gt;&lt;/h2&gt; &lt;ul&gt; &lt;li&gt;There’s 90+ of us around the UK with our HQ in Leeds.&lt;/li&gt; &lt;li&gt;Our s"
-    },
-    {
-      "id": "arbeitnow:product-manager-billing-fluent-french-english-paris-65316",
-      "title": "Product Manager Billing - (Fluent French & English)",
-      "org": "Kaluza",
-      "role": "marketing",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-billing-fluent-french-english-paris-65316",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797392430,
-      "tags": [
-        "Product"
-      ],
-      "summary": "Job title: Product Manager (Billing) Location: Paris — Hybrid (3 days in office) Team: Product Management - Billing & Payments Reporting to: Head of Product This role is based in Paris, France and requires the successful candidate to be based in or willing to "
-    },
-    {
-      "id": "arbeitnow:director-partnerships-europe-283708",
+      "id": "arbeitnow:director-partnerships-europe-409443",
       "title": "Director Partnerships, Europe",
-      "org": "Cloudbedsthirdpartyboard",
+      "org": "cloudbeds",
       "role": "training",
       "location": "Location not specified",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cloudbedsthirdpartyboard/director-partnerships-europe-283708",
+      "url": "https://www.arbeitnow.com/jobs/companies/cloudbeds/director-partnerships-europe-409443",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797382520,
+      "postedAt": 1797425716,
       "tags": [
         "Strategic Partnerships"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;𝗪𝗵𝗮𝘁 𝗠𝗮𝗸𝗲𝘀 𝗖𝗹𝗼𝘂𝗱𝗯𝗲𝗱𝘀 𝗨𝗻𝗶𝗾𝘂𝗲&lt;/p&gt; &lt;p&gt;At &lt;a href=\"https://www.cloudbeds.com/\"&gt;Cloudbeds&lt;/a&gt;, we're not just building software, we're transforming hospitality. Our platform p"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p data-path-to-node=\"0\"&gt;&lt;strong data-path-to-node=\"0\" data-index-in-node=\"0\"&gt;What Makes Cloudbeds Unique&lt;/strong&gt;&lt;/p&gt; &lt;p data-path-to-node=\"1\"&gt;At &lt;a href=\"https://www.cloudbeds.com/\"&gt;Cloudbe"
     },
     {
-      "id": "arbeitnow:director-partnerships-europe-437655",
-      "title": "Director Partnerships, Europe",
-      "org": "Cloudbedsthirdpartyboard",
+      "id": "arbeitnow:staff-product-manager-agentic-ai-platform-paris-141293",
+      "title": "Staff Product Manager, Agentic & AI Platform",
+      "org": "Photoroom",
       "role": "training",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.nl/jobs/companies/cloudbedsthirdpartyboard/director-partnerships-europe-437655",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/photoroom/staff-product-manager-agentic-ai-platform-paris-141293",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797382520,
+      "postedAt": 1797446412,
+      "tags": [
+        "R&D"
+      ],
+      "summary": "About us Founded in 2019 and part of Y Combinator’s Summer 2020 cohort, Photoroom is the leading AI photo and video solution for e-commerce, helping businesses sell at first sight. Backed by Series B funding, we’ve reached 300M+ downloads and now process aroun"
+    },
+    {
+      "id": "arbeitnow:senior-avionics-engineer-easa-b2-heavy-maintenance-basel-190860",
+      "title": "Senior Avionics Engineer (EASA B2) - Heavy Maintenance",
+      "org": "OnTarget Communications",
+      "role": "training",
+      "location": "Basel, Basel-Stadt, Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-avionics-engineer-easa-b2-heavy-maintenance-basel-190860",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797436284,
+      "tags": [],
+      "summary": "Switzerland | Permanent Opportunity | Full-Time | Relocation Package Available Where Technical Expertise Meets Aviation Excellence Behind every reliable flight is an avionics specialist who can diagnose the unexpected, solve complex technical challenges, and e"
+    },
+    {
+      "id": "arbeitnow:director-partnerships-europe-23813",
+      "title": "Director Partnerships, Europe",
+      "org": "cloudbeds",
+      "role": "training",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.ch/jobs/companies/cloudbeds/director-partnerships-europe-23813",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797425717,
       "tags": [
         "Strategic Partnerships"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;𝗪𝗵𝗮𝘁 𝗠𝗮𝗸𝗲𝘀 𝗖𝗹𝗼𝘂𝗱𝗯𝗲𝗱𝘀 𝗨𝗻𝗶𝗾𝘂𝗲&lt;/p&gt; &lt;p&gt;At &lt;a href=\"https://www.cloudbeds.com/\"&gt;Cloudbeds&lt;/a&gt;, we're not just building software, we're transforming hospitality. Our platform p"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p data-path-to-node=\"0\"&gt;&lt;strong data-path-to-node=\"0\" data-index-in-node=\"0\"&gt;What Makes Cloudbeds Unique&lt;/strong&gt;&lt;/p&gt; &lt;p data-path-to-node=\"1\"&gt;At &lt;a href=\"https://www.cloudbeds.com/\"&gt;Cloudbe"
     },
     {
-      "id": "arbeitnow:remote-product-solutions-consultant-german-speaking-479362",
-      "title": "Product Solutions Consultant - German Speaking",
-      "org": "Docebo",
+      "id": "arbeitnow:director-partnerships-europe-350006",
+      "title": "Director Partnerships, Europe",
+      "org": "cloudbeds",
       "role": "training",
-      "location": "Remote Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/docebo/remote-product-solutions-consultant-german-speaking-479362",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.nl/jobs/companies/cloudbeds/director-partnerships-europe-350006",
       "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797403232,
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797425717,
       "tags": [
-        "Product"
+        "Strategic Partnerships"
       ],
-      "summary": "Artificial Intelligence. Actual Impact. At Docebo, we’re using AI to change how people learn at work—and we mean actually change it. We’re an AI-powered learning platform that helps organizations create, deliver, and manage training all in one place. But our r"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p data-path-to-node=\"0\"&gt;&lt;strong data-path-to-node=\"0\" data-index-in-node=\"0\"&gt;What Makes Cloudbeds Unique&lt;/strong&gt;&lt;/p&gt; &lt;p data-path-to-node=\"1\"&gt;At &lt;a href=\"https://www.cloudbeds.com/\"&gt;Cloudbe"
     },
     {
-      "id": "arbeitnow:remote-senior-sap-logistics-consultant-s-4hana-add-ons-ki-gestutzte-entwicklung-passau-367101",
-      "title": "Senior SAP® Logistics Consultant (m/w/d) – S/4HANA, Add-ons, KI-gestützte Entwicklung",
-      "org": "24-LOG GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/24-log-gmbh/remote-senior-sap-logistics-consultant-s-4hana-add-ons-ki-gestutzte-entwicklung-passau-367101",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797402712,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "ÜBER UNS Die 24-LOG GmbH aus Passau entwickelt seit 2013 SAP®-Lösungen für Logistik und Produktion. Wir bringen fertige Add-ons mit – für Integration, Intralogistik, Versand und Belege – und passen sie an das System unserer Kunden an, statt neu zu entwickeln. "
-    },
-    {
-      "id": "arbeitnow:remote-enterprise-account-executive-fr-bnl-se-berlin-57564",
-      "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
-      "org": "Makersite GmbH",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-57564",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797402711,
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "summary": "Account Executive (m/f/x) (French Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: France / Benelux / Southern Europe Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. A"
-    },
-    {
-      "id": "arbeitnow:remote-enterprise-account-executive-uki-nordics-berlin-131187",
-      "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
-      "org": "Makersite GmbH",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-131187",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797402711,
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "summary": "Account Executive (m/f/x) (English Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: UKI/Nordics Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform "
-    },
-    {
-      "id": "arbeitnow:remote-seo-specialist-berlin-145852",
-      "title": "SEO Specialist",
-      "org": "TransPerfect",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/transperfect/remote-seo-specialist-berlin-145852",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797402711,
-      "tags": [
-        "Project Management",
-        "Remote"
-      ],
-      "summary": "Ready to turn SEO into measurable business growth? TransPerfect are looking for a strategic, data-driven SEO Specialist to support their digital department to help global brands expand into the German market. We're looking for a freelance expert to support bus"
-    },
-    {
-      "id": "arbeitnow:senior-technical-success-manager-berlin-256192",
-      "title": "Senior Technical Success Manager",
-      "org": "Snyk",
-      "role": "project",
-      "location": "Germany - Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/snyk/senior-technical-success-manager-berlin-256192",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797370813,
-      "tags": [
-        "GTM"
-      ],
-      "summary": "Unleash AI Innovators, Securely Software is being rewritten in real time. AI agents are starting to write more code than humans do, at a speed no security team has ever had to match, and that single shift is opening up the biggest opportunity our industry has "
-    },
-    {
-      "id": "arbeitnow:senior-data-engineer-deutschlandweit-remote-oder-hybrid-in-berlin-102460",
-      "title": "(Senior) Data Engineer (w/m/d) - deutschlandweit remote oder hybrid in Berlin",
-      "org": "Arsipa GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/senior-data-engineer-deutschlandweit-remote-oder-hybrid-in-berlin-102460",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797370304,
-      "tags": [
-        "Arsipa GmbH",
-        "Remote"
-      ],
-      "summary": "Du möchtest moderne Datenplattformen weiterentwickeln, skalierbare Datenarchitekturen gestalten und KI-gestütztes Engineering aktiv vorantreiben? Dann suchen wir genau Dich, zum nächstmöglichen Zeitpunkt als: (Senior) Data Engineer (w/m/d) - deutschlandweit re"
-    },
-    {
-      "id": "arbeitnow:senior-product-manager-munich-47872",
-      "title": "Senior Product Manager (m/f/d)",
-      "org": "Alphapet Ventures GmbH",
-      "role": "marketing",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/senior-product-manager-munich-47872",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797378442,
-      "tags": [
-        "Remote",
-        "Product Management"
-      ],
-      "summary": "Join our team Freelance contract, project-based, until July 2027 (extension possible), remote in Germany or in Belgium Your job for healthier pet food: give a brand its next chapter. Better products for dogs and cats start with someone who turns good ideas int"
-    },
-    {
-      "id": "arbeitnow:devops-engineer-munich-448766",
-      "title": "DevOps Engineer (m/f/d)",
-      "org": "Alphapet Ventures GmbH",
-      "role": "hr",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-448766",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797363037,
-      "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "summary": "Join our team Permanent, full-time, remote in Germany (or Munich) Your contribution to more healthy bowls . Behind every full bowl stands technology that works. You keep ERP, B2B shop and GitLab stable and secure. You work independently and closely with develo"
-    },
-    {
-      "id": "arbeitnow:devops-engineer-munich-252446",
+      "id": "arbeitnow:devops-engineer-munich-345668",
       "title": "DevOps Engineer (m/w/d)",
       "org": "Alphapet Ventures GmbH",
       "role": "hr",
       "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-252446",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-345668",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797363037,
+      "postedAt": 1797440449,
       "tags": [
         "Remote",
         "System and Network Administration"
@@ -306,99 +122,136 @@
       "summary": "Werde Teil unseres Teams Festanstellung, unbefristet, Vollzeit, Remote in Deutschland (oder München) Dein Beitrag zu mehr gesunden Näpfen . Hinter jedem gefüllten Napf steckt Technik, die funktioniert. Du hältst ERP, B2B-Shop und GitLab stabil und sicher. Dabe"
     },
     {
-      "id": "arbeitnow:creative-strategist-munich-121024",
-      "title": "Creative Strategist (m/w/d)",
-      "org": "Alphapet Ventures GmbH",
-      "role": "marketing",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/creative-strategist-munich-121024",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797363037,
-      "tags": [
-        "Remote",
-        "Online Marketing"
-      ],
-      "summary": "Werde Teil unseres Teams Festanstellung, unbefristet, Vollzeit, Remote in Deutschland oder vor Ort in München Vom Skript zum Napf: Dein Impact für gesunde Tiernahrung . Gute Ernährung für Hunde beginnt nicht im Regal. Sie beginnt mit einer Geschichte, die Mens"
-    },
-    {
-      "id": "arbeitnow:remote-senior-solution-consultant-75938",
-      "title": "Senior Solution Consultant",
-      "org": "Anaplan",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/anaplan/remote-senior-solution-consultant-75938",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797360929,
-      "tags": [
-        "Pre-Sales"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;At Anaplan, we are a team of innovators focused on optimizing business decision-making through our leading AI-infused scenario planning and analysis platform so our customers can outpace their competition and the marke"
-    },
-    {
-      "id": "arbeitnow:remote-senior-uicc-euicc-esim-engineer-344013",
-      "title": "Senior UICC/eUICC/eSIM Engineer",
-      "org": "emnify",
+      "id": "arbeitnow:istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
+      "title": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
+      "org": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
       "role": "project",
-      "location": "Berlin, DACH remote, Poland Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/emnify/remote-senior-uicc-euicc-esim-engineer-344013",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797360928,
-      "tags": [
-        "Product & Portfolio"
-      ],
-      "summary": "&lt;p&gt;&nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Your Role&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;We are looking for a hands-on UICC/eUICC/eSIM specialist to take ownership of the engineering, interoperability, and certification readiness of our Consumer eSIM (SGP."
-    },
-    {
-      "id": "arbeitnow:senior-account-executive-airline-or-airline-catering-europe-remote-berlin-74559",
-      "title": "Senior Account Executive - Airline or Airline Catering (Europe, remote)",
-      "org": "LimeFlight",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/limeflight/senior-account-executive-airline-or-airline-catering-europe-remote-berlin-74559",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797359494,
-      "tags": [
-        "Growth",
-        "Remote"
-      ],
-      "summary": "Join our fully remote, mission-driven team dedicated to pioneering sustainable inflight service management . Work on innovative technology solutions with global impact, collaborate within a diverse, international environment, and continuously enhance your skil"
-    },
-    {
-      "id": "arbeitnow:devops-engineer-munich-157967",
-      "title": "DevOps Engineer (m/w/d)",
-      "org": "Alphapet Ventures GmbH",
-      "role": "hr",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-157967",
+      "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797374838,
+      "postedAt": 1797438654,
       "tags": [
         "Remote",
-        "System and Network Administration"
+        "Quality Assurance",
+        "Inspection"
       ],
-      "summary": "Werde Teil unseres Teams Festanstellung, unbefristet, Vollzeit, Remote in Deutschland (oder München) Dein Beitrag zu mehr gesunden Näpfen . Hinter jedem gefüllten Napf steckt Technik, die funktioniert. Du hältst ERP, B2B-Shop und GitLab stabil und sicher. Dabe"
+      "summary": "Du übersetzt fachliche Anforderungen in durchdachte Testfälle und dokumentierst Fehler so, dass Entwicklungsteams direkt damit arbeiten können. Dein Schwerpunkt liegt im fachlichen Systemtest von Webanwendungen . Der erste Einsatz ist in einem laufenden Projek"
     },
     {
-      "id": "arbeitnow:senior-product-manager-munich-40646",
+      "id": "arbeitnow:client-success-manager-100-remote-hanover-137673",
+      "title": "Client Success Manager - 100% Remote (m/w/d)",
+      "org": "Digistore24",
+      "role": "marketing",
+      "location": "Hanover",
+      "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-137673",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797438654,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Jobbeschreibung EINSTIEGSGEHALT: 40.000–55.000 € BRUTTO-JAHRESGEHALT (ABHÄNGIG VON BERUFSERFAHRUNG UND QUALIFIKATION) Du bist erfahren in der Kundenbetreuung und hast es drauf, langfristige Beziehungen aufzubauen? Du kannst dich in technische Probleme deiner K"
+    },
+    {
+      "id": "arbeitnow:senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
+      "title": "Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote",
+      "org": "Sidekick Network GmbH & Co. KG",
+      "role": "project",
+      "location": "Bonn",
+      "url": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797435051,
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "summary": "For a long-term EU cloud and edge infrastructure project, we are looking for an experienced Go / Kubernetes Platform Engineer to join an international engineering team. The project focuses on developing a distributed, provider-independent cloud platform, incl."
+    },
+    {
+      "id": "arbeitnow:praktikum-marketing-growth-cologne-265038",
+      "title": "Praktikum Marketing & Growth (m/w/d)",
+      "org": "KLUUU",
+      "role": "marketing",
+      "location": "Cologne",
+      "url": "https://www.arbeitnow.com/jobs/companies/kluuu/praktikum-marketing-growth-cologne-265038",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797435049,
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "summary": "Remote | Teilzeit oder Vollzeit | Unbezahlt | Bis zu 3 Monate Wir sind KLUUU , ein KI-Startup, das Lernmaterialien in Sekunden in interaktive Quizze verwandelt. Unser Ziel ist es, Lernen effizienter, interaktiver und zugänglicher zu machen. Zur Unterstützung u"
+    },
+    {
+      "id": "arbeitnow:account-manager-customer-success-psychologie-bildung-vollzeit-remote-berlin-318871",
+      "title": "Account Manager / Customer Success (m/w/d) | Psychologie & Bildung | Vollzeit | remote",
+      "org": "TEACHY Education",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-vollzeit-remote-berlin-318871",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797433274,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Du willst keine Tickets abarbeiten, sondern Partnerschaften führen, die junge Menschen messbar weiterbringen? Und das in Vollzeit (100 %), komplett remote? Dann lies weiter. Worum es geht TEACHY ist ein junges, mehrfach ausgezeichnetes EdTech Unternehmen aus d"
+    },
+    {
+      "id": "arbeitnow:commercial-co-founder-equity-part-time-possible-at-first-berlin-351759",
+      "title": "Commercial Co-Founder (f/m/d), equity, part-time possible at first",
+      "org": "Millibar Technologies",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/commercial-co-founder-equity-part-time-possible-at-first-berlin-351759",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797433273,
+      "tags": [
+        "Remote",
+        "Business Development"
+      ],
+      "summary": "Contract details Founding role in the early team with virtual shares (VSOP, with vesting), with a path to co-founder and real shares at our pre-seed close. Paid role from the pre-seed close, planned for spring 2027. Part-time possible until then. Start as soon"
+    },
+    {
+      "id": "arbeitnow:werkstudentin-kundenservice-100-homeoffice-grafschaft-379033",
+      "title": "Werkstudent:in (m/w/d) Kundenservice, 100 % Homeoffice",
+      "org": "Nutrition-Plus GmbH",
+      "role": "support",
+      "location": "Grafschaft",
+      "url": "https://www.arbeitnow.com/jobs/companies/nutrition-plus-gmbh/werkstudentin-kundenservice-100-homeoffice-grafschaft-379033",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797431447,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Bei nutri+ glauben wir an eine Welt, in der Tiere respektiert werden und niemand zurückgelassen wird. Deshalb setzen wir uns nicht nur für hochwertige vegane Produkte ein, sondern engagieren uns aktiv für den Tierschutz. Unser Online-Shop wächst stetig und dam"
+    },
+    {
+      "id": "arbeitnow:senior-product-manager-munich-125051",
       "title": "Senior Product Manager (m/f/d)",
       "org": "Alphapet Ventures GmbH",
       "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/senior-product-manager-munich-40646",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/senior-product-manager-munich-125051",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797374837,
+      "postedAt": 1797445042,
       "tags": [
         "Remote",
         "Product Management"
@@ -406,16 +259,33 @@
       "summary": "Join our team Freelance contract, project-based, until July 2027 (extension possible), remote in Germany or in Belgium Your job for healthier pet food: give a brand its next chapter. Better products for dogs and cats start with someone who turns good ideas int"
     },
     {
-      "id": "arbeitnow:devops-engineer-munich-83365",
-      "title": "DevOps Engineer (m/f/d)",
+      "id": "arbeitnow:ai-project-manager-munich-326013",
+      "title": "AI & Project Manager (m/w/d)",
       "org": "Alphapet Ventures GmbH",
-      "role": "hr",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-83365",
+      "role": "marketing",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/ai-project-manager-munich-326013",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797374836,
+      "postedAt": 1797445041,
+      "tags": [
+        "Remote",
+        "Project Management"
+      ],
+      "summary": "Werde Teil unseres Teams Festanstellung, unbefristet, Voll- oder Teilzeit, Remote in Deutschland (oder München) Von der Chance zur Automation: Dein Impact für gesunde Tiernahrung. Hinter jeder unserer Premium-Marken stehen Teams, die täglich Kampagnen planen, "
+    },
+    {
+      "id": "arbeitnow:devops-engineer-munich-354506",
+      "title": "DevOps Engineer (m/f/d)",
+      "org": "Alphapet Ventures GmbH",
+      "role": "hr",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-354506",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797429642,
       "tags": [
         "Remote",
         "System and Network Administration"
@@ -423,203 +293,71 @@
       "summary": "Join our team Permanent, full-time, remote in Germany (or Munich) Your contribution to more healthy bowls . Behind every full bowl stands technology that works. You keep ERP, B2B shop and GitLab stable and secure. You work independently and closely with develo"
     },
     {
-      "id": "arbeitnow:ai-online-growth-marketing-manager-fur-tax-saas-startup-berlin-312441",
-      "title": "AI Online Growth Marketing Manager (m/w/d) für Tax SaaS Startup",
-      "org": "Boring.legal GmbH",
+      "id": "arbeitnow:e-commerce-manager-onlineshop-und-digitales-wachstum-vollzeit-ab-sofort-berlin-371374",
+      "title": "E-Commerce Manager (m/w/d) Onlineshop und digitales Wachstum | Vollzeit | ab sofort",
+      "org": "Pets Nature GmbH",
       "role": "marketing",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/boringlegal-gmbh/ai-online-growth-marketing-manager-fur-tax-saas-startup-berlin-312441",
+      "url": "https://www.arbeitnow.com/jobs/companies/pets-nature-gmbh/e-commerce-manager-onlineshop-und-digitales-wachstum-vollzeit-ab-sofort-berlin-371374",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797355854,
+      "postedAt": 1797426053,
       "tags": [
         "Remote",
         "Online Marketing"
       ],
-      "summary": "Was dich bei boring.tax erwartet boring.tax ist eine KI-native Buchhaltungs- und Steuerplattform für UGs und GmbHs in der DACH-Region. Software und Agenten übernehmen die Buchhaltung, und unsere eigene Steuerberatungskanzlei deckt alles ab, wofür gesetzlich ei"
+      "summary": "„Wir verstehen Tiere“ ist unsere Unternehmensphilosophie. Seit 1999 entwickeln und vertreiben wir hochwertige, artgerechte Ernährung für Katzen und Hunde. Zu unseren eigenen Marken gehören unter anderem Lucky Lou, Lucky Jim, catz finefood, Chewies, yummeez und"
     },
     {
-      "id": "arbeitnow:growth-manager-ai-online-marketing-fur-tax-saas-startup-berlin-425945",
-      "title": "Growth Manager - AI Online Marketing (m/w/d) für Tax SaaS Startup",
-      "org": "Boring.legal GmbH",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/boringlegal-gmbh/growth-manager-ai-online-marketing-fur-tax-saas-startup-berlin-425945",
+      "id": "arbeitnow:senior-solution-engineer-enterprise-workplace-systems-22188-30-40-winterthur-33350",
+      "title": "Senior Solution Engineer Enterprise & Workplace Systems (22188 / 30-40%)",
+      "org": "IQ Plus AG",
+      "role": "hr",
+      "location": "Winterthur",
+      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-solution-engineer-enterprise-workplace-systems-22188-30-40-winterthur-33350",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797355854,
+      "postedAt": 1797433273,
       "tags": [
         "Remote",
-        "Online Marketing"
+        "System and Network Administration"
       ],
-      "summary": "Was dich bei boring.tax erwartet boring.tax ist eine KI-native Buchhaltungs- und Steuerplattform für UGs und GmbHs in der DACH-Region. Software und Agenten übernehmen die Buchhaltung, und unsere eigene Steuerberatungskanzlei deckt alles ab, wofür gesetzlich ei"
+      "summary": "Für unseren Kunden aus der Bundesverwaltung suchen wir einen erfahrenen Senior Solution Engineer Enterprise & Workplace Systems für die Modernisierung einer globalen Netzwerk- und IT-Infrastruktur sowie den Aufbau einer resilienten, global verteilten Service-P"
     },
     {
-      "id": "arbeitnow:working-student-ai-developer-berlin-277420",
-      "title": "Working Student (m/w/d) – AI Developer",
-      "org": "Cyber Insight GmbH",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/cyber-insight-gmbh/working-student-ai-developer-berlin-277420",
+      "id": "arbeitnow:data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
+      "title": "Data & ML Engineer – Music Data Infrastructure & Intelligence",
+      "org": "nowon AG",
+      "role": "project",
+      "location": "Lucerne",
+      "url": "https://www.arbeitnow.ch/jobs/companies/nowon-ag/data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797354046,
+      "postedAt": 1797424323,
       "tags": [
         "Remote",
         "Data Scientist"
       ],
-      "summary": "About us Cyber Insight builds ZYLENTIX, an AI-native cybersecurity platform. Enterprise customers use it to assess cybersecurity risks in their products, evaluate vulnerabilities efficiently and make complex security decisions traceable across products, compon"
+      "summary": "Data & ML Engineer About nowon We're nowon AG , an early-stage Swiss deep-tech startup backed by Innosuisse and leading music industry investors. Our mission is to reimagine how music usage is identified, reported, and attributed, enabling greater transparency"
     },
     {
-      "id": "arbeitnow:remote-senior-product-engineer-240577",
-      "title": "Senior Product Engineer",
-      "org": "prolific",
-      "role": "project",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-senior-product-engineer-240577",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797404128,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "&lt;h2 style=\"text-align: center;\"&gt;&lt;span style=\"color: rgb(126, 140, 141);\"&gt;Se&lt;/span&gt;&lt;span style=\"color: rgb(0, 0, 0);\"&gt;&lt;span style=\"color: rgb(126, 140, 141);\"&gt;nior Product Engineer&lt;/span&gt;&nbsp;&lt;/span&gt;&lt;/h2&gt; &lt;p s"
-    },
-    {
-      "id": "arbeitnow:remote-director-integrated-marketing-germany-408036",
-      "title": "Director, Integrated Marketing - Germany",
-      "org": "life360",
+      "id": "arbeitnow:remote-major-account-executive-netherlands-public-sector-190325",
+      "title": "Major Account Executive, Netherlands Public Sector",
+      "org": "gitlab",
       "role": "marketing",
       "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/life360/remote-director-integrated-marketing-germany-408036",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-major-account-executive-netherlands-public-sector-190325",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797404128,
+      "postedAt": 1797414925,
       "tags": [
-        "Marketing"
+        "EMEA - Enterprise"
       ],
-      "summary": "&lt;h3&gt;About Life360&lt;/h3&gt; &lt;p&gt;Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about mos"
-    },
-    {
-      "id": "arbeitnow:remote-technical-support-specialist-472944",
-      "title": "Technical Support Specialist",
-      "org": "Sugarai",
-      "role": "training",
-      "location": "UK - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/sugarai/remote-technical-support-specialist-472944",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797403215,
-      "tags": [
-        "Customer Experience"
-      ],
-      "summary": "About SugarAI UK Limited SugarAI is redefining CRM for the age of AI. We’re delivering on the original promise of CRM—turning fragmented customer and revenue signals into clear, prioritized action. Instead of more dashboards or surface-level insights, we help "
-    },
-    {
-      "id": "arbeitnow:senior-statistician-permanent-role-remote-in-uk-16662",
-      "title": "Senior Statistician - Permanent Role -Remote in UK",
-      "org": "Clinchoice",
-      "role": "training",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/clinchoice/senior-statistician-permanent-role-remote-in-uk-16662",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797393322,
-      "tags": [
-        "Biostatistics"
-      ],
-      "summary": "&lt;p style=\"line-height: 1.2;\"&gt;&lt;span style=\"font-family: tahoma, arial, helvetica, sans-serif; font-size: 12pt;\"&gt;ClinChoice is a global full-service CRO committed to professional growth and a quality-driven “one-team” culture. We are seeking a &lt;st"
-    },
-    {
-      "id": "arbeitnow:remote-account-executive-enterprise-paris-146240",
-      "title": "Account Executive Enterprise",
-      "org": "Livestorm",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.fr/jobs/companies/livestorm/remote-account-executive-enterprise-paris-146240",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797402709,
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "summary": "ABOUT LIVESTORM Livestorm is the world's leading end-to-end video engagement platform. Founded in 2016, Livestorm allows companies to organize powerful online meetings, webinars and virtual events from end-to-end. Our web-browser platform provides teams with a"
-    },
-    {
-      "id": "arbeitnow:remote-account-executive-enterprise-paris-331727",
-      "title": "Account Executive Enterprise",
-      "org": "Livestorm",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.fr/jobs/companies/livestorm/remote-account-executive-enterprise-paris-331727",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797402709,
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "summary": "ABOUT LIVESTORM Livestorm is the world's leading end-to-end video engagement platform. Founded in 2016, Livestorm allows companies to organize powerful online meetings, webinars and virtual events from end-to-end. Our web-browser platform provides teams with a"
-    },
-    {
-      "id": "arbeitnow:remote-customs-ai-integration-automation-engineer-france-lyon-64556",
-      "title": "Customs AI Integration & Automation Engineer (France)",
-      "org": "Customs Support Group",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797359490,
-      "tags": [
-        "IT & Tech",
-        "Remote"
-      ],
-      "summary": "About Customs Support Group Customs Support Group (CSG) is the European market leader in customs services, operating across 15 countries. CSG is owned by private equity and a fast-growing, dynamic, data-driven company, dedicated to expanding its presence throu"
-    },
-    {
-      "id": "arbeitnow:remote-teamleider-werktuigbouwkundige-installaties-barneveld-384081",
-      "title": "Teamleider Werktuigbouwkundige Installaties",
-      "org": "VDK Groep B.V.",
-      "role": "project",
-      "location": "Werken op afstand",
-      "url": "https://www.arbeitnow.nl/jobs/companies/vdk-groep-bv/remote-teamleider-werktuigbouwkundige-installaties-barneveld-384081",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797402707,
-      "tags": [
-        "Management & Staff",
-        "Remote"
-      ],
-      "summary": "Teamleider Werktuigbouwkundige Installaties Ben jij een ervaren installatietechnicus die klaar is voor een leidinggevende rol? Of geef je al leiding aan monteurs en wil je meer verantwoordelijkheid binnen de werktuigbouwkundige installatietechniek? Dan hebben "
-    },
-    {
-      "id": "arbeitnow:field-account-executive-norwegian-speaking-remote-amersterdam-122398",
-      "title": "Field Account Executive - Norwegian Speaking (Remote)",
-      "org": "ClassPass",
-      "role": "marketing",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/classpass/field-account-executive-norwegian-speaking-remote-amersterdam-122398",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797360020,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "At Playlist, life's richest moments happen when people step away from screens to move, connect, explore, and play. We're building the definitive platform for intentional living, connecting people with inspiring experiences in fitness, wellness, and beyond. Wit"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
     },
     {
       "id": "remotive:1680495",
