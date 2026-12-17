@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T06:04:40.000Z",
+  "updatedAt": "2026-12-17T13:24:06.062Z",
   "sourceCount": 2,
   "totalFetched": 312,
-  "relevantCount": 45,
+  "relevantCount": 40,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,72 +11,84 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:remote-machine-learning-engineer-germany-122102",
-      "title": "Machine Learning Engineer (m/f/d)",
-      "org": "Hilobyaktiia",
+      "id": "arbeitnow:intern-gnc-munich-99750",
+      "title": "Intern- GNC",
+      "org": "The Exploration Company",
       "role": "project",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-germany-122102",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797466803,
-      "tags": [
-        "Medical Devices",
-        "Software Engineering",
-        "Remote"
-      ],
-      "summary": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of their health. We're a"
-    },
-    {
-      "id": "arbeitnow:werkstudent-customer-success-ops-remote-252104",
-      "title": "Werkstudent (m/w/d) Customer Success Ops - Remote",
-      "org": "Xentral",
-      "role": "project",
-      "location": "Germany (Remote)",
-      "url": "https://www.arbeitnow.com/jobs/companies/xentral/werkstudent-customer-success-ops-remote-252104",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797466101,
-      "tags": [
-        "Customer Success"
-      ],
-      "summary": "Bei Xentral kümmert sich unser Customer Success Ops Team um alles rund um Vertrag, Abrechnung und Kundendaten unserer Kunden. Wir sorgen dafür, dass Rechnungen stimmen, Vertragsänderungen sauber umgesetzt werden und unsere Customer Success Manager sich auf ihr"
-    },
-    {
-      "id": "arbeitnow:remote-machine-learning-engineer-france-472805",
-      "title": "Machine Learning Engineer (m/f/d)",
-      "org": "Hilobyaktiia",
-      "role": "project",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-france-472805",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797474019,
-      "tags": [
-        "Medical Devices",
-        "Software Engineering",
-        "Remote"
-      ],
-      "summary": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of their health. We're a"
-    },
-    {
-      "id": "arbeitnow:strategic-account-executive-london-391082",
-      "title": "Strategic Account Executive - London",
-      "org": "ClaimSorted",
-      "role": "project",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/claimsorted/strategic-account-executive-london-391082",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/intern-gnc-munich-99750",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797478818,
+      "postedAt": 1797500411,
       "tags": [
-        "Sales"
+        "Engineering"
       ],
-      "summary": "Building a More Resilient World When things go wrong, insurance has one job: get people and businesses back on their feet. Too often, it doesn't. At ClaimSorted, we're changing that, and building a more resilient world where people and businesses have the conf"
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We want you as a talented GNC Intern to contribute to the GNC subsystem design, testing, verification and validation of our vehicles. As a GNC Intern, you will work on multiple aspects o"
+    },
+    {
+      "id": "arbeitnow:procurement-manager-eclss-tcs-munich-419849",
+      "title": "Procurement Manager -ECLSS/TCS",
+      "org": "The Exploration Company",
+      "role": "hr",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/procurement-manager-eclss-tcs-munich-419849",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797500411,
+      "tags": [
+        "Program"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. In your capacity as a Procurement Manager, you will report directly to the Procurement Team Lead Physical Design, day to day your duties will include: Taking responsibility for all Suppl"
+    },
+    {
+      "id": "arbeitnow:mechanical-analyses-engineer-munich-339776",
+      "title": "Mechanical Analyses Engineer",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mechanical-analyses-engineer-munich-339776",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797500411,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Here at The Exploration Company we are developing, producing, and operating Nyx, a modular and reusable space orbital vehicle that can eventually be refueled in orbit, and which carries "
+    },
+    {
+      "id": "arbeitnow:senior-combustion-computational-engineer-bordeaux-55258",
+      "title": "Senior Combustion Computational Engineer",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Bordeaux, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/senior-combustion-computational-engineer-bordeaux-55258",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797500412,
+      "tags": [
+        "US & Future Programs"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. As a talented Senior Combustion Computational Engineer , you will shape and contribute to the TEC-internal Computational Engineering framework for combustion devices, including preburner"
+    },
+    {
+      "id": "arbeitnow:procurement-manager-thermal-protection-bordeaux-95572",
+      "title": "Procurement Manager -Thermal Protection",
+      "org": "The Exploration Company",
+      "role": "hr",
+      "location": "Bordeaux, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/procurement-manager-thermal-protection-bordeaux-95572",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797500412,
+      "tags": [
+        "Program"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. In your capacity as a Procurement Manager, you will report directly to the Procurement Team Lead Physical Design, day to day your duties will include: Taking responsibility for all Suppl"
     },
     {
       "id": "arbeitnow:senior-avionics-engineer-easa-b2-heavy-maintenance-basel-190860",
@@ -109,305 +121,16 @@
       "summary": "&lt;div class=\"content-intro\"&gt;&lt;p data-path-to-node=\"0\"&gt;&lt;strong data-path-to-node=\"0\" data-index-in-node=\"0\"&gt;What Makes Cloudbeds Unique&lt;/strong&gt;&lt;/p&gt; &lt;p data-path-to-node=\"1\"&gt;At &lt;a href=\"https://www.cloudbeds.com/\"&gt;Cloudbe"
     },
     {
-      "id": "arbeitnow:remote-senior-sales-engineer-majors-germany-176094",
-      "title": "Senior Sales Engineer - Majors (Germany)",
-      "org": "Datadog",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-sales-engineer-majors-germany-176094",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797479719,
-      "tags": [
-        "Enterprise Sales Engineering"
-      ],
-      "summary": "&lt;p&gt;As an Enterprise Sales Engineer, you'll partner with Sales to help customers understand the value of Datadog and how it solves their most important technical and business challenges. You'll lead technical evaluations, deliver compelling demos, and gui"
-    },
-    {
-      "id": "arbeitnow:remote-ai-solution-architect-nurnberg-mittelfranken-188212",
-      "title": "AI Solution Architect (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-188212",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797478292,
-      "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:remote-senior-oracle-data-engineer-karlsruhe-299764",
-      "title": "Senior Oracle Data Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-299764",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797478292,
-      "tags": [
-        "Customer Cluster Finance",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:remote-detection-security-automation-engineer-bonn-459773",
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-459773",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797478292,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
-    },
-    {
-      "id": "arbeitnow:remote-director-consulting-public-sector-karlsruhe-153602",
-      "title": "Director Consulting Public Sector (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-director-consulting-public-sector-karlsruhe-153602",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797478292,
-      "tags": [
-        "Core Cluster Sales",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-368274",
-      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-368274",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797478292,
-      "tags": [
-        "Customer Cluster Healthcare",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029",
-      "title": "Senior Business Analyst mit Transport/Logistik Erfahrung m/w/d",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797478292,
-      "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
-      ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
-    },
-    {
-      "id": "arbeitnow:inside-sales-team-lead-nachunternehmer-berlin-339775",
-      "title": "Inside Sales Team Lead (m/w/d) - Nachunternehmer",
-      "org": "Cosuno",
-      "role": "project",
-      "location": "Berlin/Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/inside-sales-team-lead-nachunternehmer-berlin-339775",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797468011,
-      "tags": [
-        "Inside Sales"
-      ],
-      "summary": "Inside Sales Team Lead (m/w/d) – Nachunternehmer Du warst selbst Top-Closer und willst jetzt ein ganzes Team besser machen statt nur deine eigene Zahl? Dann ist das dein nächster Schritt. Cosuno ist die größte Plattform, auf der Auftraggeber im Bau ihre Projek"
-    },
-    {
-      "id": "arbeitnow:senior-talent-acquisition-manager-tech-berlin-408506",
-      "title": "Senior Talent Acquisition Manager – Tech (f/m/d)",
-      "org": "Cosuno",
-      "role": "marketing",
-      "location": "Berlin/Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-talent-acquisition-manager-tech-berlin-408506",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797468011,
-      "tags": [
-        "Talent Acquisition"
-      ],
-      "summary": "About Cosuno Construction is a €14 trillion industry that still runs on email, spreadsheets and scanned PDFs. Cosuno is replacing that with AI. General contractors tender their projects on our platform to more than 250,000 subcontractors, and our agentic AI ma"
-    },
-    {
-      "id": "arbeitnow:remote-engineering-manager-infrastructure-operations-all-genders-berlin-445616",
-      "title": "Engineering Manager, Infrastructure & Operations (all genders)",
-      "org": "Distribusion Technologies",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-engineering-manager-infrastructure-operations-all-genders-berlin-445616",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797467493,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "summary": "About us Distribusion is the world’s leading ground transportation marketplace, giving travellers seamless online access to ground transportation, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail and "
-    },
-    {
-      "id": "arbeitnow:remote-senior-application-security-engineer-all-genders-berlin-332780",
-      "title": "Senior Application Security Engineer (all genders)",
-      "org": "Distribusion Technologies",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-application-security-engineer-all-genders-berlin-332780",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797467493,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "summary": "Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail and ferry o"
-    },
-    {
-      "id": "arbeitnow:remote-lead-technical-product-manager-rail-integrations-all-genders-berlin-466274",
-      "title": "Lead Technical Product Manager, Rail Integrations (all genders)",
-      "org": "Distribusion Technologies",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-lead-technical-product-manager-rail-integrations-all-genders-berlin-466274",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797467493,
-      "tags": [
-        "Product",
-        "Remote"
-      ],
-      "summary": "Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail, and ferry "
-    },
-    {
-      "id": "arbeitnow:remote-senior-python-backend-engineer-berlin-410738",
-      "title": "Senior Python Backend Engineer (m/f/x)",
-      "org": "Makersite GmbH",
-      "role": "hr",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-410738",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797467489,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "summary": "Job Title: (Senior) Python Engineer (m/f/x) Location: EU (Remote) Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empo"
-    },
-    {
-      "id": "arbeitnow:recruiter-fur-die-eisenbahn-gesucht-berlin-498087",
-      "title": "Recruiter (m/w/d) für die Eisenbahn gesucht!",
-      "org": "Auraport UG",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/auraport-ug/recruiter-fur-die-eisenbahn-gesucht-berlin-498087",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797467428,
-      "tags": [
-        "Remote",
-        "Recruitment and Selection"
-      ],
-      "summary": "Recruiter (m/w/d) im Nebenjob Bundesweit | 100 % Homeoffice | Flexible Arbeitszeiten 550 € garantiert + X € pro Vermittlung. Dein Netzwerk zahlt sich aus! Du bist Lokführer (m/w/d) oder/und bestens vernetzt und kennst Kollegen, die offen für eine berufliche Ve"
-    },
-    {
-      "id": "arbeitnow:remote-senior-data-engineer-berlin-449540",
-      "title": "Senior Data Engineer (w/m/d) - Berlin",
-      "org": "Arsipa GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797456704,
-      "tags": [
-        "Arsipa GmbH",
-        "Remote"
-      ],
-      "summary": "Du möchtest moderne Datenplattformen weiterentwickeln, zuverlässige Datenpipelines gestalten und KI gezielt für hochwertiges Engineering einsetzen? Dann suchen wir Dich zum nächstmöglichen Zeitpunkt als: Data Engineer (w/m/d) – Berlin Als Data Engineer (w/m/d)"
-    },
-    {
-      "id": "arbeitnow:devops-engineer-munich-345668",
-      "title": "DevOps Engineer (m/w/d)",
-      "org": "Alphapet Ventures GmbH",
-      "role": "hr",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-345668",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797440449,
-      "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "summary": "Werde Teil unseres Teams Festanstellung, unbefristet, Vollzeit, Remote in Deutschland (oder München) Dein Beitrag zu mehr gesunden Näpfen . Hinter jedem gefüllten Napf steckt Technik, die funktioniert. Du hältst ERP, B2B-Shop und GitLab stabil und sicher. Dabe"
-    },
-    {
-      "id": "arbeitnow:istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
-      "title": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
-      "org": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797438654,
-      "tags": [
-        "Remote",
-        "Quality Assurance",
-        "Inspection"
-      ],
-      "summary": "Du übersetzt fachliche Anforderungen in durchdachte Testfälle und dokumentierst Fehler so, dass Entwicklungsteams direkt damit arbeiten können. Dein Schwerpunkt liegt im fachlichen Systemtest von Webanwendungen . Der erste Einsatz ist in einem laufenden Projek"
-    },
-    {
-      "id": "arbeitnow:client-success-manager-100-remote-hanover-137673",
+      "id": "arbeitnow:client-success-manager-100-remote-hanover-97316",
       "title": "Client Success Manager - 100% Remote (m/w/d)",
       "org": "Digistore24",
       "role": "marketing",
       "location": "Hanover",
-      "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-137673",
+      "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-97316",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797438654,
+      "postedAt": 1797508852,
       "tags": [
         "Remote",
         "Customer Service"
@@ -415,52 +138,285 @@
       "summary": "Jobbeschreibung EINSTIEGSGEHALT: 40.000–55.000 € BRUTTO-JAHRESGEHALT (ABHÄNGIG VON BERUFSERFAHRUNG UND QUALIFIKATION) Du bist erfahren in der Kundenbetreuung und hast es drauf, langfristige Beziehungen aufzubauen? Du kannst dich in technische Probleme deiner K"
     },
     {
-      "id": "arbeitnow:remote-senior-fraud-handler-uk-437040",
-      "title": "Senior Fraud Handler // UK",
-      "org": "ClaimSorted",
+      "id": "arbeitnow:senior-consultant-digital-procurement-eprocurement-berlin-205741",
+      "title": "(Senior) Consultant (w/m/d) Digital Procurement / eProcurement",
+      "org": "parasus GmbH",
       "role": "training",
-      "location": "UK (Remote)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/claimsorted/remote-senior-fraud-handler-uk-437040",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/parasus-gmbh/senior-consultant-digital-procurement-eprocurement-berlin-205741",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797478818,
+      "postedAt": 1797507062,
       "tags": [
-        "Claims"
+        "Remote",
+        "Consulting",
+        "Engineering"
       ],
-      "summary": "A Company That Matters Insurance exists to support people at their most vulnerable, after an accident, illness, theft, fire, or crisis. Claims are the moment of truth. That's why we're passionate about making every claim more empathetic, more efficient, and mo"
+      "summary": "Was Du bei uns machst Du übernimmst Verantwortung in Kundenprojekten rund um die Digitalisierung von Einkaufsprozessen. Dabei arbeitest Du an Themen wie: Analyse und Optimierung von Source-to-Pay-Prozessen (S2C / P2P) Durchführung von Workshops und Anforderung"
     },
     {
-      "id": "arbeitnow:sales-development-representative-uk-german-speaker-london-297942",
-      "title": "Sales Development Representative- UK German Speaker",
-      "org": "Netboxlabs",
+      "id": "arbeitnow:vertriebsingenieur-im-aussendienst-berlin-370525",
+      "title": "Vertriebsingenieur im Außendienst (m/w/d)",
+      "org": "Impledio GmbH",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/impledio-gmbh/vertriebsingenieur-im-aussendienst-berlin-370525",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797505279,
+      "tags": [
+        "Remote",
+        "Sales Engineer"
+      ],
+      "summary": "Unser Mandant Ein international etablierter Hersteller von Automatisierungslösungen zur Optimierung von Produktions-, Montage- und Logistikprozessen für die Industrie. Vertriebsgebiet: Bayern (südl. von Nürnberg) & PLZ 73 Ihre Aufgaben Eigenverantwortliche Bet"
+    },
+    {
+      "id": "arbeitnow:software-projektmanager-all-genders-100-homeoffice-berlin-219731",
+      "title": "Software-Projektmanager (all genders) - 100% Homeoffice",
+      "org": "fino data services GmbH",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/fino-data-services-gmbh/software-projektmanager-all-genders-100-homeoffice-berlin-219731",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797505279,
+      "tags": [
+        "Remote",
+        "Product Management"
+      ],
+      "summary": "Dein Team: Menschen, die etwas bewegen wollen, ziehen Menschen an, die etwas bewegen wollen. Bei der fino data services arbeitest du mit Menschen, die neugierig sind, schnell denken und Dinge gerne selbst in die Hand nehmen. Die sich festbeißen, wenn etwas spa"
+    },
+    {
+      "id": "arbeitnow:senior-typescript-engineer-customer-data-integrations-munich-109038",
+      "title": "Senior TypeScript Engineer: Customer Data Integrations",
+      "org": "Constructor",
+      "role": "training",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-typescript-engineer-customer-data-integrations-munich-109038",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797500423,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "Senior TypeScript Engineer: Customer Data Integrations Launched in 2019, Constructor is an AI-first ecommerce search and discovery platform that helps shoppers find the right products at the right time and enables leading global e-commerce brands to drive mean"
+    },
+    {
+      "id": "arbeitnow:remote-technical-account-manager-dach-270537",
+      "title": "Technical Account Manager- DACH",
+      "org": "Camunda",
       "role": "marketing",
-      "location": "UK, Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/netboxlabs/sales-development-representative-uk-german-speaker-london-297942",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-technical-account-manager-dach-270537",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797478818,
+      "postedAt": 1797500411,
       "tags": [
-        "Sales"
+        "Customer Success"
       ],
-      "summary": "NetBox Labs is looking for a German-speaking Sales Development Representative based in the UK, with 1+ years of experience, to play a key role in accelerating new logo revenue by driving first meetings and creating new selling opportunities for the Sales team "
+      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterpr"
     },
     {
-      "id": "arbeitnow:remote-senior-finance-systems-accountant-145003",
-      "title": "Senior Finance Systems Accountant",
-      "org": "Oviva",
-      "role": "training",
-      "location": "Remote UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/oviva/remote-senior-finance-systems-accountant-145003",
+      "id": "arbeitnow:remote-saas-senior-vertriebsmanager-b2b-mwd-50-aussendienst-firmenwagen-technische-losungen-berlin-403073",
+      "title": "📈 SaaS Senior Vertriebsmanager B2B (m|w|d) | 50 % Außendienst + Firmenwagen ⚡ Technische Lösungen",
+      "org": "ANGEHEUERT GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-saas-senior-vertriebsmanager-b2b-mwd-50-aussendienst-firmenwagen-technische-losungen-berlin-403073",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797478816,
+      "postedAt": 1797499919,
       "tags": [
-        "Finance & BI"
+        "Remote"
       ],
-      "summary": "Why Oviva? At Oviva, we’re on a mission to make sustainable, personalized, clinically effective care accessible to everyone as we build Europe’s leading AI-powered chronic care platform. Our digital programmes help people manage weight-related illnesses by foc"
+      "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist"
+    },
+    {
+      "id": "arbeitnow:remote-senior-account-executive-mwdsaas-embedded-software-hannover-287593",
+      "title": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software ⚡",
+      "org": "ANGEHEUERT GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-account-executive-mwdsaas-embedded-software-hannover-287593",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797499919,
+      "tags": [
+        "Remote"
+      ],
+      "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist"
+    },
+    {
+      "id": "arbeitnow:remote-senior-account-executive-mwdsaas-embedded-software-karlsruhe-21083",
+      "title": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software",
+      "org": "ANGEHEUERT GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-account-executive-mwdsaas-embedded-software-karlsruhe-21083",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797499919,
+      "tags": [
+        "Remote"
+      ],
+      "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist"
+    },
+    {
+      "id": "arbeitnow:remote-senior-account-executive-mwdsaas-embedded-software-bremen-428087",
+      "title": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software",
+      "org": "ANGEHEUERT GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-account-executive-mwdsaas-embedded-software-bremen-428087",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797499919,
+      "tags": [
+        "Remote"
+      ],
+      "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist"
+    },
+    {
+      "id": "arbeitnow:remote-senior-account-executive-mwdsaas-embedded-software-dortmund-323523",
+      "title": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software",
+      "org": "ANGEHEUERT GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-account-executive-mwdsaas-embedded-software-dortmund-323523",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797499919,
+      "tags": [
+        "Remote"
+      ],
+      "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist"
+    },
+    {
+      "id": "arbeitnow:remote-senior-account-executive-mwdsaas-embedded-software-bonn-385136",
+      "title": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software",
+      "org": "ANGEHEUERT GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-account-executive-mwdsaas-embedded-software-bonn-385136",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797499919,
+      "tags": [
+        "Remote"
+      ],
+      "summary": "Du willst Sales mit Impact & eine Mission mit Mehrwert ? Dann gestalte unseren Wachstumskurs in Deutschland aktiv mit. Unser Kunde revolutioniert die Parkinfrastruktur mit smarter Kennzeichenerkennung, Cloud Software & digitaler Bezahllösung. Bereits heute ist"
+    },
+    {
+      "id": "arbeitnow:founders-associate-praktikum-stuttgart-131681",
+      "title": "Founders Associate Praktikum (m/w/d)",
+      "org": "CBAM Estimator GmbH",
+      "role": "marketing",
+      "location": "Stuttgart",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbam-estimator-gmbh/founders-associate-praktikum-stuttgart-131681",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797498069,
+      "tags": [
+        "Remote",
+        "Business Operations"
+      ],
+      "summary": "Founders Associate Praktikum (m/w/d) – Vollzeit | Remote CBAM Estimator ist ein innovatives Start-up, das Unternehmen dabei unterstützt, die neuen Anforderungen des Carbon Border Adjustment Mechanism (CBAM) der EU zu bewältigen. Unser Ziel ist es, Nachhaltigke"
+    },
+    {
+      "id": "arbeitnow:online-marketing-assistenz-fur-websitepflege-und-content-erstellung-berlin-62655",
+      "title": "Online-Marketing-Assistenz für Websitepflege und Content-Erstellung (m/w/d)",
+      "org": "Convact",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/convact/online-marketing-assistenz-fur-websitepflege-und-content-erstellung-berlin-62655",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797498068,
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "summary": "Du hast schon einmal Inhalte auf einer Website oder in einem Onlineshop eingepflegt und schneidest gerne Videos? Bei CONVACT kannst du beides verbinden. Etwa die Hälfte deiner Zeit unterstützt du unser SEO-Team dabei, Texte auf den Websites und in den Shops un"
+    },
+    {
+      "id": "arbeitnow:content-assistenz-fur-videoschnitt-social-media-und-seo-berlin-448891",
+      "title": "Content-Assistenz für Videoschnitt, Social Media und SEO (m/w/d)",
+      "org": "Convact",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/convact/content-assistenz-fur-videoschnitt-social-media-und-seo-berlin-448891",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797498068,
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "summary": "Du hast schon einmal Inhalte auf einer Website oder in einem Onlineshop eingepflegt und schneidest gerne Videos? Bei CONVACT kannst du beides verbinden. Etwa die Hälfte deiner Zeit unterstützt du unser SEO-Team dabei, Texte auf den Websites und in den Shops un"
+    },
+    {
+      "id": "arbeitnow:marketingassistenz-fur-seo-social-media-berlin-66464",
+      "title": "Marketingassistenz für SEO & Social Media (m/w/d)",
+      "org": "Convact",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/convact/marketingassistenz-fur-seo-social-media-berlin-66464",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797498067,
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "summary": "Du hast schon einmal Inhalte auf einer Website oder in einem Onlineshop eingepflegt und schneidest gerne Videos? Bei CONVACT kannst du beides verbinden. Etwa die Hälfte deiner Zeit unterstützt du unser SEO-Team dabei, Texte auf den Websites und in den Shops un"
+    },
+    {
+      "id": "arbeitnow:charge-de-clientele-h-f-paris-132435",
+      "title": "Chargé de clientèle h/f",
+      "org": "NAMIX NETTOYAGE",
+      "role": "support",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/namix-nettoyage/charge-de-clientele-h-f-paris-132435",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797508851,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Vos missions chez Namix Nettoyage Vous gérez la relation client à distance pour les services de nettoyage proposés par Namix Nettoyage. Votre rôle consiste à répondre aux demandes, assurer le suivi des dossiers et maintenir un contact régulier avec notre clien"
+    },
+    {
+      "id": "arbeitnow:software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-216450",
+      "title": "Software Frontend Engineer - Payment Lifecycle (Paris or Full Remote France)",
+      "org": "Alma",
+      "role": "project",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-216450",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797500415,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "🧡 About Alma At Alma, we believe sustainable commerce depends on fair, well‑balanced trade. Because finance plays a pivotal role in business, our mission is to put it back in its rightful place - serving merchants and consumers. Our installment and deferred p"
     },
     {
       "id": "arbeitnow:senior-software-engineer-distributed-systems-paris-71802",
@@ -527,68 +483,21 @@
       "summary": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Then Pennylane is the right place for you ! Our vision We "
     },
     {
-      "id": "arbeitnow:remote-technical-lead-engineering-188263",
-      "title": "Technical Lead Engineering",
-      "org": "360Learning",
-      "role": "training",
-      "location": "Paris, Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-technical-lead-engineering-188263",
+      "id": "arbeitnow:remote-sales-engineer-dach-region-switzerland-482925",
+      "title": "Sales Engineer (DACH Region)",
+      "org": "Fortanix",
+      "role": "marketing",
+      "location": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/fortanix/remote-sales-engineer-dach-region-switzerland-482925",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797466098,
+      "postedAt": 1797488419,
       "tags": [
-        "Engineering II"
+        "Internet",
+        "Remote"
       ],
-      "summary": "Our R&D team gathers ~100 engineers divided into ~15 product and technical squads. Each product squad includes developers, product managers and designers. They are paramount to 360Learning’s response to our increasingly demanding customers and are strategic pl"
-    },
-    {
-      "id": "arbeitnow:remote-solutions-engineer-407887",
-      "title": "Solutions Engineer",
-      "org": "360Learning",
-      "role": "training",
-      "location": "Paris, Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-solutions-engineer-407887",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797466098,
-      "tags": [
-        "Sales & Business Development"
-      ],
-      "summary": "As a Solutions Engineer, you will be working at the intersection of Sales, Product, Professional Services and Customer Success. You will work with top learning and development organizations to align their growth objectives to 360learning capabilities. This rol"
-    },
-    {
-      "id": "arbeitnow:remote-software-engineer-454145",
-      "title": "Software Engineer",
-      "org": "360Learning",
-      "role": "training",
-      "location": "Paris, Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-software-engineer-454145",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797466098,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "At the start of 360Learning's growth, we were only 10 developers in the R&D department working on a single codebase. Today, we are a team of 60+ engineers divided into 10 product squads. Each squad includes developers, product managers and designers. Our techn"
-    },
-    {
-      "id": "arbeitnow:remote-analytics-engineer-352840",
-      "title": "Analytics Engineer",
-      "org": "360Learning",
-      "role": "training",
-      "location": "Paris, Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-analytics-engineer-352840",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797466098,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "The Data team builds and evolves the data platform that powers critical product features and helps every team make smarter, faster decisions. Our data ecosystem supports hundreds of pipelines, dashboards, and tools, providing the foundation for both day-to-day"
+      "summary": "About Us: In today's world, where data spreads across various clouds and devices, traditional security measures aren't enough. Businesses need a dynamic approach to defend against constant cyber threats and ensure agile data security. Fortanix leads the way in"
     },
     {
       "id": "arbeitnow:remote-account-executive-french-speaking-switzerland-romandie-399732",
