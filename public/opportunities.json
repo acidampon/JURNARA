@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T12:58:17.175Z",
+  "updatedAt": "2026-12-18T22:08:49.859Z",
   "sourceCount": 2,
   "totalFetched": 313,
-  "relevantCount": 45,
+  "relevantCount": 49,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -29,100 +29,100 @@
       "summary": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of their health. We're a"
     },
     {
-      "id": "arbeitnow:head-of-international-public-sector-london-314293",
-      "title": "Head of International Public Sector",
-      "org": "anthropic",
+      "id": "arbeitnow:senior-technical-program-manager-av-engineering-london-224046",
+      "title": "Senior Technical Program Manager - AV Engineering",
+      "org": "Wayve",
       "role": "training",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/head-of-international-public-sector-london-314293",
+      "location": "London, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/senior-technical-program-manager-av-engineering-london-224046",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797576929,
+      "postedAt": 1797619215,
       "tags": [
-        "Sales"
+        "Engineering Operations and Programs"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
+      "summary": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the t"
     },
     {
-      "id": "arbeitnow:senior-staff-backend-engineer-london-hybrid-448609",
-      "title": "Senior/Staff Backend Engineer (London, Hybrid)",
-      "org": "Dualentry",
-      "role": "marketing",
-      "location": "London, UK (Hybrid)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/dualentry/senior-staff-backend-engineer-london-hybrid-448609",
+      "id": "arbeitnow:senior-research-engineer-london-163147",
+      "title": "Senior Research Engineer",
+      "org": "Frontier Health",
+      "role": "training",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/frontier-health/senior-research-engineer-london-163147",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797576012,
+      "postedAt": 1797608413,
       "tags": [
         "Engineering"
       ],
-      "summary": "About DualEntry DualEntry is building the OS for finance. Every business needs a financial system of record, yet the world's largest fintech market ($220B+) still runs on software from the 1990s. DualEntry's AI-native ERP automates accounting from data entry t"
+      "summary": "About Frontier Health Frontier Health is building the system of action for healthcare: end-to-end AI co-workers that perform administrative jobs. Healthcare has an administrative crisis breaking patient care — the WHO predicts a 10 million person workforce sho"
     },
     {
-      "id": "arbeitnow:paris-enterprise-account-executive-public-sector-258842",
-      "title": "[Paris] Enterprise Account Executive, Public Sector",
-      "org": "anthropic",
-      "role": "training",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/anthropic/paris-enterprise-account-executive-public-sector-258842",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797576929,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
-    },
-    {
-      "id": "arbeitnow:product-manager-agent-experience-fluency-in-french-english-required-paris-279989",
-      "title": "Product Manager - Agent Experience (Fluency in French & English required)",
-      "org": "Kaluza",
+      "id": "arbeitnow:commercial-lead-london-142736",
+      "title": "Commercial Lead",
+      "org": "Frontier Health",
       "role": "marketing",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-agent-experience-fluency-in-french-english-required-paris-279989",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/frontier-health/commercial-lead-london-142736",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797554427,
+      "postedAt": 1797608413,
       "tags": [
-        "Product"
+        "General"
       ],
-      "summary": "Product Manager - Agent Experience Location: Paris preferred, open to London (hybrid, three days a week in the office) Team: Customer care Language: Fluency in French & English Contract: Permanent Reporting To: Lead Product Manager Please note: This role is op"
+      "summary": "About Frontier Health Frontier Health is building the system of action for healthcare: end-to-end AI co-workers that perform administrative jobs. Healthcare has an administrative crisis breaking patient care — the WHO predicts a 10 million person workforce sho"
     },
     {
-      "id": "arbeitnow:electrical-engineer-zurich-175035",
-      "title": "Electrical Engineer",
-      "org": "Enactintelligence",
-      "role": "project",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/enactintelligence/electrical-engineer-zurich-175035",
+      "id": "arbeitnow:marketing-growth-lead-london-119081",
+      "title": "Marketing & Growth Lead",
+      "org": "Frontier Health",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/frontier-health/marketing-growth-lead-london-119081",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797554429,
+      "postedAt": 1797608413,
       "tags": [
-        "Technical Staff"
+        "General"
       ],
-      "summary": "About Enact The next defining technological breakthrough will be in the physical world. We stand at a historical inflection point: bringing general-purpose intelligence into robotics. At Enact we rethink the entire robotic tech stack from model architectures a"
+      "summary": "About Frontier Health Frontier Health is building the system of action for healthcare: end-to-end AI co-workers that perform administrative jobs. Healthcare has an administrative crisis breaking patient care — the WHO predicts a 10 million person workforce sho"
     },
     {
-      "id": "arbeitnow:senior-data-scientist-ml-engineer-284166",
-      "title": "Senior Data Scientist / ML Engineer",
-      "org": "Cloudbedsthirdpartyboard",
+      "id": "arbeitnow:account-executive-london-342443",
+      "title": "Account Executive",
+      "org": "Frontier Health",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/frontier-health/account-executive-london-342443",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797608413,
+      "tags": [
+        "General"
+      ],
+      "summary": "About Frontier Health Frontier Health is building the system of action for healthcare: end-to-end AI co-workers that perform administrative jobs. Healthcare has an administrative crisis breaking patient care — the WHO predicts a 10 million person workforce sho"
+    },
+    {
+      "id": "arbeitnow:graduate-asic-front-end-design-engineer-amsterdam-368147",
+      "title": "Graduate ASIC Front-End Design Engineer",
+      "org": "Optiverus",
       "role": "training",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cloudbedsthirdpartyboard/senior-data-scientist-ml-engineer-284166",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-front-end-design-engineer-amsterdam-368147",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797544527,
+      "postedAt": 1797620145,
       "tags": [
-        "Product"
+        "Hardware"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;𝗪𝗵𝗮𝘁 𝗠𝗮𝗸𝗲𝘀 𝗖𝗹𝗼𝘂𝗱𝗯𝗲𝗱𝘀 𝗨𝗻𝗶𝗾𝘂𝗲&lt;/p&gt; &lt;p&gt;At &lt;a href=\"https://www.cloudbeds.com/\"&gt;Cloudbeds&lt;/a&gt;, we're not just building software, we're transforming hospitality. Our platform p"
+      "summary": "&lt;p data-local-id=\"6618a4c09482\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\" data-pm-slice=\"1 1 []\"&gt;&lt;/p&gt; &lt;p data-renderer-start-pos=\"42\" data-local-id=\"a065dd276486\"&gt;We are loo"
     },
     {
       "id": "arbeitnow:data-center-technician-server-hardware-networking-amsterdam-447805",
@@ -157,396 +157,482 @@
       "summary": "About Huzzle At Huzzle, we connect exceptional talent with exciting opportunities at leading companies across the UK, US, Canada, Europe, and Australia. Our clients range from startups and digital agencies to tech platforms in industries such as SaaS, MarTech,"
     },
     {
-      "id": "arbeitnow:head-of-competence-center-insurance-gorlitz-216172",
-      "title": "Head of Competence Center Insurance (m/w/d)",
-      "org": "QESTIT",
-      "role": "project",
-      "location": "Görlitz",
-      "url": "https://www.arbeitnow.com/jobs/companies/qestit/head-of-competence-center-insurance-gorlitz-216172",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797595261,
-      "tags": [
-        "Remote",
-        "Quality Assurance",
-        "Inspection"
-      ],
-      "summary": "Als Head of Competence Center Insurance (m/w/d) übernimmst Du Führungsverantwortung im Ausbau unserer Insurance-Unit und packst dabei selbst mit an. Du steuerst strategisch, berätst operativ und begleitest den Vertriebsprozess mit fachlicher Tiefe. Als Schlüss"
-    },
-    {
-      "id": "arbeitnow:sps-programmierer-inbetriebnehmer-siemens-tia-berlin-441446",
-      "title": "SPS-Programmierer / Inbetriebnehmer (m/w/d) Siemens TIA",
-      "org": "HiOffice",
+      "id": "arbeitnow:erp-consultant-berlin-95512",
+      "title": "ERP-Consultant (m/w/d)",
+      "org": "enterDATA Consulting GmbH",
       "role": "project",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/hioffice/sps-programmierer-inbetriebnehmer-siemens-tia-berlin-441446",
+      "url": "https://www.arbeitnow.com/jobs/companies/enterdata-consulting-gmbh/erp-consultant-berlin-95512",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797591647,
+      "postedAt": 1797624033,
       "tags": [
         "Remote",
-        "Automation Engineering"
+        "SAP/ERP Consulting",
+        "Development"
       ],
-      "summary": "Du programmierst SPS-Anlagen und willst an Technik arbeiten, die erst in ein paar Jahren auf den Markt kommt? Als SPS-Programmierer bei einem Spezialisten für Sondermaschinenbau bist du direkt beim Kunden vor Ort. Du programmierst dort die Steuerung mit Siemen"
+      "summary": "Als ERP-Consultant (m/w/d) bei enterDATA GmbH haben Sie die Möglichkeit, in einem dynamischen und innovativen Unternehmen zu arbeiten. Wir bieten umfassende Beratungsdienstleistungen in den Bereichen ERP, Digitalisierung und Prozessoptimierung an. Sie werden i"
     },
     {
-      "id": "arbeitnow:software-entwickler-c-c-berlin-375453",
-      "title": "Software Entwickler (m/w/d) C# / C++",
-      "org": "citema group GmbH",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/citema-group-gmbh/software-entwickler-c-c-berlin-375453",
+      "id": "arbeitnow:space-tech-co-founder-head-of-product-100-remote-bremen-31811",
+      "title": "Space Tech Co-Founder / Head of Product (100 % remote) (m/f/d)",
+      "org": "Ewor",
+      "role": "marketing",
+      "location": "Bremen",
+      "url": "https://www.arbeitnow.com/jobs/companies/ewor/space-tech-co-founder-head-of-product-100-remote-bremen-31811",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797589849,
+      "postedAt": 1797620137,
+      "tags": [
+        "EWOR"
+      ],
+      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+    },
+    {
+      "id": "arbeitnow:logistics-co-founder-head-of-product-100-remote-duisburg-221120",
+      "title": "Logistics Co-Founder / Head of Product (100 % remote) (m/f/d)",
+      "org": "Ewor",
+      "role": "marketing",
+      "location": "Duisburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/ewor/logistics-co-founder-head-of-product-100-remote-duisburg-221120",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797620137,
+      "tags": [
+        "EWOR"
+      ],
+      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+    },
+    {
+      "id": "arbeitnow:industry-40-co-founder-head-of-engineering-100-remote-chemnitz-300215",
+      "title": "Industry 4.0 Co-Founder / Head of Engineering (100 % remote) (m/f/d)",
+      "org": "Ewor",
+      "role": "marketing",
+      "location": "Chemnitz",
+      "url": "https://www.arbeitnow.com/jobs/companies/ewor/industry-40-co-founder-head-of-engineering-100-remote-chemnitz-300215",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797620137,
+      "tags": [
+        "EWOR"
+      ],
+      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+    },
+    {
+      "id": "arbeitnow:implementation-consultant-berlin-173686",
+      "title": "Implementation Consultant (m/w/d)",
+      "org": "Cosuno",
+      "role": "marketing",
+      "location": "Berlin/Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/implementation-consultant-berlin-173686",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797619212,
+      "tags": [
+        "Customer Success I Subcontractor"
+      ],
+      "summary": "Über Cosuno Die Baubranche ist eine 14-Billionen-Euro-Industrie, die noch immer auf E-Mails, Excel-Tabellen und eingescannten PDFs läuft. Cosuno ersetzt das durch KI. Generalunternehmer schreiben ihre Projekte auf unserer Plattform an mehr als 250.000 Nachunte"
+    },
+    {
+      "id": "arbeitnow:account-manager-berlin-453863",
+      "title": "Account Manager (m/w/d)",
+      "org": "Cosuno",
+      "role": "marketing",
+      "location": "Berlin/Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/account-manager-berlin-453863",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797619212,
+      "tags": [
+        "Customer Success I Subcontractor"
+      ],
+      "summary": "Über Cosuno Die Baubranche ist eine 14-Billionen-Euro-Industrie, die noch immer auf E-Mails, Excel-Tabellen und eingescannten PDFs läuft. Cosuno ersetzt das durch KI. Generalunternehmer schreiben ihre Projekte auf unserer Plattform an mehr als 250.000 Nachunte"
+    },
+    {
+      "id": "arbeitnow:head-of-cs-nachunternehmer-berlin-202573",
+      "title": "Head of CS - Nachunternehmer (m/w/d)",
+      "org": "Cosuno",
+      "role": "marketing",
+      "location": "Berlin/Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/head-of-cs-nachunternehmer-berlin-202573",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797619212,
+      "tags": [
+        "Customer Success I Subcontractor"
+      ],
+      "summary": "Über Cosuno Die Baubranche ist eine 14-Billionen-Euro-Industrie, die noch immer auf E-Mails, Excel-Tabellen und eingescannten PDFs läuft. Cosuno ersetzt das durch KI. Generalunternehmer schreiben ihre Projekte auf unserer Plattform an mehr als 250.000 Nachunte"
+    },
+    {
+      "id": "arbeitnow:sales-manager-im-aussendienst-100-remote-stuttgart-80794",
+      "title": "Sales Manager im Außendienst (m/w/d) 100% Remote",
+      "org": "MY Humancapital GmbH",
+      "role": "project",
+      "location": "Stuttgart",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sales-manager-im-aussendienst-100-remote-stuttgart-80794",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797615061,
+      "tags": [
+        "Sales Engineer"
+      ],
+      "summary": "Im Auftrag unseres Partnerunternehmens suchen wir Sie zum nächstmöglichen Zeitpunkt als „ Sales Manager (m/w/d) – Technischer Vertrieb “. Aufgaben Als Vertriebsmitarbeiter (m/w/d) im Außendienst betreuen und beraten Sie Kunden und Interessenten im technischen "
+    },
+    {
+      "id": "arbeitnow:senior-devops-engineer-remote-full-time-berlin-59249",
+      "title": "Senior DevOps Engineer (remote, full-time)",
+      "org": "Lumiform",
+      "role": "hr",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/lumiform/senior-devops-engineer-remote-full-time-berlin-59249",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797615060,
+      "tags": [
+        "Remote",
+        "System and Network Administration"
+      ],
+      "summary": "At Lumiform, we help companies with frontline teams digitise and automate their inspections, so they can meet the highest safety, quality, and efficiency standards every day. Over 1,000 paying customers rely on Lumiform, including EDEKA, AmRest, Virgin Media a"
+    },
+    {
+      "id": "arbeitnow:client-success-manager-100-remote-hanover-101960",
+      "title": "Client Success Manager - 100% Remote (m/w/d)",
+      "org": "Digistore24",
+      "role": "marketing",
+      "location": "Hanover",
+      "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-101960",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797613252,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Jobbeschreibung EINSTIEGSGEHALT: 40.000–55.000 € BRUTTO-JAHRESGEHALT (ABHÄNGIG VON BERUFSERFAHRUNG UND QUALIFIKATION) Du bist erfahren in der Kundenbetreuung und hast es drauf, langfristige Beziehungen aufzubauen? Du kannst dich in technische Probleme deiner K"
+    },
+    {
+      "id": "arbeitnow:automation-engineer-dusseldorf-460298",
+      "title": "Automation Engineer (m/w/d)",
+      "org": "group24 AG",
+      "role": "project",
+      "location": "Düsseldorf",
+      "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797609653,
       "tags": [
         "Remote",
         "Software Development"
       ],
-      "summary": "Driving Digital Technologies. Den digitalen Wandel begleiten und aktiv mitgestalten – unsere Mission bei citema. Mit unseren innovativen Ansätzen beraten und unterstützen wir unsere Kunden in den Technologiefeldern Cyber Security, KI und Blockchain. Ebenso geh"
+      "summary": "DEINE AUFGABEN Du konzipierst, entwickelst und betreibst Workflows , zum Beispiel für Ticket-Routing, User-Onboarding und -Offboarding, Lizenz- und Asset-Verwaltung, Monitoring-Alarme und Kunden-Reportings. Du automatisierst unsere internen Managed-Service-Pro"
     },
     {
-      "id": "arbeitnow:recruiter-berlin-87685",
-      "title": "Recruiter (m/w/d)",
-      "org": "scaleyo HR GmbH",
-      "role": "marketing",
+      "id": "arbeitnow:prozessanalyst-in-berlin-250024",
+      "title": "Prozessanalyst/in (m/w/d)",
+      "org": "argus-Riskmanagement GmbH",
+      "role": "project",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/scaleyo-hr-gmbh/recruiter-berlin-87685",
+      "url": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/prozessanalyst-in-berlin-250024",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797588094,
+      "postedAt": 1797607865,
       "tags": [
         "Remote",
-        "Recruitment and Selection"
+        "Business Analyst"
       ],
-      "summary": "Über uns Wir sind eine junge, wachsende Unternehmensberatung mit einem klaren Fokus: Wir unterstützen Organisationen dabei, ihre Personalarbeit zukunftsfähig zu gestalten. Vom Start-up bis zum Weltkonzern begleiten wir unsere Kunden rund um das Thema Talent Ma"
+      "summary": "Minijob | Teilzeit | Vollzeit | Werkstudent Quereinsteiger willkommen – keine Vorerfahrung erforderlich! Sie interessieren sich dafür, wie Unternehmen arbeiten, möchten Abläufe verstehen und verbessern und suchen eine neue berufliche Herausforderung? Dann sind"
     },
     {
-      "id": "arbeitnow:remote-test-automation-engineer-493665",
-      "title": "Test Automation Engineer (f/m/d)",
-      "org": "ecosio",
-      "role": "training",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-493665",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797587716,
-      "tags": [
-        "Web App Development"
-      ],
-      "summary": "&lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solut"
-    },
-    {
-      "id": "arbeitnow:remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-244122",
-      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
-      "org": "Kevin Kehr",
-      "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-244122",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797586294,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching und einem klaren Weg i"
-    },
-    {
-      "id": "arbeitnow:staff-machine-learning-engineer-ai-models-grafana-ai-ml-germany-remote-350041",
-      "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",
-      "org": "grafanalabs",
-      "role": "training",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.com/jobs/companies/grafanalabs/staff-machine-learning-engineer-ai-models-grafana-ai-ml-germany-remote-350041",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797576927,
-      "tags": [
-        "R&D: Artificial Intelligence (AI)"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
-    },
-    {
-      "id": "arbeitnow:senior-observability-architect-germany-remote-371648",
-      "title": "Senior Observability Architect | Germany | Remote",
-      "org": "grafanalabs",
-      "role": "training",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.com/jobs/companies/grafanalabs/senior-observability-architect-germany-remote-371648",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797576927,
-      "tags": [
-        "Customer Experience"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
-    },
-    {
-      "id": "arbeitnow:remote-test-automation-engineer-167504",
-      "title": "Test Automation Engineer (f/m/d)",
-      "org": "ecosio",
-      "role": "training",
-      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-167504",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797587716,
-      "tags": [
-        "Web App Development"
-      ],
-      "summary": "&lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solut"
-    },
-    {
-      "id": "arbeitnow:remote-staff-machine-learning-engineer-pricing-and-customization-61269",
-      "title": "Staff Machine Learning Engineer, Pricing and Customization",
-      "org": "Hopper",
-      "role": "training",
-      "location": "England - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hopper/remote-staff-machine-learning-engineer-pricing-and-customization-61269",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797586812,
-      "tags": [
-        "Travel Tech"
-      ],
-      "summary": "About the Role As a Staff Machine Learning Engineer on Hopper's Pricing and Customization team, you'll build and improve the ML pricing and sort models behind travel products used by millions of travelers worldwide, owning them from development through real-ti"
-    },
-    {
-      "id": "arbeitnow:remote-site-reliability-engineer-infrastructure-platforms-uk-intermediate-to-staff-226530",
-      "title": "Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Staff)",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-site-reliability-engineer-infrastructure-platforms-uk-intermediate-to-staff-226530",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797576931,
-      "tags": [
-        "Platforms Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-senior-backend-engineer-python-ai-platform-ai-model-services-334642",
-      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-      "org": "gitlab",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-python-ai-platform-ai-model-services-334642",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797576931,
-      "tags": [
-        "AI Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-engineering-manager-architecture-engineering-async-321004",
-      "title": "Engineering Manager, Architecture Engineering: Async",
-      "org": "gitlab",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-architecture-engineering-async-321004",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797576931,
-      "tags": [
-        "Architecture Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-engineering-manager-architecture-engineering-396087",
-      "title": "Engineering Manager, Architecture Engineering",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-architecture-engineering-396087",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797576931,
-      "tags": [
-        "Architecture Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-backend-engineer-source-code-repository-services-ruby-354701",
-      "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-backend-engineer-source-code-repository-services-ruby-354701",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797576931,
-      "tags": [
-        "DevOps Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:staff-machine-learning-engineer-ai-models-grafana-ai-ml-uk-remote-371387",
-      "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote",
-      "org": "grafanalabs",
-      "role": "training",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/grafanalabs/staff-machine-learning-engineer-ai-models-grafana-ai-ml-uk-remote-371387",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797576929,
-      "tags": [
-        "R&D: Artificial Intelligence (AI)"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
-    },
-    {
-      "id": "arbeitnow:senior-observability-architect-uk-remote-438132",
-      "title": "Senior Observability Architect | UK | Remote",
-      "org": "grafanalabs",
-      "role": "training",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/grafanalabs/senior-observability-architect-uk-remote-438132",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797576929,
-      "tags": [
-        "Customer Experience"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
-    },
-    {
-      "id": "arbeitnow:remote-senior-product-engineer-ii-43989",
-      "title": "Senior Product Engineer II",
-      "org": "prolific",
+      "id": "arbeitnow:berater-in-risiko-und-qualitatsmanagement-berlin-434740",
+      "title": "Berater/in Risiko- und Qualitätsmanagement (m/w/d)",
+      "org": "argus-Riskmanagement GmbH",
       "role": "project",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-senior-product-engineer-ii-43989",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/berater-in-risiko-und-qualitatsmanagement-berlin-434740",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797576922,
+      "postedAt": 1797607864,
       "tags": [
-        "Engineering"
+        "Remote",
+        "Quality Management"
       ],
-      "summary": "&lt;h1 style=\"text-align: center;\"&gt;Senior Product Engineer II&lt;/h1&gt; &lt;p style=\"text-align: center;\"&gt;&lt;span style=\"font-family: tahoma, arial, helvetica, sans-serif; color: rgb(126, 140, 141);\"&gt;Team: Engineering&nbsp;&lt;/span&gt;&lt;/p&gt; &l"
+      "summary": "Mitarbeiter (m/w/d) im Risiko- und Qualitätsmanagement Minijob | Teilzeit | Vollzeit | Werkstudent Sie möchten beruflich neu durchstarten und sich in ein spannendes Tätigkeitsfeld einarbeiten? Dann sind Sie bei uns richtig! Wir bieten Ihnen eine umfassende und"
     },
     {
-      "id": "arbeitnow:legal-counsel-remote-uk-london-62296",
-      "title": "Legal Counsel - Remote - UK",
-      "org": "Pencil",
-      "role": "training",
-      "location": "United Kingdom - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/pencil/legal-counsel-remote-uk-london-62296",
+      "id": "arbeitnow:incident-responder-cert-berlin-212818",
+      "title": "Incident Responder (CERT) (m/w/d)",
+      "org": "c.cure - Geschäftsbereich der Megamaris GmbH",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/ccure-geschaftsbereich-der-megamaris-gmbh/incident-responder-cert-berlin-212818",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797576010,
+      "postedAt": 1797607864,
       "tags": [
-        "Strategic Operations"
+        "Remote",
+        "IT Security"
       ],
-      "summary": "At Pencil, we are driving innovation in advertising technology through our state-of-the-art SaaS product, which harnesses Generative AI to redefine content creation. Our mission is to make AI the default in advertising without replacing creative people. To ach"
+      "summary": "Du hast bereits Erfahrung im CERT/ DFIR gesammelt und möchtest deine Skills einsetzen, um Unternehmen dabei zu helfen, wieder betriebsfähig zu werden? Dann ist diese Position eine einmalige Möglichkeit für dich! Für unseren Kunden, ein agiles, dynamisch wachse"
     },
     {
-      "id": "arbeitnow:remote-product-engineer-web-france-296097",
-      "title": "Product Engineer (Web)",
-      "org": "Searoutes",
+      "id": "arbeitnow:werkstudent-user-support-15-bis-20-std-woche-deutschlandweit-im-home-office-berlin-232553",
+      "title": "Werkstudent User Support (m/w/d), 15 bis 20 Std./Woche, deutschlandweit im Home Office",
+      "org": "Hrmony GmbH",
+      "role": "support",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/werkstudent-user-support-15-bis-20-std-woche-deutschlandweit-im-home-office-berlin-232553",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797606060,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Dein typischer Arbeitstag bei Hrmony? Könnte so aussehen: Du startest mit einem Blick in Zendesk: Über Nacht hat unsere KI-Agentin LENA einige Chats an dich übergeben, die sie nicht allein lösen konnte. Bei einer Nutzerin hängt ein Beleg in der Prüfung. Du sch"
+    },
+    {
+      "id": "arbeitnow:mobility-co-founder-head-of-product-100-remote-coventry-296938",
+      "title": "Mobility Co-Founder / Head of Product (100 % remote) (m/f/d)",
+      "org": "Ewor",
       "role": "marketing",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-product-engineer-web-france-296097",
+      "location": "Coventry",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-coventry-296938",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797592812,
+      "postedAt": 1797620138,
       "tags": [
-        "Engineering",
-        "Logistics and Supply Chain",
-        "Tech",
+        "EWOR"
+      ],
+      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+    },
+    {
+      "id": "arbeitnow:mobility-co-founder-cto-100-remote-coventry-85035",
+      "title": "Mobility Co-Founder / CTO (100 % remote) (m/f/d)",
+      "org": "Ewor",
+      "role": "marketing",
+      "location": "Coventry",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/mobility-co-founder-cto-100-remote-coventry-85035",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797620138,
+      "tags": [
+        "EWOR"
+      ],
+      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+    },
+    {
+      "id": "arbeitnow:medtech-co-founder-cto-100-remote-nottingham-71705",
+      "title": "MedTech Co-Founder / CTO (100 % remote) (m/f/d)",
+      "org": "Ewor",
+      "role": "marketing",
+      "location": "Nottingham",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/medtech-co-founder-cto-100-remote-nottingham-71705",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797620138,
+      "tags": [
+        "EWOR"
+      ],
+      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+    },
+    {
+      "id": "arbeitnow:healthtech-co-founder-head-of-product-100-remote-liverpool-336256",
+      "title": "HealthTech Co-Founder / Head of Product (100 % remote) (m/f/d)",
+      "org": "Ewor",
+      "role": "marketing",
+      "location": "Liverpool",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/healthtech-co-founder-head-of-product-100-remote-liverpool-336256",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797620138,
+      "tags": [
+        "EWOR"
+      ],
+      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+    },
+    {
+      "id": "arbeitnow:remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
+      "title": "SQL Developer – AI Prompting & Context Engineering",
+      "org": "Bromcom Computers Plc",
+      "role": "training",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797607913,
+      "tags": [
+        "Software & QA",
         "Remote"
       ],
-      "summary": "We are looking for a Product Engineer (Web) to join our Product Engineering team and contribute to the development and continuous improvement of our web platform. This role combines strong frontend engineering skills with a product-oriented mindset. You will b"
+      "summary": "This is a dual role, split between approximately 60% AI-assisted development and agent orchestration, and 40% SQL Server development supporting large-scale data migration. You’ll work within the development team and report to the Software Manager, combining pr"
     },
     {
-      "id": "arbeitnow:remote-strategic-account-executive-france-382126",
-      "title": "Strategic Account Executive, France",
-      "org": "gitlab",
+      "id": "arbeitnow:space-tech-co-founder-head-of-product-100-remote-toulouse-442012",
+      "title": "Space Tech Co-Founder / Head of Product (100 % remote) (m/f/d)",
+      "org": "Ewor",
+      "role": "marketing",
+      "location": "Toulouse",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ewor/space-tech-co-founder-head-of-product-100-remote-toulouse-442012",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797620138,
+      "tags": [
+        "EWOR"
+      ],
+      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+    },
+    {
+      "id": "arbeitnow:medtech-co-founder-head-of-product-100-remote-lyon-266834",
+      "title": "MedTech Co-Founder / Head of Product (100 % remote) (m/f/d)",
+      "org": "Ewor",
+      "role": "marketing",
+      "location": "Lyon",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ewor/medtech-co-founder-head-of-product-100-remote-lyon-266834",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797620138,
+      "tags": [
+        "EWOR"
+      ],
+      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+    },
+    {
+      "id": "arbeitnow:healthtech-co-founder-head-of-product-100-remote-montpellier-324729",
+      "title": "HealthTech Co-Founder / Head of Product (100 % remote) (m/f/d)",
+      "org": "Ewor",
+      "role": "marketing",
+      "location": "Montpellier",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ewor/healthtech-co-founder-head-of-product-100-remote-montpellier-324729",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797620138,
+      "tags": [
+        "EWOR"
+      ],
+      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+    },
+    {
+      "id": "arbeitnow:b2b-co-founder-head-of-product-100-remote-nantes-60889",
+      "title": "B2B Co-Founder / Head of Product (100 % remote) (m/f/d)",
+      "org": "Ewor",
+      "role": "marketing",
+      "location": "Nantes",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ewor/b2b-co-founder-head-of-product-100-remote-nantes-60889",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797620138,
+      "tags": [
+        "EWOR"
+      ],
+      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+    },
+    {
+      "id": "arbeitnow:ai-infrastructure-co-founder-head-of-product-100-remote-reims-142813",
+      "title": "AI Infrastructure Co-Founder / Head of Product (100 % remote) (m/f/d)",
+      "org": "Ewor",
+      "role": "marketing",
+      "location": "Reims",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ewor/ai-infrastructure-co-founder-head-of-product-100-remote-reims-142813",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797620138,
+      "tags": [
+        "EWOR"
+      ],
+      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+    },
+    {
+      "id": "arbeitnow:head-of-product-security-a-zurich-276757",
+      "title": "Head of Industrial Product Security (a)",
+      "org": "cyberunity AG",
+      "role": "training",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797617849,
+      "tags": [
+        "Remote",
+        "IT Security"
+      ],
+      "summary": "KNOW YOUR TALENTS. Your future employer is an internationally active industrial group with several independent business divisions, tens of thousands of employees and production sites on several continents. Its products are complex, long-lived machines and syst"
+    },
+    {
+      "id": "arbeitnow:business-information-security-officer-biso-a-zurich-288115",
+      "title": "Business Information Security Officer (a)",
+      "org": "cyberunity AG",
+      "role": "training",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/business-information-security-officer-biso-a-zurich-288115",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797614245,
+      "tags": [
+        "Remote",
+        "IT Security"
+      ],
+      "summary": "KNOW YOUR TALENTS. Your future employer is an internationally active group with several independent business divisions and a central corporate information security function that is currently being expanded. One of these divisions runs a customer-facing service"
+    },
+    {
+      "id": "arbeitnow:remote-senior-account-executive-commercial-accounts-49623",
+      "title": "Senior Account Executive, Commercial Accounts",
+      "org": "veeamsoftware",
       "role": "marketing",
       "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-strategic-account-executive-france-382126",
+      "url": "https://www.arbeitnow.ch/jobs/companies/veeamsoftware/remote-senior-account-executive-commercial-accounts-49623",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797576931,
+      "postedAt": 1797598518,
       "tags": [
-        "EMEA - Enterprise"
+        "Field Sales",
+        "Central 1000030"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;div class=\"elementToProof\"&gt; &lt;p&gt;Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe "
     },
     {
-      "id": "arbeitnow:remote-manager-professional-services-engineers-emea-238202",
-      "title": "Manager, Professional Services Engineers, EMEA",
-      "org": "gitlab",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-manager-professional-services-engineers-emea-238202",
+      "id": "arbeitnow:remote-software-test-engineer-bern-251408",
+      "title": "Software Test Engineer",
+      "org": "SwissPeak Partners GmbH",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-251408",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797576931,
+      "postedAt": 1797597109,
       "tags": [
-        "Consulting Delivery"
+        "Software Engineering",
+        "Remote"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-account-executive-new-business-french-market-based-in-barcelona-288298",
-      "title": "Account Executive New Business, French Market (based in Barcelona)",
-      "org": "Theknotworldwide",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theknotworldwide/remote-account-executive-new-business-french-market-based-in-barcelona-288298",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797555325,
-      "tags": [
-        "New Business"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;ABOUT US&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;In more than ten countries around the world, The Knot Worldwide champions the power of celebration. Our global family of brands provide best-in-class products, s"
-    },
-    {
-      "id": "arbeitnow:remote-ai-product-engineer-85443",
-      "title": "AI Product Engineer",
-      "org": "Finary",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797543622,
-      "tags": [
-        "Operations"
-      ],
-      "summary": "What is Finary? Money is broken: most people’s wealth sits in products they did not choose, with fees they cannot see. We are putting a private banker in everyone’s pocket, with the same quality of advice for a €10K saver and a €10M client. Mounir launched Fin"
+      "summary": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und ve"
     },
     {
       "id": "arbeitnow:head-of-customer-success-loyalty-and-partner-platforms-b2b-zug-235341",
@@ -564,23 +650,6 @@
         "Customer Service"
       ],
       "summary": "We're looking for a proactive, detail-oriented, a nd AI-savvy Head of Customer Success to join as our first dedicated Customer Success hire owning the onboarding and lifecycle management of B2B customers within the qiibee ecosystem (partnered with Miles & More"
-    },
-    {
-      "id": "arbeitnow:senior-it-projektleiter-student-management-system-22189-15-30-winterthur-360938",
-      "title": "Senior IT-Projektleiter Student Management System (22189 / 15–30%)",
-      "org": "IQ Plus AG",
-      "role": "project",
-      "location": "Winterthur",
-      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-it-projektleiter-student-management-system-22189-15-30-winterthur-360938",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797534037,
-      "tags": [
-        "Remote",
-        "Project Management"
-      ],
-      "summary": "Für unseren Kunden aus der Bundesverwaltung suchen wir einen erfahrenen Senior IT-Projektleiter für die Evaluation, Beschaffung und Einführung eines neuen Student Management Systems (SMS) im Hochschulumfeld. Sie übernehmen die Gesamtprojektleitung zur Ablösung"
     },
     {
       "id": "arbeitnow:remote-business-development-manager-data-centre-cloud-infrastructure-netherlands-6784",
