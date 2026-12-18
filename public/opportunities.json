@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T22:13:44.004Z",
+  "updatedAt": "2026-12-18T05:35:14.197Z",
   "sourceCount": 2,
   "totalFetched": 312,
-  "relevantCount": 33,
+  "relevantCount": 31,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,84 +11,215 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:senior-seeker-systems-engineer-eo-ir-radar-munich-106718",
-      "title": "Senior Seeker Systems Engineer (EO/IR & Radar) (f/m/d)",
-      "org": "TYTAN Technologies GmbH",
-      "role": "marketing",
-      "location": "Munich, Bayern, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-seeker-systems-engineer-eo-ir-radar-munich-106718",
+      "id": "arbeitnow:remote-machine-learning-engineer-switzerland-459829",
+      "title": "Machine Learning Engineer (m/f/d)",
+      "org": "Hilobyaktiia",
+      "role": "project",
+      "location": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797564012,
+      "tags": [
+        "Medical Devices",
+        "Software Engineering",
+        "Remote"
+      ],
+      "summary": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of their health. We're a"
+    },
+    {
+      "id": "arbeitnow:phd-research-intern-london-76973",
+      "title": "PhD Research Intern",
+      "org": "Niantic Spatial",
+      "role": "training",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/phd-research-intern-london-76973",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797511885,
+      "postedAt": 1797565218,
       "tags": [
         "Engineering"
       ],
-      "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything"
+      "summary": "About Niantic Spatial AI has a blind spot in the physical world, where more than 80% of economic activity happens. It has learned from the text, images and video online, but it still lacks an accurate understanding of physical space. That’s one of the biggest "
     },
     {
-      "id": "arbeitnow:senior-field-support-manager-munich-488610",
-      "title": "Senior Field Support Manager - (m/f/d)",
-      "org": "TYTAN Technologies GmbH",
+      "id": "arbeitnow:phd-reconstruction-research-intern-london-130157",
+      "title": "PhD Reconstruction Research Intern",
+      "org": "Niantic Spatial",
       "role": "training",
-      "location": "Munich, Bayern, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-field-support-manager-munich-488610",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/phd-reconstruction-research-intern-london-130157",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797511885,
+      "postedAt": 1797565218,
       "tags": [
-        "Business"
+        "Engineering"
       ],
-      "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything"
+      "summary": "About Niantic Spatial AI has a blind spot in the physical world, where more than 80% of economic activity happens. It has learned from the text, images and video online, but it still lacks an accurate understanding of physical space. That’s one of the biggest "
     },
     {
-      "id": "arbeitnow:senior-digital-manufacturing-engineer-munich-33493",
-      "title": "Senior Digital Manufacturing Engineer (m/f/d)",
-      "org": "TYTAN Technologies GmbH",
-      "role": "marketing",
-      "location": "Munich, Bayern, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-digital-manufacturing-engineer-munich-33493",
+      "id": "arbeitnow:phd-localization-research-intern-london-64255",
+      "title": "PhD Localization Research Intern",
+      "org": "Niantic Spatial",
+      "role": "training",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/phd-localization-research-intern-london-64255",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797511885,
+      "postedAt": 1797565218,
       "tags": [
-        "Operations"
+        "Engineering"
       ],
-      "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything"
+      "summary": "About Niantic Spatial AI has a blind spot in the physical world, where more than 80% of economic activity happens. It has learned from the text, images and video online, but it still lacks an accurate understanding of physical space. That’s one of the biggest "
     },
     {
-      "id": "arbeitnow:senior-combustion-computational-engineer-bordeaux-55258",
-      "title": "Senior Combustion Computational Engineer",
-      "org": "The Exploration Company",
+      "id": "arbeitnow:phd-rd-semantics-intern-london-118965",
+      "title": "PhD R&D Semantics Intern",
+      "org": "Niantic Spatial",
+      "role": "training",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/phd-rd-semantics-intern-london-118965",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797565218,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "About Niantic Spatial AI has a blind spot in the physical world, where more than 80% of economic activity happens. It has learned from the text, images and video online, but it still lacks an accurate understanding of physical space. That’s one of the biggest "
+    },
+    {
+      "id": "arbeitnow:principal-forward-deployed-engineer-emea-england-135642",
+      "title": "Principal Forward Deployed Engineer (EMEA)",
+      "org": "Docker",
       "role": "project",
-      "location": "Bordeaux, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/senior-combustion-computational-engineer-bordeaux-55258",
+      "location": "England",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/docker/principal-forward-deployed-engineer-emea-england-135642",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797500412,
+      "postedAt": 1797565216,
       "tags": [
-        "US & Future Programs"
+        "Engineering"
       ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. As a talented Senior Combustion Computational Engineer , you will shape and contribute to the TEC-internal Computational Engineering framework for combustion devices, including preburner"
+      "summary": "About Docker Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, "
     },
     {
-      "id": "arbeitnow:procurement-manager-thermal-protection-bordeaux-95572",
-      "title": "Procurement Manager -Thermal Protection",
-      "org": "The Exploration Company",
-      "role": "hr",
-      "location": "Bordeaux, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/procurement-manager-thermal-protection-bordeaux-95572",
+      "id": "arbeitnow:product-manager-agent-experience-fluency-in-french-english-required-paris-279989",
+      "title": "Product Manager - Agent Experience (Fluency in French & English required)",
+      "org": "Kaluza",
+      "role": "marketing",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-agent-experience-fluency-in-french-english-required-paris-279989",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797500412,
+      "postedAt": 1797554427,
       "tags": [
-        "Program"
+        "Product"
       ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. In your capacity as a Procurement Manager, you will report directly to the Procurement Team Lead Physical Design, day to day your duties will include: Taking responsibility for all Suppl"
+      "summary": "Product Manager - Agent Experience Location: Paris preferred, open to London (hybrid, three days a week in the office) Team: Customer care Language: Fluency in French & English Contract: Permanent Reporting To: Lead Product Manager Please note: This role is op"
+    },
+    {
+      "id": "arbeitnow:electrical-engineer-zurich-175035",
+      "title": "Electrical Engineer",
+      "org": "Enactintelligence",
+      "role": "project",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/enactintelligence/electrical-engineer-zurich-175035",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797554429,
+      "tags": [
+        "Technical Staff"
+      ],
+      "summary": "About Enact The next defining technological breakthrough will be in the physical world. We stand at a historical inflection point: bringing general-purpose intelligence into robotics. At Enact we rethink the entire robotic tech stack from model architectures a"
+    },
+    {
+      "id": "arbeitnow:senior-data-scientist-ml-engineer-284166",
+      "title": "Senior Data Scientist / ML Engineer",
+      "org": "Cloudbedsthirdpartyboard",
+      "role": "training",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.ch/jobs/companies/cloudbedsthirdpartyboard/senior-data-scientist-ml-engineer-284166",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797544527,
+      "tags": [
+        "Product"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;𝗪𝗵𝗮𝘁 𝗠𝗮𝗸𝗲𝘀 𝗖𝗹𝗼𝘂𝗱𝗯𝗲𝗱𝘀 𝗨𝗻𝗶𝗾𝘂𝗲&lt;/p&gt; &lt;p&gt;At &lt;a href=\"https://www.cloudbeds.com/\"&gt;Cloudbeds&lt;/a&gt;, we're not just building software, we're transforming hospitality. Our platform p"
+    },
+    {
+      "id": "arbeitnow:remote-account-executive-401827",
+      "title": "Account Executive",
+      "org": "Livekit",
+      "role": "marketing",
+      "location": "Germany (Remote)",
+      "url": "https://www.arbeitnow.com/jobs/companies/livekit/remote-account-executive-401827",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797565216,
+      "tags": [
+        "S&M"
+      ],
+      "summary": "About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, observe, and evaluate agents in production. Founded in 2021, LiveKit powers voic"
+    },
+    {
+      "id": "arbeitnow:remote-senior-group-accountant-french-speaking-432885",
+      "title": "Senior Group Accountant (French speaking) (f/m/d)",
+      "org": "CoachHub",
+      "role": "training",
+      "location": "Germany (Remote)",
+      "url": "https://www.arbeitnow.com/jobs/companies/coachhub/remote-senior-group-accountant-french-speaking-432885",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797565216,
+      "tags": [
+        "Finance"
+      ],
+      "summary": "We’re democratizing growth by making coaching a foundational right for every employee, everywhere. Combining human coaching, behavioral science, and technology - including AIMY™, our AI coach - we empower global enterprises to unlock their full potential. Back"
+    },
+    {
+      "id": "arbeitnow:remote-technical-program-manager-software-63170",
+      "title": "Technical Program Manager, Software",
+      "org": "Swarmaero",
+      "role": "project",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-technical-program-manager-software-63170",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797554423,
+      "tags": [
+        "Program Management"
+      ],
+      "summary": "Swarm Aero is redefining air power, building the largest swarming UAV and the most versatile swarming aircraft network in the world. The company is moving quickly to launch the first aircraft designed specifically for swarming, as well as the Command & Control"
+    },
+    {
+      "id": "arbeitnow:remote-senior-data-scientist-research-eu-uk-berlin-27639",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+      "org": "Makersite GmbH",
+      "role": "training",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-27639",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797544291,
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "summary": "Senior Data Scientist - Research (m/f/x) Location: EU (Remote) Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empowe"
     },
     {
       "id": "arbeitnow:kundenbetreuung-customer-support-success-berlin-270883",
@@ -194,141 +325,36 @@
       "summary": "At Haut.AI , we make skin measurable. We give beauty and wellness brands skin intelligence: AI that analyzes skin from a selfie, simulates how it may change over time, and guides every consumer to the right products. Our technology, including AI Skin Analysis,"
     },
     {
-      "id": "arbeitnow:devops-engineer-cloud-kubernetes-wurzburg-377839",
-      "title": "DevOps Engineer (m/f/d) – Cloud & Kubernetes",
-      "org": "Pentadoc Gruppe",
-      "role": "hr",
-      "location": "Würzburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/pentadoc-gruppe/devops-engineer-cloud-kubernetes-wurzburg-377839",
+      "id": "arbeitnow:remote-account-executive-new-business-french-market-based-in-barcelona-288298",
+      "title": "Account Executive New Business, French Market (based in Barcelona)",
+      "org": "Theknotworldwide",
+      "role": "training",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/theknotworldwide/remote-account-executive-new-business-french-market-based-in-barcelona-288298",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797521470,
+      "postedAt": 1797555325,
       "tags": [
-        "Remote",
-        "System and Network Administration"
+        "New Business"
       ],
-      "summary": "At 5Plus (part of Pentadoc Group), we build production-grade AI systems that solve real operational problems for our customers, from intelligent document processing and RAG systems to agentic AI applications. As a DevOps Engineer (m/f/d), you make sure these s"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;ABOUT US&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;In more than ten countries around the world, The Knot Worldwide champions the power of celebration. Our global family of brands provide best-in-class products, s"
     },
     {
-      "id": "arbeitnow:e-commerce-performance-marketing-manager-d2c-lead-remote-berlin-214967",
-      "title": "E-Commerce & Performance Marketing Manager (m/w/d): D2C Lead, Remote",
-      "org": "Glückstoff GmbH",
+      "id": "arbeitnow:remote-ai-product-engineer-85443",
+      "title": "AI Product Engineer",
+      "org": "Finary",
       "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/gluckstoff-gmbh/e-commerce-performance-marketing-manager-d2c-lead-remote-berlin-214967",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797521469,
+      "postedAt": 1797543622,
       "tags": [
-        "Remote",
-        "Online Marketing"
+        "Operations"
       ],
-      "summary": "Ein Shop. Eine Person. Volle Ownership. Auf Amazon sind wir groß geworden. Jetzt skalieren wir unseren eigenen Shopify-Shop, und dafür suchen wir dich als D2C Lead: remote, in Vollzeit, ab Januar 2027 oder passend zu deiner Kündigungsfrist, mit voller Ownershi"
-    },
-    {
-      "id": "arbeitnow:remote-senior-ui-artist-6-month-ftc-freelance-electric-square-germany-325939",
-      "title": "Senior UI Artist - 6 Month FTC/Freelance, Electric Square",
-      "org": "Keywords Intl1",
-      "role": "project",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-ui-artist-6-month-ftc-freelance-electric-square-germany-325939",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797520819,
-      "tags": [
-        "Translation and Localization",
-        "Create",
-        "Remote"
-      ],
-      "summary": "At Electric Square, we understand that the worlds we build are pivotal to the success of our games and the enjoyment of our players. With our diverse portfolio, which includes acclaimed titles such as Tomb Raiders: Legacy of Atlantis, Diablo 4, Lords of the Fa"
-    },
-    {
-      "id": "arbeitnow:e-commerce-operations-manager-gross-gerau-43320",
-      "title": "E-Commerce & Operations Manager",
-      "org": "Pahle GmbH",
-      "role": "marketing",
-      "location": "Groß-Gerau",
-      "url": "https://www.arbeitnow.com/jobs/companies/pahle-gmbh/e-commerce-operations-manager-gross-gerau-43320",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797519669,
-      "tags": [
-        "Remote",
-        "Online Marketing"
-      ],
-      "summary": "Über Pahle GmbH Pahle steht für hochwertigen Wildlachs aus Alaska und persönlichen Service auf Premium-Niveau. Wir suchen eine vielseitige Persönlichkeit, die unseren Onlinehandel eigenständig organisiert und Kunden, Lieferanten, Produktion und Logistik zusamm"
-    },
-    {
-      "id": "arbeitnow:ai-specialist-berlin-356104",
-      "title": "AI Specialist (m/w/d)",
-      "org": "Loopario GmbH",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/loopario-gmbh/ai-specialist-berlin-356104",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797516083,
-      "tags": [
-        "Remote",
-        "Data Scientist"
-      ],
-      "summary": "Du brennst für KI und willst sie in einem ganzen Unternehmen zum Leben erwecken? Dann bist du bei uns genau richtig! Wir suchen einen AI Specialist (m/w/d) mit echtem KI-Mindset: Ideengeber, Sparringspartner und Antreiber, der KI bei uns in der Entwicklung und"
-    },
-    {
-      "id": "arbeitnow:teamleitung-personalfuhrung-100-remote-minijob-teilzeit-oder-vollzeit-berlin-168394",
-      "title": "Teamleitung Personalführung (m/w/d), 100% remote - Minijob, Teilzeit oder Vollzeit",
-      "org": "Akhil - Bürodienstleistung",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/akhil-burodienstleistung/teamleitung-personalfuhrung-100-remote-minijob-teilzeit-oder-vollzeit-berlin-168394",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797514261,
-      "tags": [
-        "Remote",
-        "Personnel Specialist"
-      ],
-      "summary": "Du liebst es, Menschen zu führen und ein Team voranzubringen? Gespräche, Ziele und Entwicklung sind bei dir in besten Händen? Dann könnte diese Stelle genau zu dir passen. Im Auftrag unseres Klienten J. Poppe & Partner suchen wir eine Führungspersönlichkeit fü"
-    },
-    {
-      "id": "arbeitnow:remote-data-engineering-manager-berlin-220154",
-      "title": "Data Engineering Manager",
-      "org": "All Your BI",
-      "role": "project",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/remote-data-engineering-manager-berlin-220154",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797511884,
-      "tags": [
-        "Delivery",
-        "Remote"
-      ],
-      "summary": "Maybe you call yourself a Lead Data Engineer, Engineering Manager, Pipeline Whisperer, Senior Unblocker-in-Chief… or maybe you just call yourself Sam. Whatever you call yourself: you'll become the captain and technical owner of one of our data engineering team"
-    },
-    {
-      "id": "arbeitnow:technical-lead-head-of-engineering-london-247862",
-      "title": "Technical Lead / Head of Engineering",
-      "org": "GP Triage",
-      "role": "project",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gp-triage/technical-lead-head-of-engineering-london-247862",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797517894,
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "summary": "About the role GP Triage is an AI-powered digital front door for general practice. Our autonomous clinical triage assesses patient requests end to end, prioritises by urgency and directs each patient to the right care. We are hiring our first senior engineerin"
+      "summary": "What is Finary? Money is broken: most people’s wealth sits in products they did not choose, with fees they cannot see. We are putting a private banker in everyone’s pocket, with the same quality of advice for a €10K saver and a €10M client. Mounir launched Fin"
     },
     {
       "id": "arbeitnow:remote-senior-ui-artist-6-month-ftc-freelance-electric-square-france-267048",
@@ -349,39 +375,6 @@
       "summary": "At Electric Square, we understand that the worlds we build are pivotal to the success of our games and the enjoyment of our players. With our diverse portfolio, which includes acclaimed titles such as Tomb Raiders: Legacy of Atlantis, Diablo 4, Lords of the Fa"
     },
     {
-      "id": "arbeitnow:charge-de-clientele-h-f-paris-132435",
-      "title": "Chargé de clientèle h/f",
-      "org": "NAMIX NETTOYAGE",
-      "role": "support",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/namix-nettoyage/charge-de-clientele-h-f-paris-132435",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797508851,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "summary": "Vos missions chez Namix Nettoyage Vous gérez la relation client à distance pour les services de nettoyage proposés par Namix Nettoyage. Votre rôle consiste à répondre aux demandes, assurer le suivi des dossiers et maintenir un contact régulier avec notre clien"
-    },
-    {
-      "id": "arbeitnow:software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-216450",
-      "title": "Software Frontend Engineer - Payment Lifecycle (Paris or Full Remote France)",
-      "org": "Alma",
-      "role": "project",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-216450",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797500415,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "🧡 About Alma At Alma, we believe sustainable commerce depends on fair, well‑balanced trade. Because finance plays a pivotal role in business, our mission is to put it back in its rightful place - serving merchants and consumers. Our installment and deferred p"
-    },
-    {
       "id": "arbeitnow:senior-it-projektleiter-student-management-system-22189-15-30-winterthur-360938",
       "title": "Senior IT-Projektleiter Student Management System (22189 / 15–30%)",
       "org": "IQ Plus AG",
@@ -397,39 +390,6 @@
         "Project Management"
       ],
       "summary": "Für unseren Kunden aus der Bundesverwaltung suchen wir einen erfahrenen Senior IT-Projektleiter für die Evaluation, Beschaffung und Einführung eines neuen Student Management Systems (SMS) im Hochschulumfeld. Sie übernehmen die Gesamtprojektleitung zur Ablösung"
-    },
-    {
-      "id": "arbeitnow:remote-sales-engineer-dach-region-switzerland-482925",
-      "title": "Sales Engineer (DACH Region)",
-      "org": "Fortanix",
-      "role": "marketing",
-      "location": "Switzerland",
-      "url": "https://www.arbeitnow.ch/jobs/companies/fortanix/remote-sales-engineer-dach-region-switzerland-482925",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797488419,
-      "tags": [
-        "Internet",
-        "Remote"
-      ],
-      "summary": "About Us: In today's world, where data spreads across various clouds and devices, traditional security measures aren't enough. Businesses need a dynamic approach to defend against constant cyber threats and ensure agile data security. Fortanix leads the way in"
-    },
-    {
-      "id": "arbeitnow:remote-account-executive-french-speaking-switzerland-romandie-399732",
-      "title": "Account Executive - French-speaking Switzerland (Romandie)",
-      "org": "Exeon Analytics",
-      "role": "training",
-      "location": "remote or office, Zürich, Switzerland",
-      "url": "https://www.arbeitnow.ch/jobs/companies/exeon-analytics/remote-account-executive-french-speaking-switzerland-romandie-399732",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797467483,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "80-100% | as soon as possible | Switzerland (Romandie) About Exeon Exeon Analytics is a Swiss security analytics software vendor delivering holistic visibility, reliable detection, and actionable response across networks, identities, and applications. By combi"
     },
     {
       "id": "arbeitnow:remote-senior-technisch-applicatiebeheerder-hoogeveen-65921",
