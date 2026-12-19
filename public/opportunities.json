@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T12:28:12.709Z",
+  "updatedAt": "2026-12-19T21:27:42.029Z",
   "sourceCount": 2,
   "totalFetched": 313,
-  "relevantCount": 47,
+  "relevantCount": 53,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -187,38 +187,6 @@
       "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything"
     },
     {
-      "id": "arbeitnow:growth-associate-london-106696",
-      "title": "Growth Associate",
-      "org": "Stratos",
-      "role": "training",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/growth-associate-london-106696",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797673215,
-      "tags": [
-        "Commercial"
-      ],
-      "summary": "About us Every large industrial company is trying to make better decisions with the data it already owns. Most hit the same wall. Strategy lives in one system, sales in another, the market model in a consultant's spreadsheet, and the plan in a deck nobody has "
-    },
-    {
-      "id": "arbeitnow:engineering-director-eu-cardiff-424690",
-      "title": "Engineering Director, EU",
-      "org": "Monzo",
-      "role": "training",
-      "location": "Cardiff",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/engineering-director-eu-cardiff-424690",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797663321,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;&lt;em&gt;🚀 We’re on a mission to make money work for everyone.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;We’re waving goodbye to the complicated and confusing ways of traditional banking.&lt;/p&gt; &"
-    },
-    {
       "id": "arbeitnow:senior-full-stack-engineer-bordeaux-337649",
       "title": "Senior Full Stack Engineer",
       "org": "The Exploration Company",
@@ -233,38 +201,6 @@
         "Digital Systems"
       ],
       "summary": "Here at The Exploration Company, we are building spacecraft for humanity. About the role Space Vault is The Exploration Company's in-house data management platform: the place where our engineers manage versioned documents, requirements, product breakdown struc"
-    },
-    {
-      "id": "arbeitnow:principal-configuration-manager-bordeaux-178609",
-      "title": "Principal Configuration Manager",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Bordeaux, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/principal-configuration-manager-bordeaux-178609",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797651615,
-      "tags": [
-        "Operations"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. The Role As Principal Configuration Manager in our Digital team, you will own how TEC identifies, controls, accounts for and audits the configuration of its products across Nyx, Storm an"
-    },
-    {
-      "id": "arbeitnow:ait-mechanical-engineer-lunar-lander-bordeaux-491773",
-      "title": "AIT Mechanical Engineer (Lunar Lander)",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Bordeaux, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/ait-mechanical-engineer-lunar-lander-bordeaux-491773",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797651615,
-      "tags": [
-        "MAIT"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We want you as a talented AIT Mechanical Engineer to help us in our mission by: Being involved in any type of operations for The Exploration Company in our facilities, like all the mecha"
     },
     {
       "id": "arbeitnow:lead-supply-chain-zurich-45385",
@@ -283,20 +219,71 @@
       "summary": "Flink Robotics builds superhuman robots to make logistics zero-touch. Logistics is about to undergo a fundamental transition, from an industry dominated by human labor to zero-touch logistics, and our robots make that transition a reality. Their physical reaso"
     },
     {
-      "id": "arbeitnow:graduate-asic-front-end-design-engineer-amsterdam-368147",
-      "title": "Graduate ASIC Front-End Design Engineer",
-      "org": "Optiverus",
+      "id": "arbeitnow:staff-backend-engineer-real-time-video-amsterdam-293717",
+      "title": "Staff Backend Engineer – Real-Time Video",
+      "org": "Stream",
       "role": "training",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-front-end-design-engineer-amsterdam-368147",
+      "location": "Amsterdam office",
+      "url": "https://www.arbeitnow.nl/jobs/companies/stream/staff-backend-engineer-real-time-video-amsterdam-293717",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797620145,
+      "postedAt": 1797684019,
       "tags": [
-        "Hardware"
+        "Engineering"
       ],
-      "summary": "&lt;p data-local-id=\"6618a4c09482\" data-prosemirror-content-type=\"node\" data-prosemirror-node-name=\"paragraph\" data-prosemirror-node-block=\"true\" data-pm-slice=\"1 1 []\"&gt;&lt;/p&gt; &lt;p data-renderer-start-pos=\"42\" data-local-id=\"a065dd276486\"&gt;We are loo"
+      "summary": "About Stream Stream powers real-time Chat , Video , Activity Feeds , and AI Moderation for more than 1 billion end users across 4,000+ apps, from Strava and Bumble to eBay and Patreon. Our platform processes billions of API requests per month and supports appl"
+    },
+    {
+      "id": "arbeitnow:remote-senior-design-engineer-aec-data-centers-273843",
+      "title": "Senior Design Engineer, AEC (Data Centers)",
+      "org": "Build",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/build/remote-senior-design-engineer-aec-data-centers-273843",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797705614,
+      "tags": [
+        "Domain"
+      ],
+      "summary": "ABOUT BUILD We help owners get infrastructure built faster than anyone else. Experienced development teams, running on our own technology stack and proprietary data, take projects from site selection through construction readiness and project management in a f"
+    },
+    {
+      "id": "arbeitnow:geschaftsfuhrung-berlin-336233",
+      "title": "Geschäftsführung",
+      "org": "Naturschule Deutschland e.V.",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/naturschule-deutschland-ev/geschaftsfuhrung-berlin-336233",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797683445,
+      "tags": [
+        "Remote",
+        "Directors",
+        "Chief Executives"
+      ],
+      "summary": "Über die Naturschule Deutschland e.V. Die Naturschule Deutschland e. V. ist ein gemeinnütziger Verein mit Hauptsitz in Freiburg und als Bildungsinstitut deutschlandweit und darüber hinaus aktiv. Seit 38 Jahren wirken hier Menschen in ihrem gemeinsamen Anliegen"
+    },
+    {
+      "id": "arbeitnow:founding-advisor-einkaufsdienstleistung-freie-mitarbeit-remote-reichartshausen-84438",
+      "title": "Founding Advisor (m/w/d) Einkaufsdienstleistung – Freie Mitarbeit, remote",
+      "org": "Peters und Partner",
+      "role": "marketing",
+      "location": "Reichartshausen",
+      "url": "https://www.arbeitnow.com/jobs/companies/peters-und-partner/founding-advisor-einkaufsdienstleistung-freie-mitarbeit-remote-reichartshausen-84438",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797678039,
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "summary": "Unterstützen Sie mit Ihrem Netzwerk und Ihrem Know-how aus dem Einkauf ein junges Unternehmen beim Wachstum. Freie Mitarbeit · knapp 2 Stunden pro Woche · remote, weltweit Über facura facura aus Karlsruhe beschafft Einmalbedarfe für Industriekunden über einen "
     },
     {
       "id": "arbeitnow:senior-technical-success-manager-berlin-94236",
@@ -414,100 +401,224 @@
       "summary": "📍remote innerhalb Deutschlands | ⏳ 40 h / Woche Start: Anfang März 2027 | ⏳ Dauer: 6 Monate | Vergütung: 600 EUR/Monat sofatutor ist eine digitale Lernplattform, die über eine Million Schülerinnen, deren Eltern und Lehrkräfte beim Lernen und Lehren unterstütz"
     },
     {
-      "id": "arbeitnow:remote-qa-automation-engineer-backend-330912",
-      "title": "QA Automation Engineer (Backend)",
-      "org": "Ideasoft",
-      "role": "project",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
+      "id": "arbeitnow:remote-lead-full-stack-engineer-363689",
+      "title": "Lead Full Stack Engineer",
+      "org": "Akersystems",
+      "role": "training",
+      "location": "Remote/Home Based",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-full-stack-engineer-363689",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797640813,
+      "postedAt": 1797706524,
       "tags": [
-        "Dedicated Engineering Teams"
+        "Delivery"
       ],
-      "summary": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep blockchain expertise with "
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations.&nbsp; We build and operate gro"
     },
     {
-      "id": "arbeitnow:digital-design-programme-director-london-36945",
-      "title": "Digital Design Programme Director",
-      "org": "Volta",
+      "id": "arbeitnow:liveuse-tiktok-shop-bijoux-freelance-teletravail-paris-89633",
+      "title": "Liveuse TikTok Shop – Bijoux (freelance, télétravail)",
+      "org": "Les Bijoux de Paloma",
       "role": "marketing",
-      "location": "United Kingdom - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/volta/digital-design-programme-director-london-36945",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/les-bijoux-de-paloma/liveuse-tiktok-shop-bijoux-freelance-teletravail-paris-89633",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797673213,
+      "postedAt": 1797710440,
       "tags": [
-        "Delivery"
+        "Remote",
+        "Social Media Manager"
       ],
-      "summary": "About Volta Volta is the category-defining, fully vertically integrated AI infrastructure platform – from capital to clusters to software, under a founder-led enterprise. Our mission is The Utility of Compute™: AI infrastructure as dependable and available as "
+      "summary": "Les Bijoux de Paloma Paloma, c'est une marque de bijoux en plaqué or 18 carats, argent 925 et acier inoxydable : bagues, colliers, bracelets, dont notre best-seller, la bague anti-stress. On lance nos lives de vente sur TikTok Shop France et on cherche la voix"
     },
     {
-      "id": "arbeitnow:senior-manager-document-control-london-10804",
-      "title": "Senior Manager, Document Control",
-      "org": "Volta",
-      "role": "training",
-      "location": "United Kingdom - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/volta/senior-manager-document-control-london-10804",
+      "id": "arbeitnow:remote-nlp-generative-ai-engineer-english-and-french-france-150455",
+      "title": "NLP / Generative AI Engineer (English and French)",
+      "org": "Intetics 2",
+      "role": "support",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-nlp-generative-ai-engineer-english-and-french-france-150455",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797673213,
+      "postedAt": 1797679208,
       "tags": [
-        "Delivery"
+        "Information Technology and Services",
+        "Remote"
       ],
-      "summary": "About Volta Volta is the category-defining, fully vertically integrated AI infrastructure platform – from capital to clusters to software, under a founder-led enterprise. Our mission is The Utility of Compute™: AI infrastructure as dependable and available as "
+      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an NLP / Gener"
     },
     {
-      "id": "arbeitnow:remote-senior-developer-machine-identity-97817",
-      "title": "Senior Developer, Machine Identity",
-      "org": "1Password",
-      "role": "training",
-      "location": "Remote (United States | United Kingdom | Canada)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/1password/remote-senior-developer-machine-identity-97817",
+      "id": "arbeitnow:remote-mlops-engineer-english-and-french-france-212715",
+      "title": "MLOps Engineer (English and French)",
+      "org": "Intetics 2",
+      "role": "support",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-mlops-engineer-english-and-french-france-212715",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797662416,
+      "postedAt": 1797679208,
       "tags": [
-        "Technology"
+        "Information Technology and Services",
+        "Remote"
       ],
-      "summary": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building "
+      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an MLOps Engin"
     },
     {
-      "id": "arbeitnow:remote-sales-engineer-emea-439093",
-      "title": "Sales Engineer (EMEA)",
-      "org": "Constructor",
+      "id": "arbeitnow:remote-ml-engineer-ai-architect-english-and-french-france-265061",
+      "title": "ML Engineer / AI Architect (English and French)",
+      "org": "Intetics 2",
       "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-engineer-emea-439093",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-ml-engineer-ai-architect-english-and-french-france-265061",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797662412,
+      "postedAt": 1797679208,
       "tags": [
-        "Sales"
+        "Information Technology and Services",
+        "Remote"
       ],
-      "summary": "About Us Constructor.io powers product search and discovery for some of the largest retailers in the world. We serve billions of requests every week, and you've probably seen our results somewhere and used our product without knowing it. We differentiate ourse"
+      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an ML Engineer"
     },
     {
-      "id": "arbeitnow:remote-machine-learning-engineer-ranking-personalization-263238",
-      "title": "Machine Learning Engineer: Ranking & Personalization",
-      "org": "Constructor",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-machine-learning-engineer-ranking-personalization-263238",
+      "id": "arbeitnow:remote-frontend-developer-data-visualisation-english-and-french-france-95032",
+      "title": "Frontend Developer (Data Visualisation) (English and French)",
+      "org": "Intetics 2",
+      "role": "support",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797662412,
+      "postedAt": 1797679208,
       "tags": [
-        "Engineering"
+        "Information Technology and Services",
+        "Remote"
       ],
-      "summary": "About the Team Launched in 2019, Constructor is an AI-first ecommerce search and discovery platform that helps shoppers find the right products at the right time and enables leading global e-commerce brands to drive meaningful revenue and conversion gains. As "
+      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Frontend Dev"
+    },
+    {
+      "id": "arbeitnow:remote-data-scientist-ai-ml-english-and-french-france-491861",
+      "title": "Data Scientist (AI/ML) (English and French)",
+      "org": "Intetics 2",
+      "role": "support",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-ai-ml-english-and-french-france-491861",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797679208,
+      "tags": [
+        "Information Technology and Services",
+        "Remote"
+      ],
+      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Scienti"
+    },
+    {
+      "id": "arbeitnow:remote-data-scientist-france-324287",
+      "title": "Data Scientist",
+      "org": "Intetics 2",
+      "role": "support",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-france-324287",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797679208,
+      "tags": [
+        "Information Technology and Services",
+        "Remote"
+      ],
+      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Scienti"
+    },
+    {
+      "id": "arbeitnow:remote-data-engineer-english-and-french-france-193717",
+      "title": "Data Engineer (English and French)",
+      "org": "Intetics 2",
+      "role": "support",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-english-and-french-france-193717",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797679208,
+      "tags": [
+        "Information Technology and Services",
+        "Remote"
+      ],
+      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Enginee"
+    },
+    {
+      "id": "arbeitnow:remote-data-architect-english-and-french-france-496125",
+      "title": "Data Architect (English and French)",
+      "org": "Intetics 2",
+      "role": "support",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-english-and-french-france-496125",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797679208,
+      "tags": [
+        "Information Technology and Services",
+        "Remote"
+      ],
+      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Archite"
+    },
+    {
+      "id": "arbeitnow:remote-bi-architect-analytics-solution-architect-france-324006",
+      "title": "BI Architect / Analytics Solution Architect",
+      "org": "Intetics 2",
+      "role": "support",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-bi-architect-analytics-solution-architect-france-324006",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797679208,
+      "tags": [
+        "Information Technology and Services",
+        "Remote"
+      ],
+      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a BI Architect"
+    },
+    {
+      "id": "arbeitnow:remote-analytics-engineer-bi-developer-english-and-french-france-39376",
+      "title": "Analytics Engineer / BI Developer (English and French)",
+      "org": "Intetics 2",
+      "role": "support",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-analytics-engineer-bi-developer-english-and-french-france-39376",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797679208,
+      "tags": [
+        "Information Technology and Services",
+        "Remote"
+      ],
+      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an Analytics E"
+    },
+    {
+      "id": "arbeitnow:remote-ai-ethics-responsible-ai-expert-english-and-french-france-363340",
+      "title": "AI Ethics / Responsible AI Expert (English and French)",
+      "org": "Intetics 2",
+      "role": "support",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-ai-ethics-responsible-ai-expert-english-and-french-france-363340",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797679208,
+      "tags": [
+        "Information Technology and Services",
+        "Remote"
+      ],
+      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an AI Ethics /"
     },
     {
       "id": "arbeitnow:sales-account-executive-paris-318020",
