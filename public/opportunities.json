@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T22:08:49.859Z",
+  "updatedAt": "2026-12-19T05:25:45.577Z",
   "sourceCount": 2,
   "totalFetched": 313,
-  "relevantCount": 49,
+  "relevantCount": 54,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,102 +11,244 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:remote-machine-learning-engineer-switzerland-459829",
-      "title": "Machine Learning Engineer (m/f/d)",
-      "org": "Hilobyaktiia",
-      "role": "project",
-      "location": "Switzerland",
-      "url": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829",
+      "id": "arbeitnow:partner-enablement-manager-remote-emea-germany-491561",
+      "title": "Partner Enablement Manager (Remote EMEA)",
+      "org": "N8N",
+      "role": "training",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/n8n/partner-enablement-manager-remote-emea-germany-491561",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797564012,
+      "postedAt": 1797640821,
       "tags": [
-        "Medical Devices",
-        "Software Engineering",
-        "Remote"
+        "Operations"
       ],
-      "summary": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of their health. We're a"
+      "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back"
     },
     {
-      "id": "arbeitnow:senior-technical-program-manager-av-engineering-london-224046",
-      "title": "Senior Technical Program Manager - AV Engineering",
-      "org": "Wayve",
-      "role": "training",
-      "location": "London, United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/senior-technical-program-manager-av-engineering-london-224046",
+      "id": "arbeitnow:systems-engineer-mbse-munich-479685",
+      "title": "Systems Engineer (MBSE)",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/systems-engineer-mbse-munich-479685",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797619215,
+      "postedAt": 1797651615,
       "tags": [
-        "Engineering Operations and Programs"
+        "US & Future Programs"
       ],
-      "summary": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the t"
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. About the Role Spacecraft are too complex to build from documents alone. On this project, the system model is the single source of truth for requirements, architecture, interfaces and ve"
     },
     {
-      "id": "arbeitnow:senior-research-engineer-london-163147",
-      "title": "Senior Research Engineer",
-      "org": "Frontier Health",
-      "role": "training",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/frontier-health/senior-research-engineer-london-163147",
+      "id": "arbeitnow:senior-mait-electrical-and-test-engineer-munich-375600",
+      "title": "Senior MAIT Electrical and Test Engineer",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-mait-electrical-and-test-engineer-munich-375600",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797608413,
+      "postedAt": 1797651615,
+      "tags": [
+        "MAIT"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are developing, producing, and operating Nyx, a modular and reusable space orbital vehicle that can eventually be refueled in orbit, and which carries cargo - and potentially humans i"
+    },
+    {
+      "id": "arbeitnow:ait-electrical-harness-technician-munich-132150",
+      "title": "AIT Electrical/Harness Technician",
+      "org": "The Exploration Company",
+      "role": "training",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/ait-electrical-harness-technician-munich-132150",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797651615,
+      "tags": [
+        "MAIT"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are developing, producing, and operating Nyx, a modular and reusable space orbital vehicle that can eventually be refueled in orbit, and which carries cargo - and potentially humans i"
+    },
+    {
+      "id": "arbeitnow:mait-electrical-and-test-engineer-munich-50481",
+      "title": "MAIT Electrical and Test Engineer",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mait-electrical-and-test-engineer-munich-50481",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797651615,
+      "tags": [
+        "MAIT"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are developing, producing, and operating Nyx, a modular and reusable space orbital vehicle that can eventually be refueled in orbit, and which carries cargo - and potentially humans i"
+    },
+    {
+      "id": "arbeitnow:contract-manager-munich-germany-or-bordeaux-france-215001",
+      "title": "Contract Manager",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich, Germany or Bordeaux, France",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/contract-manager-munich-germany-or-bordeaux-france-215001",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797651615,
+      "tags": [
+        "Program"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. About the role The Exploration Company builds complex space systems under contracts with government and institutional customers. Programs of this kind evolve: requirements change, design"
+    },
+    {
+      "id": "arbeitnow:senior-cnc-machinist-dusseldorf-100392",
+      "title": "Senior CNC Machinist",
+      "org": "The Exploration Company",
+      "role": "marketing",
+      "location": "Düsseldorf",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-cnc-machinist-dusseldorf-100392",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797651615,
+      "tags": [
+        "MAIT"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. [ Deutsche Version weiter unten] Your Mission At The Exploration Company, we develop, manufacture, and operate Nyx — a modular, reusable orbital spacecraft designed to be refuelled in or"
+    },
+    {
+      "id": "arbeitnow:cad-design-engineer-munich-314704",
+      "title": "CAD Design Engineer",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/cad-design-engineer-munich-314704",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797651615,
       "tags": [
         "Engineering"
       ],
-      "summary": "About Frontier Health Frontier Health is building the system of action for healthcare: end-to-end AI co-workers that perform administrative jobs. Healthcare has an administrative crisis breaking patient care — the WHO predicts a 10 million person workforce sho"
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We want you as a talented CAD designer to help us in our mission by modelling the physical architecture of our spacecraft. You will be successful in this role if you are able to help us:"
     },
     {
-      "id": "arbeitnow:commercial-lead-london-142736",
-      "title": "Commercial Lead",
-      "org": "Frontier Health",
-      "role": "marketing",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/frontier-health/commercial-lead-london-142736",
+      "id": "arbeitnow:cad-design-engineer-thermal-control-system-munich-302333",
+      "title": "CAD Design Engineer -Thermal Control System",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/cad-design-engineer-thermal-control-system-munich-302333",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797608413,
+      "postedAt": 1797651615,
       "tags": [
-        "General"
+        "Engineering"
       ],
-      "summary": "About Frontier Health Frontier Health is building the system of action for healthcare: end-to-end AI co-workers that perform administrative jobs. Healthcare has an administrative crisis breaking patient care — the WHO predicts a 10 million person workforce sho"
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are looking for a CAD Design Engineer - Thermal Control System (TCS) who will support the design and integration of the spacecraft TCS, while also actively contributing to spacecraft "
     },
     {
-      "id": "arbeitnow:marketing-growth-lead-london-119081",
-      "title": "Marketing & Growth Lead",
-      "org": "Frontier Health",
-      "role": "marketing",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/frontier-health/marketing-growth-lead-london-119081",
+      "id": "arbeitnow:senior-system-engineer-isos-host-munich-394463",
+      "title": "Senior System Engineer (ISOS Host)",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-system-engineer-isos-host-munich-394463",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797608413,
+      "postedAt": 1797651615,
       "tags": [
-        "General"
+        "US & Future Programs"
       ],
-      "summary": "About Frontier Health Frontier Health is building the system of action for healthcare: end-to-end AI co-workers that perform administrative jobs. Healthcare has an administrative crisis breaking patient care — the WHO predicts a 10 million person workforce sho"
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Here at The Exploration Company, we are building spacecraft for humanity. Our Future Projects unit conceptualises and pre-develops new technologies, products and programmes. As a Senior "
     },
     {
-      "id": "arbeitnow:account-executive-london-342443",
-      "title": "Account Executive",
-      "org": "Frontier Health",
+      "id": "arbeitnow:senior-propulsion-performance-engineer-munich-488662",
+      "title": "Senior Propulsion & Performance Engineer (m/f/d)",
+      "org": "TYTAN Technologies GmbH",
       "role": "marketing",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/frontier-health/account-executive-london-342443",
+      "location": "Munich, Bayern, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-propulsion-performance-engineer-munich-488662",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797608413,
+      "postedAt": 1797651086,
       "tags": [
-        "General"
+        "Engineering"
       ],
-      "summary": "About Frontier Health Frontier Health is building the system of action for healthcare: end-to-end AI co-workers that perform administrative jobs. Healthcare has an administrative crisis breaking patient care — the WHO predicts a 10 million person workforce sho"
+      "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything"
+    },
+    {
+      "id": "arbeitnow:senior-full-stack-engineer-bordeaux-337649",
+      "title": "Senior Full Stack Engineer",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Bordeaux, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/senior-full-stack-engineer-bordeaux-337649",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797651615,
+      "tags": [
+        "Digital Systems"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. About the role Space Vault is The Exploration Company's in-house data management platform: the place where our engineers manage versioned documents, requirements, product breakdown struc"
+    },
+    {
+      "id": "arbeitnow:principal-configuration-manager-bordeaux-178609",
+      "title": "Principal Configuration Manager",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Bordeaux, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/principal-configuration-manager-bordeaux-178609",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797651615,
+      "tags": [
+        "Operations"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. The Role As Principal Configuration Manager in our Digital team, you will own how TEC identifies, controls, accounts for and audits the configuration of its products across Nyx, Storm an"
+    },
+    {
+      "id": "arbeitnow:ait-mechanical-engineer-lunar-lander-bordeaux-491773",
+      "title": "AIT Mechanical Engineer (Lunar Lander)",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Bordeaux, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/ait-mechanical-engineer-lunar-lander-bordeaux-491773",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797651615,
+      "tags": [
+        "MAIT"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We want you as a talented AIT Mechanical Engineer to help us in our mission by: Being involved in any type of operations for The Exploration Company in our facilities, like all the mecha"
+    },
+    {
+      "id": "arbeitnow:lead-supply-chain-zurich-45385",
+      "title": "Lead Supply Chain",
+      "org": "Flink",
+      "role": "project",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/flink/lead-supply-chain-zurich-45385",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797640813,
+      "tags": [
+        "Design & Production"
+      ],
+      "summary": "Flink Robotics builds superhuman robots to make logistics zero-touch. Logistics is about to undergo a fundamental transition, from an industry dominated by human labor to zero-touch logistics, and our robots make that transition a reality. Their physical reaso"
     },
     {
       "id": "arbeitnow:graduate-asic-front-end-design-engineer-amsterdam-368147",
@@ -141,20 +283,171 @@
       "summary": "About Huzzle At Huzzle, we connect exceptional talent with exciting opportunities at leading companies across the UK, US, Canada, Europe, and Australia. Our clients range from startups and digital agencies to tech platforms in industries such as SaaS, MarTech,"
     },
     {
-      "id": "arbeitnow:data-center-engineer-amsterdam-9374",
-      "title": "Data Center Engineer",
-      "org": "Huzzle",
-      "role": "support",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/huzzle/data-center-engineer-amsterdam-9374",
+      "id": "arbeitnow:remote-senior-partner-manager-channels-central-emea-424136",
+      "title": "Senior Partner Manager - Channels (Central EMEA)",
+      "org": "Datadog",
+      "role": "training",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-channels-central-emea-424136",
       "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797589214,
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797652515,
       "tags": [
-        "IT and Security"
+        "Channels & Alliances"
       ],
-      "summary": "About Huzzle At Huzzle, we connect exceptional talent with exciting opportunities at leading companies across the UK, US, Canada, Europe, and Australia. Our clients range from startups and digital agencies to tech platforms in industries such as SaaS, MarTech,"
+      "summary": "&lt;p&gt;Our Channels &amp; Alliances Team’s charter builds and activates a strategic, differentiated and high-impact partner ecosystem for our best-of-breed multi-cloud monitoring product, one partner at a time. As a Senior&lt;strong&gt;&nbsp;&lt;/strong&gt;P"
+    },
+    {
+      "id": "arbeitnow:remote-pflichtpraktikum-als-grafikdesigner-gn-berlin-380347",
+      "title": "Pflichtpraktikum als Grafikdesigner (gn)",
+      "org": "sofatutor GmbH",
+      "role": "marketing",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/sofatutor-gmbh/remote-pflichtpraktikum-als-grafikdesigner-gn-berlin-380347",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797651082,
+      "tags": [
+        "Content",
+        "Remote"
+      ],
+      "summary": "📍remote innerhalb Deutschlands | ⏳ 40 h / Woche Start: Anfang März 2027 | ⏳ Dauer: 6 Monate | Vergütung: 600 EUR/Monat sofatutor ist eine digitale Lernplattform, die über eine Million Schülerinnen, deren Eltern und Lehrkräfte beim Lernen und Lehren unterstütz"
+    },
+    {
+      "id": "arbeitnow:remote-qa-automation-engineer-backend-330912",
+      "title": "QA Automation Engineer (Backend)",
+      "org": "Ideasoft",
+      "role": "project",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797640813,
+      "tags": [
+        "Dedicated Engineering Teams"
+      ],
+      "summary": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep blockchain expertise with "
+    },
+    {
+      "id": "arbeitnow:remote-junior-software-data-engineer-288655",
+      "title": "Junior Software/Data Engineer",
+      "org": "CoW DAO",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797630012,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "About CoW DAO CoW DAO (the team behind CoW Protocol and CoW Swap) is on a mission to build the most user-protective trading infrastructure in DeFi. Operating as a dominant player in DeFi, CoW Protocol recently crossed a massive milestone of over $200 Billion i"
+    },
+    {
+      "id": "arbeitnow:remote-senior-sales-research-specialist-sdr-dach-koln-421200",
+      "title": "Senior Sales Research Specialist (SDR) - DACH",
+      "org": "N2JSoft",
+      "role": "marketing",
+      "location": "Poste à distance",
+      "url": "https://www.arbeitnow.com/jobs/companies/n2jsoft/remote-senior-sales-research-specialist-sdr-dach-koln-421200",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797629496,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "summary": "N2F ist ein schnell wachsendes, französisches B2B-SaaS-Fintech. Über 220 Mitarbeiter treiben die Digitalisierung von Finanzprozessen voran. Mit über 20.000 Kunden und mehr als 1 Million Nutzern in 98 Ländern ist unsere innovative Lösung N2F auf dem europäische"
+    },
+    {
+      "id": "arbeitnow:remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
+      "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "hr",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797629494,
+      "tags": [
+        "Customer Cluster Justice",
+        "Remote"
+      ],
+      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
+    },
+    {
+      "id": "arbeitnow:remote-data-analytics-engineer-bonn-479589",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "hr",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-479589",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797629494,
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
+    },
+    {
+      "id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-384387",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "training",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-384387",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797629494,
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
+    },
+    {
+      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797629494,
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
+    },
+    {
+      "id": "arbeitnow:remote-it-projektmanager-projektcontrolling-qualitatssicherung-bonn-169400",
+      "title": "IT-Projektmanager – Projektcontrolling & Qualitätssicherung (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-it-projektmanager-projektcontrolling-qualitatssicherung-bonn-169400",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797629494,
+      "tags": [
+        "Customer Cluster Social Security",
+        "Remote"
+      ],
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
     },
     {
       "id": "arbeitnow:erp-consultant-berlin-95512",
@@ -223,268 +516,84 @@
       "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
     },
     {
-      "id": "arbeitnow:implementation-consultant-berlin-173686",
-      "title": "Implementation Consultant (m/w/d)",
-      "org": "Cosuno",
+      "id": "arbeitnow:remote-account-executive-commercial-195738",
+      "title": "Account Executive, Commercial",
+      "org": "Temporal Technologies",
       "role": "marketing",
-      "location": "Berlin/Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/implementation-consultant-berlin-173686",
+      "location": "United Kingdom (Remote)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/temporal-technologies/remote-account-executive-commercial-195738",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797619212,
+      "postedAt": 1797640814,
       "tags": [
-        "Customer Success I Subcontractor"
+        "Sales"
       ],
-      "summary": "Über Cosuno Die Baubranche ist eine 14-Billionen-Euro-Industrie, die noch immer auf E-Mails, Excel-Tabellen und eingescannten PDFs läuft. Cosuno ersetzt das durch KI. Generalunternehmer schreiben ihre Projekte auf unserer Plattform an mehr als 250.000 Nachunte"
+      "summary": "Role Summary Our fast moving and highly successful Commercial Sales team is growing, and we are seeking the next Account Executive to join our team! Temporal is a remote first company. We are looking for those who share our values, challenge 'standard' thinkin"
     },
     {
-      "id": "arbeitnow:account-manager-berlin-453863",
-      "title": "Account Manager (m/w/d)",
-      "org": "Cosuno",
-      "role": "marketing",
-      "location": "Berlin/Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/account-manager-berlin-453863",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797619212,
-      "tags": [
-        "Customer Success I Subcontractor"
-      ],
-      "summary": "Über Cosuno Die Baubranche ist eine 14-Billionen-Euro-Industrie, die noch immer auf E-Mails, Excel-Tabellen und eingescannten PDFs läuft. Cosuno ersetzt das durch KI. Generalunternehmer schreiben ihre Projekte auf unserer Plattform an mehr als 250.000 Nachunte"
-    },
-    {
-      "id": "arbeitnow:head-of-cs-nachunternehmer-berlin-202573",
-      "title": "Head of CS - Nachunternehmer (m/w/d)",
-      "org": "Cosuno",
-      "role": "marketing",
-      "location": "Berlin/Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/head-of-cs-nachunternehmer-berlin-202573",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797619212,
-      "tags": [
-        "Customer Success I Subcontractor"
-      ],
-      "summary": "Über Cosuno Die Baubranche ist eine 14-Billionen-Euro-Industrie, die noch immer auf E-Mails, Excel-Tabellen und eingescannten PDFs läuft. Cosuno ersetzt das durch KI. Generalunternehmer schreiben ihre Projekte auf unserer Plattform an mehr als 250.000 Nachunte"
-    },
-    {
-      "id": "arbeitnow:sales-manager-im-aussendienst-100-remote-stuttgart-80794",
-      "title": "Sales Manager im Außendienst (m/w/d) 100% Remote",
-      "org": "MY Humancapital GmbH",
-      "role": "project",
-      "location": "Stuttgart",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/sales-manager-im-aussendienst-100-remote-stuttgart-80794",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797615061,
-      "tags": [
-        "Sales Engineer"
-      ],
-      "summary": "Im Auftrag unseres Partnerunternehmens suchen wir Sie zum nächstmöglichen Zeitpunkt als „ Sales Manager (m/w/d) – Technischer Vertrieb “. Aufgaben Als Vertriebsmitarbeiter (m/w/d) im Außendienst betreuen und beraten Sie Kunden und Interessenten im technischen "
-    },
-    {
-      "id": "arbeitnow:senior-devops-engineer-remote-full-time-berlin-59249",
-      "title": "Senior DevOps Engineer (remote, full-time)",
-      "org": "Lumiform",
+      "id": "arbeitnow:remote-payroll-administrator-part-time-uk-392485",
+      "title": "Payroll Administrator, Part-Time (UK)",
+      "org": "Dandy",
       "role": "hr",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/lumiform/senior-devops-engineer-remote-full-time-berlin-59249",
+      "location": "United Kingdom - Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dandy/remote-payroll-administrator-part-time-uk-392485",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797615060,
+      "postedAt": 1797640814,
       "tags": [
-        "Remote",
-        "System and Network Administration"
+        "General & Administrative"
       ],
-      "summary": "At Lumiform, we help companies with frontline teams digitise and automate their inspections, so they can meet the highest safety, quality, and efficiency standards every day. Over 1,000 paying customers rely on Lumiform, including EDEKA, AmRest, Virgin Media a"
+      "summary": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the dental practice through te"
     },
     {
-      "id": "arbeitnow:client-success-manager-100-remote-hanover-101960",
-      "title": "Client Success Manager - 100% Remote (m/w/d)",
-      "org": "Digistore24",
+      "id": "arbeitnow:sales-account-executive-paris-318020",
+      "title": "Sales Account Executive",
+      "org": "Everfield",
       "role": "marketing",
-      "location": "Hanover",
-      "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-101960",
+      "location": "France - Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/everfield/sales-account-executive-paris-318020",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797613252,
+      "postedAt": 1797651616,
       "tags": [
-        "Remote",
-        "Customer Service"
+        "Synergee"
       ],
-      "summary": "Jobbeschreibung EINSTIEGSGEHALT: 40.000–55.000 € BRUTTO-JAHRESGEHALT (ABHÄNGIG VON BERUFSERFAHRUNG UND QUALIFIKATION) Du bist erfahren in der Kundenbetreuung und hast es drauf, langfristige Beziehungen aufzubauen? Du kannst dich in technische Probleme deiner K"
+      "summary": "À propos d’Everfield Everfield acquiert, développe et accompagne la croissance d’éditeurs européens de logiciels métiers et spécialisés, en leur donnant les clés pour franchir un cap. Notre mission : nourrir l’ambition, alimenter la croissance et révéler le po"
     },
     {
-      "id": "arbeitnow:automation-engineer-dusseldorf-460298",
-      "title": "Automation Engineer (m/w/d)",
-      "org": "group24 AG",
+      "id": "arbeitnow:internal-control-and-audit-officer-paris-41458",
+      "title": "Internal Control and Audit Officer",
+      "org": "Pennylane SAS",
       "role": "project",
-      "location": "Düsseldorf",
-      "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/internal-control-and-audit-officer-paris-41458",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797609653,
+      "postedAt": 1797630014,
       "tags": [
-        "Remote",
-        "Software Development"
+        "G&A"
       ],
-      "summary": "DEINE AUFGABEN Du konzipierst, entwickelst und betreibst Workflows , zum Beispiel für Ticket-Routing, User-Onboarding und -Offboarding, Lizenz- und Asset-Verwaltung, Monitoring-Alarme und Kunden-Reportings. Du automatisierst unsere internen Managed-Service-Pro"
+      "summary": "Équipe et Contexte Tu souhaites contribuer au renforcement du dispositif de gestion des risques d'une Fintech en pleine croissance ? Notre plateforme tout-en-un révolutionne l'expérience des cabinets d'expertise comptable et leur collaboration avec leurs clien"
     },
     {
-      "id": "arbeitnow:prozessanalyst-in-berlin-250024",
-      "title": "Prozessanalyst/in (m/w/d)",
-      "org": "argus-Riskmanagement GmbH",
+      "id": "arbeitnow:remote-staff-engineer-423749",
+      "title": "Staff Engineer",
+      "org": "Pennylane SAS",
       "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/prozessanalyst-in-berlin-250024",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/remote-staff-engineer-423749",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797607865,
+      "postedAt": 1797630014,
       "tags": [
-        "Remote",
-        "Business Analyst"
+        "Tech"
       ],
-      "summary": "Minijob | Teilzeit | Vollzeit | Werkstudent Quereinsteiger willkommen – keine Vorerfahrung erforderlich! Sie interessieren sich dafür, wie Unternehmen arbeiten, möchten Abläufe verstehen und verbessern und suchen eine neue berufliche Herausforderung? Dann sind"
-    },
-    {
-      "id": "arbeitnow:berater-in-risiko-und-qualitatsmanagement-berlin-434740",
-      "title": "Berater/in Risiko- und Qualitätsmanagement (m/w/d)",
-      "org": "argus-Riskmanagement GmbH",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/berater-in-risiko-und-qualitatsmanagement-berlin-434740",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797607864,
-      "tags": [
-        "Remote",
-        "Quality Management"
-      ],
-      "summary": "Mitarbeiter (m/w/d) im Risiko- und Qualitätsmanagement Minijob | Teilzeit | Vollzeit | Werkstudent Sie möchten beruflich neu durchstarten und sich in ein spannendes Tätigkeitsfeld einarbeiten? Dann sind Sie bei uns richtig! Wir bieten Ihnen eine umfassende und"
-    },
-    {
-      "id": "arbeitnow:incident-responder-cert-berlin-212818",
-      "title": "Incident Responder (CERT) (m/w/d)",
-      "org": "c.cure - Geschäftsbereich der Megamaris GmbH",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/ccure-geschaftsbereich-der-megamaris-gmbh/incident-responder-cert-berlin-212818",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797607864,
-      "tags": [
-        "Remote",
-        "IT Security"
-      ],
-      "summary": "Du hast bereits Erfahrung im CERT/ DFIR gesammelt und möchtest deine Skills einsetzen, um Unternehmen dabei zu helfen, wieder betriebsfähig zu werden? Dann ist diese Position eine einmalige Möglichkeit für dich! Für unseren Kunden, ein agiles, dynamisch wachse"
-    },
-    {
-      "id": "arbeitnow:werkstudent-user-support-15-bis-20-std-woche-deutschlandweit-im-home-office-berlin-232553",
-      "title": "Werkstudent User Support (m/w/d), 15 bis 20 Std./Woche, deutschlandweit im Home Office",
-      "org": "Hrmony GmbH",
-      "role": "support",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/werkstudent-user-support-15-bis-20-std-woche-deutschlandweit-im-home-office-berlin-232553",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797606060,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "summary": "Dein typischer Arbeitstag bei Hrmony? Könnte so aussehen: Du startest mit einem Blick in Zendesk: Über Nacht hat unsere KI-Agentin LENA einige Chats an dich übergeben, die sie nicht allein lösen konnte. Bei einer Nutzerin hängt ein Beleg in der Prüfung. Du sch"
-    },
-    {
-      "id": "arbeitnow:mobility-co-founder-head-of-product-100-remote-coventry-296938",
-      "title": "Mobility Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Coventry",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-coventry-296938",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797620138,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:mobility-co-founder-cto-100-remote-coventry-85035",
-      "title": "Mobility Co-Founder / CTO (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Coventry",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/mobility-co-founder-cto-100-remote-coventry-85035",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797620138,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:medtech-co-founder-cto-100-remote-nottingham-71705",
-      "title": "MedTech Co-Founder / CTO (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Nottingham",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/medtech-co-founder-cto-100-remote-nottingham-71705",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797620138,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:healthtech-co-founder-head-of-product-100-remote-liverpool-336256",
-      "title": "HealthTech Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Liverpool",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/healthtech-co-founder-head-of-product-100-remote-liverpool-336256",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797620138,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
-      "title": "SQL Developer – AI Prompting & Context Engineering",
-      "org": "Bromcom Computers Plc",
-      "role": "training",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797607913,
-      "tags": [
-        "Software & QA",
-        "Remote"
-      ],
-      "summary": "This is a dual role, split between approximately 60% AI-assisted development and agent orchestration, and 40% SQL Server development supporting large-scale data migration. You’ll work within the development team and report to the Software Manager, combining pr"
+      "summary": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Are our Engineering principles aligned with your vision? T"
     },
     {
       "id": "arbeitnow:space-tech-co-founder-head-of-product-100-remote-toulouse-442012",
@@ -551,20 +660,21 @@
       "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
     },
     {
-      "id": "arbeitnow:ai-infrastructure-co-founder-head-of-product-100-remote-reims-142813",
-      "title": "AI Infrastructure Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Reims",
-      "url": "https://www.arbeitnow.fr/jobs/companies/ewor/ai-infrastructure-co-founder-head-of-product-100-remote-reims-142813",
+      "id": "arbeitnow:remote-product-manager-zurich-152623",
+      "title": "Product Manager",
+      "org": "SkyCell AG",
+      "role": "training",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.ch/jobs/companies/skycell-ag/remote-product-manager-zurich-152623",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797620138,
+      "postedAt": 1797629493,
       "tags": [
-        "EWOR"
+        "Product",
+        "Remote"
       ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
+      "summary": "You'll own Optimize, the module that helps pharma shippers and forwarders improve a lane once it's designed: better routes, packaging, transport modes or partners, weighed against cost, risk, quality and sustainability targets. You'll take it from discovery to"
     },
     {
       "id": "arbeitnow:head-of-product-security-a-zurich-276757",
@@ -635,71 +745,36 @@
       "summary": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und ve"
     },
     {
-      "id": "arbeitnow:head-of-customer-success-loyalty-and-partner-platforms-b2b-zug-235341",
-      "title": "Head of Customer Success - Loyalty and Partner Platforms (B2B)",
-      "org": "qiibee",
-      "role": "marketing",
-      "location": "Zug",
-      "url": "https://www.arbeitnow.ch/jobs/companies/qiibee/head-of-customer-success-loyalty-and-partner-platforms-b2b-zug-235341",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797588094,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "summary": "We're looking for a proactive, detail-oriented, a nd AI-savvy Head of Customer Success to join as our first dedicated Customer Success hire owning the onboarding and lifecycle management of B2B customers within the qiibee ecosystem (partnered with Miles & More"
-    },
-    {
-      "id": "arbeitnow:remote-business-development-manager-data-centre-cloud-infrastructure-netherlands-6784",
-      "title": "Business Development Manager - Data Centre & Cloud Infrastructure",
-      "org": "Huzzle",
-      "role": "marketing",
+      "id": "arbeitnow:staff-cybersecurity-specialist-incident-response-remote-from-netherlands-or-germany-amsterdam-260065",
+      "title": "Staff Cybersecurity Specialist (Incident Response) - remote from Netherlands or Germany (m/f/x)",
+      "org": "Eye Security",
+      "role": "project",
       "location": "Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/huzzle/remote-business-development-manager-data-centre-cloud-infrastructure-netherlands-6784",
+      "url": "https://www.arbeitnow.nl/jobs/companies/eye-security/staff-cybersecurity-specialist-incident-response-remote-from-netherlands-or-germany-amsterdam-260065",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797589214,
+      "postedAt": 1797640816,
       "tags": [
-        "Sales",
-        "Internet",
-        "Remote"
+        "Operations"
       ],
-      "summary": "About Huzzle At Huzzle, we connect exceptional talent with top opportunities at leading companies across the UK, US, Canada, Europe, and Australia. Our clients include fast-growing startups, digital agencies, SaaS companies, and tech-enabled businesses across "
+      "summary": "About this role Reporting directly to Senior Director of Security Operations, you will strengthen our Incident Response and Security Operations capabilities. This is a senior individual contributor role for an experienced incident responder who enjoys solving "
     },
     {
-      "id": "arbeitnow:remote-counsel-senior-compliance-specialist-411952",
-      "title": "Counsel, Senior Compliance Specialist",
-      "org": "gitlab",
+      "id": "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-349743",
+      "title": "Senior Product Designer (Remote in Europe)",
+      "org": "Finom",
       "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-counsel-senior-compliance-specialist-411952",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-349743",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797576931,
+      "postedAt": 1797638890,
       "tags": [
-        "Legal"
+        "Product Design"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:senior-observability-architect-germany-remote-150235",
-      "title": "Senior Observability Architect | Germany | Remote",
-      "org": "grafanalabs",
-      "role": "training",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.nl/jobs/companies/grafanalabs/senior-observability-architect-germany-remote-150235",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797576929,
-      "tags": [
-        "Customer Experience"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
+      "summary": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking "
     },
     {
       "id": "remotive:1680495",
