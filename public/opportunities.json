@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T21:27:42.029Z",
+  "updatedAt": "2026-12-20T05:15:43.882Z",
   "sourceCount": 2,
   "totalFetched": 313,
-  "relevantCount": 53,
+  "relevantCount": 48,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,196 +11,52 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:partner-enablement-manager-remote-emea-germany-491561",
-      "title": "Partner Enablement Manager (Remote EMEA)",
-      "org": "N8N",
-      "role": "training",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/n8n/partner-enablement-manager-remote-emea-germany-491561",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797640821,
-      "tags": [
-        "Operations"
-      ],
-      "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back"
-    },
-    {
-      "id": "arbeitnow:systems-engineer-mbse-munich-479685",
-      "title": "Systems Engineer (MBSE)",
-      "org": "The Exploration Company",
+      "id": "arbeitnow:client-delivery-lead-german-speaking-berlin-88676",
+      "title": "Client Delivery Lead - German Speaking (m/w/d)",
+      "org": "Kraken",
       "role": "project",
-      "location": "Munich, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/systems-engineer-mbse-munich-479685",
+      "location": "Berlin, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/kraken/client-delivery-lead-german-speaking-berlin-88676",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797651615,
+      "postedAt": 1797727217,
       "tags": [
-        "US & Future Programs"
+        "Delivery Tech"
       ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. About the Role Spacecraft are too complex to build from documents alone. On this project, the system model is the single source of truth for requirements, architecture, interfaces and ve"
+      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
     },
     {
-      "id": "arbeitnow:senior-mait-electrical-and-test-engineer-munich-375600",
-      "title": "Senior MAIT Electrical and Test Engineer",
-      "org": "The Exploration Company",
+      "id": "arbeitnow:founding-engineer-england-473940",
+      "title": "Founding Engineer",
+      "org": "True Talent Solutions Partners",
       "role": "project",
-      "location": "Munich, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-mait-electrical-and-test-engineer-munich-375600",
+      "location": "England",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-england-473940",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797651615,
+      "postedAt": 1797738014,
       "tags": [
-        "MAIT"
+        "Client Roles"
       ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are developing, producing, and operating Nyx, a modular and reusable space orbital vehicle that can eventually be refueled in orbit, and which carries cargo - and potentially humans i"
+      "summary": "About the Role Join an early-stage AI team building tools for commercial insurance. As a full-stack engineer working directly with clients, you will deploy AI agents at large insurance brokers and turn real-world workflow needs into improvements to the core pl"
     },
     {
-      "id": "arbeitnow:ait-electrical-harness-technician-munich-132150",
-      "title": "AIT Electrical/Harness Technician",
-      "org": "The Exploration Company",
-      "role": "training",
-      "location": "Munich, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/ait-electrical-harness-technician-munich-132150",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797651615,
-      "tags": [
-        "MAIT"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are developing, producing, and operating Nyx, a modular and reusable space orbital vehicle that can eventually be refueled in orbit, and which carries cargo - and potentially humans i"
-    },
-    {
-      "id": "arbeitnow:mait-electrical-and-test-engineer-munich-50481",
-      "title": "MAIT Electrical and Test Engineer",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Munich, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mait-electrical-and-test-engineer-munich-50481",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797651615,
-      "tags": [
-        "MAIT"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are developing, producing, and operating Nyx, a modular and reusable space orbital vehicle that can eventually be refueled in orbit, and which carries cargo - and potentially humans i"
-    },
-    {
-      "id": "arbeitnow:contract-manager-munich-germany-or-bordeaux-france-215001",
-      "title": "Contract Manager",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Munich, Germany or Bordeaux, France",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/contract-manager-munich-germany-or-bordeaux-france-215001",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797651615,
-      "tags": [
-        "Program"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. About the role The Exploration Company builds complex space systems under contracts with government and institutional customers. Programs of this kind evolve: requirements change, design"
-    },
-    {
-      "id": "arbeitnow:senior-cnc-machinist-dusseldorf-100392",
-      "title": "Senior CNC Machinist",
-      "org": "The Exploration Company",
+      "id": "arbeitnow:head-of-engineering-optimisation-control-london-173356",
+      "title": "Head of Engineering - Optimisation & Control",
+      "org": "Kraken",
       "role": "marketing",
-      "location": "Düsseldorf",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-cnc-machinist-dusseldorf-100392",
+      "location": "London, UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/head-of-engineering-optimisation-control-london-173356",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797651615,
+      "postedAt": 1797727218,
       "tags": [
-        "MAIT"
+        "Tech Development"
       ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. [ Deutsche Version weiter unten] Your Mission At The Exploration Company, we develop, manufacture, and operate Nyx — a modular, reusable orbital spacecraft designed to be refuelled in or"
-    },
-    {
-      "id": "arbeitnow:cad-design-engineer-munich-314704",
-      "title": "CAD Design Engineer",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Munich, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/cad-design-engineer-munich-314704",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797651615,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We want you as a talented CAD designer to help us in our mission by modelling the physical architecture of our spacecraft. You will be successful in this role if you are able to help us:"
-    },
-    {
-      "id": "arbeitnow:cad-design-engineer-thermal-control-system-munich-302333",
-      "title": "CAD Design Engineer -Thermal Control System",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Munich, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/cad-design-engineer-thermal-control-system-munich-302333",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797651615,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are looking for a CAD Design Engineer - Thermal Control System (TCS) who will support the design and integration of the spacecraft TCS, while also actively contributing to spacecraft "
-    },
-    {
-      "id": "arbeitnow:senior-system-engineer-isos-host-munich-394463",
-      "title": "Senior System Engineer (ISOS Host)",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Munich, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-system-engineer-isos-host-munich-394463",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797651615,
-      "tags": [
-        "US & Future Programs"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Here at The Exploration Company, we are building spacecraft for humanity. Our Future Projects unit conceptualises and pre-develops new technologies, products and programmes. As a Senior "
-    },
-    {
-      "id": "arbeitnow:senior-propulsion-performance-engineer-munich-488662",
-      "title": "Senior Propulsion & Performance Engineer (m/f/d)",
-      "org": "TYTAN Technologies GmbH",
-      "role": "marketing",
-      "location": "Munich, Bayern, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-propulsion-performance-engineer-munich-488662",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797651086,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "TYTAN Technologies The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything"
-    },
-    {
-      "id": "arbeitnow:senior-full-stack-engineer-bordeaux-337649",
-      "title": "Senior Full Stack Engineer",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Bordeaux, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/senior-full-stack-engineer-bordeaux-337649",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797651615,
-      "tags": [
-        "Digital Systems"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. About the role Space Vault is The Exploration Company's in-house data management platform: the place where our engineers manage versioned documents, requirements, product breakdown struc"
+      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
     },
     {
       "id": "arbeitnow:lead-supply-chain-zurich-45385",
@@ -235,6 +91,86 @@
       "summary": "About Stream Stream powers real-time Chat , Video , Activity Feeds , and AI Moderation for more than 1 billion end users across 4,000+ apps, from Strava and Bumble to eBay and Patreon. Our platform processes billions of API requests per month and supports appl"
     },
     {
+      "id": "arbeitnow:staff-ai-engineer-grafana-ai-ml-germany-remote-363219",
+      "title": "Staff AI Engineer, Grafana AI/ML | Germany | Remote",
+      "org": "grafanalabs",
+      "role": "marketing",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.com/jobs/companies/grafanalabs/staff-ai-engineer-grafana-ai-ml-germany-remote-363219",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797738947,
+      "tags": [
+        "R&D: Artificial Intelligence (AI)"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
+    },
+    {
+      "id": "arbeitnow:remote-enterprise-account-executive-dach-427046",
+      "title": "Enterprise Account Executive - DACH",
+      "org": "Clickup",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/clickup/remote-enterprise-account-executive-dach-427046",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797738013,
+      "tags": [
+        "Sales"
+      ],
+      "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI "
+    },
+    {
+      "id": "arbeitnow:remote-senior-customer-success-manager-dach-401891",
+      "title": "Senior Customer Success Manager - DACH",
+      "org": "Saviynt",
+      "role": "training",
+      "location": "Remote Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/saviynt/remote-senior-customer-success-manager-dach-401891",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797736055,
+      "tags": [
+        "Customer Success"
+      ],
+      "summary": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce co"
+    },
+    {
+      "id": "arbeitnow:remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+      "org": "ElevenLabs",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797727218,
+      "tags": [
+        "Engineering & Product"
+      ],
+      "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-grow"
+    },
+    {
+      "id": "arbeitnow:remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+      "org": "ElevenLabs",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797727218,
+      "tags": [
+        "Engineering & Product"
+      ],
+      "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-grow"
+    },
+    {
       "id": "arbeitnow:remote-senior-design-engineer-aec-data-centers-273843",
       "title": "Senior Design Engineer, AEC (Data Centers)",
       "org": "Build",
@@ -260,7 +196,7 @@
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797683445,
+      "postedAt": 1797713239,
       "tags": [
         "Remote",
         "Directors",
@@ -384,21 +320,84 @@
       "summary": "&lt;p&gt;Our Channels &amp; Alliances Team’s charter builds and activates a strategic, differentiated and high-impact partner ecosystem for our best-of-breed multi-cloud monitoring product, one partner at a time. As a Senior&lt;strong&gt;&nbsp;&lt;/strong&gt;P"
     },
     {
-      "id": "arbeitnow:remote-pflichtpraktikum-als-grafikdesigner-gn-berlin-380347",
-      "title": "Pflichtpraktikum als Grafikdesigner (gn)",
-      "org": "sofatutor GmbH",
+      "id": "arbeitnow:staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-212666",
+      "title": "Staff AI Engineer, Grafana AI/ML | United Kingdom | Remote",
+      "org": "grafanalabs",
       "role": "marketing",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/sofatutor-gmbh/remote-pflichtpraktikum-als-grafikdesigner-gn-berlin-380347",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/grafanalabs/staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-212666",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797651082,
+      "postedAt": 1797738941,
       "tags": [
-        "Content",
-        "Remote"
+        "R&D: Artificial Intelligence (AI)"
       ],
-      "summary": "📍remote innerhalb Deutschlands | ⏳ 40 h / Woche Start: Anfang März 2027 | ⏳ Dauer: 6 Monate | Vergütung: 600 EUR/Monat sofatutor ist eine digitale Lernplattform, die über eine Million Schülerinnen, deren Eltern und Lehrkräfte beim Lernen und Lehren unterstütz"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
+    },
+    {
+      "id": "arbeitnow:remote-principal-data-engineer-95791",
+      "title": "Principal Data Engineer",
+      "org": "Baringa",
+      "role": "training",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797717327,
+      "tags": [
+        "Technology and Cyber"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;*Keeping recruitment human - &lt;/strong&gt;Baringa’s offices are closed over the festive period and reopen on 4 January, so it may take us a little longer than usual to respond. We value the time you inv"
+    },
+    {
+      "id": "arbeitnow:sales-development-representative-french-speaking-london-492430",
+      "title": "Sales Development Representative (French Speaking)",
+      "org": "Livekit",
+      "role": "marketing",
+      "location": "London (Remote)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-french-speaking-london-492430",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797716420,
+      "tags": [
+        "S&M"
+      ],
+      "summary": "About LiveKit LiveKit is the default infrastructure layer for real-time AI, the platform that gives AI the ability to see, hear, and speak. From powering voice for millions of ChatGPT users to enabling drone teleoperation at Skydio and serving as the backbone "
+    },
+    {
+      "id": "arbeitnow:sales-development-representative-german-speaking-london-99586",
+      "title": "Sales Development Representative (German Speaking)",
+      "org": "Livekit",
+      "role": "marketing",
+      "location": "London (Remote)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-german-speaking-london-99586",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797716420,
+      "tags": [
+        "S&M"
+      ],
+      "summary": "About LiveKit LiveKit is the default infrastructure layer for real-time AI, the platform that gives AI the ability to see, hear, and speak. From powering voice for millions of ChatGPT users to enabling drone teleoperation at Skydio and serving as the backbone "
+    },
+    {
+      "id": "arbeitnow:sales-development-representative-london-121151",
+      "title": "Sales Development Representative",
+      "org": "Livekit",
+      "role": "marketing",
+      "location": "London (Remote)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-london-121151",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797716420,
+      "tags": [
+        "S&M"
+      ],
+      "summary": "About LiveKit LiveKit is the default infrastructure layer for real-time AI, the platform that gives AI the ability to see, hear, and speak. From powering voice for millions of ChatGPT users to enabling drone teleoperation at Skydio and serving as the backbone "
     },
     {
       "id": "arbeitnow:remote-lead-full-stack-engineer-363689",
@@ -621,22 +620,6 @@
       "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an AI Ethics /"
     },
     {
-      "id": "arbeitnow:sales-account-executive-paris-318020",
-      "title": "Sales Account Executive",
-      "org": "Everfield",
-      "role": "marketing",
-      "location": "France - Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/everfield/sales-account-executive-paris-318020",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797651616,
-      "tags": [
-        "Synergee"
-      ],
-      "summary": "À propos d’Everfield Everfield acquiert, développe et accompagne la croissance d’éditeurs européens de logiciels métiers et spécialisés, en leur donnant les clés pour franchir un cap. Notre mission : nourrir l’ambition, alimenter la croissance et révéler le po"
-    },
-    {
       "id": "arbeitnow:remote-product-manager-zurich-152623",
       "title": "Product Manager",
       "org": "SkyCell AG",
@@ -663,46 +646,12 @@
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797617849,
+      "postedAt": 1797725840,
       "tags": [
         "Remote",
         "IT Security"
       ],
       "summary": "KNOW YOUR TALENTS. Your future employer is an internationally active industrial group with several independent business divisions, tens of thousands of employees and production sites on several continents. Its products are complex, long-lived machines and syst"
-    },
-    {
-      "id": "arbeitnow:business-information-security-officer-biso-a-zurich-288115",
-      "title": "Business Information Security Officer (a)",
-      "org": "cyberunity AG",
-      "role": "training",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/business-information-security-officer-biso-a-zurich-288115",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797614245,
-      "tags": [
-        "Remote",
-        "IT Security"
-      ],
-      "summary": "KNOW YOUR TALENTS. Your future employer is an internationally active group with several independent business divisions and a central corporate information security function that is currently being expanded. One of these divisions runs a customer-facing service"
-    },
-    {
-      "id": "arbeitnow:remote-senior-account-executive-commercial-accounts-49623",
-      "title": "Senior Account Executive, Commercial Accounts",
-      "org": "veeamsoftware",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.ch/jobs/companies/veeamsoftware/remote-senior-account-executive-commercial-accounts-49623",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797598518,
-      "tags": [
-        "Field Sales",
-        "Central 1000030"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;div class=\"elementToProof\"&gt; &lt;p&gt;Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe "
     },
     {
       "id": "arbeitnow:enterprise-account-executive-benelux-amsterdam-494564",
@@ -735,38 +684,6 @@
         "Consulting"
       ],
       "summary": "monday.com is the AI work platform powering the most ambitious teams. 250,000+ customers across departments use us to bring people, workflows, and AI agents together on one flexible platform where AI doesn't just assist, it executes. We move fast, build things"
-    },
-    {
-      "id": "arbeitnow:staff-cybersecurity-specialist-incident-response-remote-from-netherlands-or-germany-amsterdam-260065",
-      "title": "Staff Cybersecurity Specialist (Incident Response) - remote from Netherlands or Germany (m/f/x)",
-      "org": "Eye Security",
-      "role": "project",
-      "location": "Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/eye-security/staff-cybersecurity-specialist-incident-response-remote-from-netherlands-or-germany-amsterdam-260065",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797640816,
-      "tags": [
-        "Operations"
-      ],
-      "summary": "About this role Reporting directly to Senior Director of Security Operations, you will strengthen our Incident Response and Security Operations capabilities. This is a senior individual contributor role for an experienced incident responder who enjoys solving "
-    },
-    {
-      "id": "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-349743",
-      "title": "Senior Product Designer (Remote in Europe)",
-      "org": "Finom",
-      "role": "marketing",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-349743",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797638890,
-      "tags": [
-        "Product Design"
-      ],
-      "summary": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking "
     },
     {
       "id": "remotive:1680495",
