@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T05:15:43.882Z",
+  "updatedAt": "2026-12-20T12:34:26.424Z",
   "sourceCount": 2,
-  "totalFetched": 313,
-  "relevantCount": 48,
+  "totalFetched": 314,
+  "relevantCount": 40,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -27,36 +27,36 @@
       "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
     },
     {
-      "id": "arbeitnow:founding-engineer-england-473940",
-      "title": "Founding Engineer",
-      "org": "True Talent Solutions Partners",
+      "id": "arbeitnow:head-of-legal-london-217162",
+      "title": "Head of Legal",
+      "org": "Frontier Health",
       "role": "project",
-      "location": "England",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-england-473940",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/frontier-health/head-of-legal-london-217162",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797738014,
+      "postedAt": 1797759615,
       "tags": [
-        "Client Roles"
+        "General"
       ],
-      "summary": "About the Role Join an early-stage AI team building tools for commercial insurance. As a full-stack engineer working directly with clients, you will deploy AI agents at large insurance brokers and turn real-world workflow needs into improvements to the core pl"
+      "summary": "About Frontier Health Frontier Health is building the system of action for healthcare: end-to-end AI co-workers that perform administrative jobs. Healthcare has an administrative crisis breaking patient care — the WHO predicts a 10 million person workforce sho"
     },
     {
-      "id": "arbeitnow:head-of-engineering-optimisation-control-london-173356",
-      "title": "Head of Engineering - Optimisation & Control",
-      "org": "Kraken",
+      "id": "arbeitnow:senior-campaign-manager-temp-contract-london-64023",
+      "title": "Senior Campaign Manager (Temp Contract)",
+      "org": "Pleo",
       "role": "marketing",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/head-of-engineering-optimisation-control-london-173356",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/pleo/senior-campaign-manager-temp-contract-london-64023",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797727218,
+      "postedAt": 1797748813,
       "tags": [
-        "Tech Development"
+        "Marketing"
       ],
-      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
+      "summary": "About Pleo At Pleo, we believe that finance is the strategic force at the heart of how every business runs. When a finance team leads with its craft, they make better decisions and steer the business with more confidence. In order to do that, the busywork that"
     },
     {
       "id": "arbeitnow:lead-supply-chain-zurich-45385",
@@ -89,6 +89,89 @@
         "Engineering"
       ],
       "summary": "About Stream Stream powers real-time Chat , Video , Activity Feeds , and AI Moderation for more than 1 billion end users across 4,000+ apps, from Strava and Bumble to eBay and Patreon. Our platform processes billions of API requests per month and supports appl"
+    },
+    {
+      "id": "arbeitnow:remote-senior-java-test-automation-engineer-195679",
+      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "org": "ecosio",
+      "role": "training",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797749718,
+      "tags": [
+        "Messaging Development"
+      ],
+      "summary": "&lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solut"
+    },
+    {
+      "id": "arbeitnow:remote-regional-sales-director-39999",
+      "title": "Regional Sales Director",
+      "org": "gitlab",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-regional-sales-director-39999",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797749718,
+      "tags": [
+        "EMEA - Enterprise"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+    },
+    {
+      "id": "arbeitnow:remote-strategic-account-manager-public-sector-karlsruhe-426911",
+      "title": "Strategic Account Manager Public Sector (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-426911",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797748289,
+      "tags": [
+        "Core Cluster Sales",
+        "Remote"
+      ],
+      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
+    },
+    {
+      "id": "arbeitnow:social-media-manager-berlin-201616",
+      "title": "Social Media Manager m/w/d",
+      "org": "Evolution AI",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/evolution-ai/social-media-manager-berlin-201616",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797742832,
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "summary": "Du möchtest etwas Neues lernen und suchst eine berufliche Perspektive, bei der du flexibel im Homeoffice arbeiten kannst? Dann starte jetzt im Bereich Social Media und KI-Management durch – ganz egal, ob du zukünftig in Vollzeit oder Teilzeit arbeiten möchtest"
+    },
+    {
+      "id": "arbeitnow:social-media-manager-remote-quereinsteiger-berlin-296067",
+      "title": "Social Media Manager - Remote - Quereinsteiger",
+      "org": "Evolution AI",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/evolution-ai/social-media-manager-remote-quereinsteiger-berlin-296067",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797742832,
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "summary": "Du möchtest etwas Neues lernen und suchst einen Arbeitsplatz, bei dem du flexibel im Homeoffice arbeiten kannst? Dann starte jetzt im Bereich Social Media und KI-Management durch. Ganz egal, ob in Vollzeit oder Teilzeit. Schritt 1: Die Weiterbildung Wir bereit"
     },
     {
       "id": "arbeitnow:staff-ai-engineer-grafana-ai-ml-germany-remote-363219",
@@ -238,86 +321,84 @@
       "summary": "Unleash AI Innovators, Securely Software is being rewritten in real time. AI agents are starting to write more code than humans do, at a speed no security team has ever had to match, and that single shift is opening up the biggest opportunity our industry has "
     },
     {
-      "id": "arbeitnow:remote-staff-engineer-voyagu-103794",
-      "title": "Staff Engineer | Voyagu",
-      "org": "Hirehire",
-      "role": "project",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/hirehire/remote-staff-engineer-voyagu-103794",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797662428,
-      "tags": [
-        "AI/ML/Tech"
-      ],
-      "summary": "Role: Staff Engineer (Integrations / Supply, air travel) Company: Voyagu Location: Fully remote, Europe preferred. European time zone; about two hours of difference is fine. About eight hours online, and some overlap with US time zones helps because many users"
-    },
-    {
-      "id": "arbeitnow:career-coach-all-genders-berlin-27585",
-      "title": "Career Coach (all genders)",
-      "org": "Stackfuel",
-      "role": "training",
-      "location": "Remote - Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/career-coach-all-genders-berlin-27585",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797662415,
-      "tags": [
-        "Delivery"
-      ],
-      "summary": "Über uns Jedes Team hat KI. Nur wenige haben sie gemeistert. Wir Menschen sind gemacht, uns anzupassen. Aber KI entwickelt sich so rasant, dass die meisten Belegschaften kaum noch Schritt halten. Als Teil von Multiverse ist StackFuel Deutschlands führender Anb"
-    },
-    {
-      "id": "arbeitnow:remote-senior-sap-is-u-abap-application-developer-produktentwicklung-berlin-431032",
-      "title": "Senior SAP IS-U ABAP Application Developer - Produktentwicklung (m/w/d)",
-      "org": "Natuvion GmbH",
+      "id": "arbeitnow:senior-engineer-ii-chromium-emea-distributed-uk-318671",
+      "title": "Senior Engineer II, Chromium",
+      "org": "Menlosecurity",
       "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-is-u-abap-application-developer-produktentwicklung-berlin-431032",
+      "location": "EMEA - Distributed (UK)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/senior-engineer-ii-chromium-emea-distributed-uk-318671",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797661903,
+      "postedAt": 1797759613,
       "tags": [
-        "Product Development",
-        "Remote"
+        "R&D"
       ],
-      "summary": "Als Senior SAP IS-U ABAP Application Developer (m/w/d) gestaltest du die Zukunft unserer Produktfamilie und Transformationsplattform Natuvion DCS (Data Conversion Suite) im Bereich Content, mit Fokus auf die Versorgungswirtschaft. Du bringst dein Wissen über S"
+      "summary": "Menlo Security is the leader in Browser Security for human and agentic workforces. Our mission is to enable humans and agents to connect, communicate, and collaborate securely, without compromise. The Menlo Browser Security Platform protects organizations from"
     },
     {
-      "id": "arbeitnow:remote-senior-sap-fi-co-abap-application-developer-produktentwicklung-berlin-26375",
-      "title": "Senior SAP FI/CO ABAP Application Developer - Produktentwicklung (m/w/d)",
-      "org": "Natuvion GmbH",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-fi-co-abap-application-developer-produktentwicklung-berlin-26375",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797661903,
-      "tags": [
-        "Product Development",
-        "Remote"
-      ],
-      "summary": "Als Senior SAP FI/CO ABAP Application Developer (m/w/d) gestaltest du die Zukunft unserer Produktfamilie und Transformationsplattform Natuvion DCS (Data Conversion Suite) im Bereich Content, mit Fokus auf Finanzwesen und Controlling. Du bringst dein Wissen übe"
-    },
-    {
-      "id": "arbeitnow:remote-senior-partner-manager-channels-central-emea-424136",
-      "title": "Senior Partner Manager - Channels (Central EMEA)",
-      "org": "Datadog",
+      "id": "arbeitnow:remote-senior-java-test-automation-engineer-385146",
+      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "org": "ecosio",
       "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-channels-central-emea-424136",
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-385146",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797652515,
+      "postedAt": 1797749721,
       "tags": [
-        "Channels & Alliances"
+        "Messaging Development"
       ],
-      "summary": "&lt;p&gt;Our Channels &amp; Alliances Team’s charter builds and activates a strategic, differentiated and high-impact partner ecosystem for our best-of-breed multi-cloud monitoring product, one partner at a time. As a Senior&lt;strong&gt;&nbsp;&lt;/strong&gt;P"
+      "summary": "&lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solut"
+    },
+    {
+      "id": "arbeitnow:remote-senior-professional-services-project-manager-emea-465268",
+      "title": "Senior Professional Services Project Manager (EMEA)",
+      "org": "gitlab",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-professional-services-project-manager-emea-465268",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797749720,
+      "tags": [
+        "Consulting Delivery"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+    },
+    {
+      "id": "arbeitnow:remote-regional-director-public-sector-uk-i-187491",
+      "title": "Regional Director - Public Sector, UK/I",
+      "org": "gitlab",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-regional-director-public-sector-uk-i-187491",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797749720,
+      "tags": [
+        "EMEA - Enterprise"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+    },
+    {
+      "id": "arbeitnow:remote-engineering-manager-sscs-supply-chain-296672",
+      "title": "Engineering Manager, SSCS: Supply Chain",
+      "org": "gitlab",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797749720,
+      "tags": [
+        "Sec Engineering"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
     },
     {
       "id": "arbeitnow:staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-212666",
@@ -336,84 +417,36 @@
       "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
     },
     {
-      "id": "arbeitnow:remote-principal-data-engineer-95791",
-      "title": "Principal Data Engineer",
-      "org": "Baringa",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797717327,
-      "tags": [
-        "Technology and Cyber"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;*Keeping recruitment human - &lt;/strong&gt;Baringa’s offices are closed over the festive period and reopen on 4 January, so it may take us a little longer than usual to respond. We value the time you inv"
-    },
-    {
-      "id": "arbeitnow:sales-development-representative-french-speaking-london-492430",
-      "title": "Sales Development Representative (French Speaking)",
-      "org": "Livekit",
+      "id": "arbeitnow:legal-compliance-ops-anywhere-in-france-442753",
+      "title": "Legal & Compliance Ops",
+      "org": "Alan",
       "role": "marketing",
-      "location": "London (Remote)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-french-speaking-london-492430",
+      "location": "Anywhere in France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/legal-compliance-ops-anywhere-in-france-442753",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797716420,
+      "postedAt": 1797748813,
       "tags": [
-        "S&M"
+        "Corporate"
       ],
-      "summary": "About LiveKit LiveKit is the default infrastructure layer for real-time AI, the platform that gives AI the ability to see, hear, and speak. From powering voice for millions of ChatGPT users to enabling drone teleoperation at Skydio and serving as the backbone "
+      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe"
     },
     {
-      "id": "arbeitnow:sales-development-representative-german-speaking-london-99586",
-      "title": "Sales Development Representative (German Speaking)",
-      "org": "Livekit",
-      "role": "marketing",
-      "location": "London (Remote)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-german-speaking-london-99586",
+      "id": "arbeitnow:medecin-generaliste-alan-precision-anywhere-in-france-11078",
+      "title": "Médecin Généraliste - Alan Précision 🩸",
+      "org": "Alan",
+      "role": "project",
+      "location": "Anywhere in France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/medecin-generaliste-alan-precision-anywhere-in-france-11078",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797716420,
+      "postedAt": 1797748813,
       "tags": [
-        "S&M"
+        "Medical Team"
       ],
-      "summary": "About LiveKit LiveKit is the default infrastructure layer for real-time AI, the platform that gives AI the ability to see, hear, and speak. From powering voice for millions of ChatGPT users to enabling drone teleoperation at Skydio and serving as the backbone "
-    },
-    {
-      "id": "arbeitnow:sales-development-representative-london-121151",
-      "title": "Sales Development Representative",
-      "org": "Livekit",
-      "role": "marketing",
-      "location": "London (Remote)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/livekit/sales-development-representative-london-121151",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797716420,
-      "tags": [
-        "S&M"
-      ],
-      "summary": "About LiveKit LiveKit is the default infrastructure layer for real-time AI, the platform that gives AI the ability to see, hear, and speak. From powering voice for millions of ChatGPT users to enabling drone teleoperation at Skydio and serving as the backbone "
-    },
-    {
-      "id": "arbeitnow:remote-lead-full-stack-engineer-363689",
-      "title": "Lead Full Stack Engineer",
-      "org": "Akersystems",
-      "role": "training",
-      "location": "Remote/Home Based",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-full-stack-engineer-363689",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797706524,
-      "tags": [
-        "Delivery"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations.&nbsp; We build and operate gro"
+      "summary": "🐻 Qui est Alan ? En France, des millions de personnes renoncent aux soins faute de temps, d'accès ou de moyens. Alan est né pour changer ça — en combinant assurance santé et clinique virtuelle dans une seule application pour devenir un vrai partenaire santé ."
     },
     {
       "id": "arbeitnow:liveuse-tiktok-shop-bijoux-freelance-teletravail-paris-89633",
@@ -425,199 +458,12 @@
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797710440,
+      "postedAt": 1797756436,
       "tags": [
         "Remote",
         "Social Media Manager"
       ],
       "summary": "Les Bijoux de Paloma Paloma, c'est une marque de bijoux en plaqué or 18 carats, argent 925 et acier inoxydable : bagues, colliers, bracelets, dont notre best-seller, la bague anti-stress. On lance nos lives de vente sur TikTok Shop France et on cherche la voix"
-    },
-    {
-      "id": "arbeitnow:remote-nlp-generative-ai-engineer-english-and-french-france-150455",
-      "title": "NLP / Generative AI Engineer (English and French)",
-      "org": "Intetics 2",
-      "role": "support",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-nlp-generative-ai-engineer-english-and-french-france-150455",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797679208,
-      "tags": [
-        "Information Technology and Services",
-        "Remote"
-      ],
-      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an NLP / Gener"
-    },
-    {
-      "id": "arbeitnow:remote-mlops-engineer-english-and-french-france-212715",
-      "title": "MLOps Engineer (English and French)",
-      "org": "Intetics 2",
-      "role": "support",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-mlops-engineer-english-and-french-france-212715",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797679208,
-      "tags": [
-        "Information Technology and Services",
-        "Remote"
-      ],
-      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an MLOps Engin"
-    },
-    {
-      "id": "arbeitnow:remote-ml-engineer-ai-architect-english-and-french-france-265061",
-      "title": "ML Engineer / AI Architect (English and French)",
-      "org": "Intetics 2",
-      "role": "training",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-ml-engineer-ai-architect-english-and-french-france-265061",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797679208,
-      "tags": [
-        "Information Technology and Services",
-        "Remote"
-      ],
-      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an ML Engineer"
-    },
-    {
-      "id": "arbeitnow:remote-frontend-developer-data-visualisation-english-and-french-france-95032",
-      "title": "Frontend Developer (Data Visualisation) (English and French)",
-      "org": "Intetics 2",
-      "role": "support",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797679208,
-      "tags": [
-        "Information Technology and Services",
-        "Remote"
-      ],
-      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Frontend Dev"
-    },
-    {
-      "id": "arbeitnow:remote-data-scientist-ai-ml-english-and-french-france-491861",
-      "title": "Data Scientist (AI/ML) (English and French)",
-      "org": "Intetics 2",
-      "role": "support",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-ai-ml-english-and-french-france-491861",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797679208,
-      "tags": [
-        "Information Technology and Services",
-        "Remote"
-      ],
-      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Scienti"
-    },
-    {
-      "id": "arbeitnow:remote-data-scientist-france-324287",
-      "title": "Data Scientist",
-      "org": "Intetics 2",
-      "role": "support",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-france-324287",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797679208,
-      "tags": [
-        "Information Technology and Services",
-        "Remote"
-      ],
-      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Scienti"
-    },
-    {
-      "id": "arbeitnow:remote-data-engineer-english-and-french-france-193717",
-      "title": "Data Engineer (English and French)",
-      "org": "Intetics 2",
-      "role": "support",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-english-and-french-france-193717",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797679208,
-      "tags": [
-        "Information Technology and Services",
-        "Remote"
-      ],
-      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Enginee"
-    },
-    {
-      "id": "arbeitnow:remote-data-architect-english-and-french-france-496125",
-      "title": "Data Architect (English and French)",
-      "org": "Intetics 2",
-      "role": "support",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-english-and-french-france-496125",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797679208,
-      "tags": [
-        "Information Technology and Services",
-        "Remote"
-      ],
-      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Data Archite"
-    },
-    {
-      "id": "arbeitnow:remote-bi-architect-analytics-solution-architect-france-324006",
-      "title": "BI Architect / Analytics Solution Architect",
-      "org": "Intetics 2",
-      "role": "support",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-bi-architect-analytics-solution-architect-france-324006",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797679208,
-      "tags": [
-        "Information Technology and Services",
-        "Remote"
-      ],
-      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a BI Architect"
-    },
-    {
-      "id": "arbeitnow:remote-analytics-engineer-bi-developer-english-and-french-france-39376",
-      "title": "Analytics Engineer / BI Developer (English and French)",
-      "org": "Intetics 2",
-      "role": "support",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-analytics-engineer-bi-developer-english-and-french-france-39376",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797679208,
-      "tags": [
-        "Information Technology and Services",
-        "Remote"
-      ],
-      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an Analytics E"
-    },
-    {
-      "id": "arbeitnow:remote-ai-ethics-responsible-ai-expert-english-and-french-france-363340",
-      "title": "AI Ethics / Responsible AI Expert (English and French)",
-      "org": "Intetics 2",
-      "role": "support",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-ai-ethics-responsible-ai-expert-english-and-french-france-363340",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797679208,
-      "tags": [
-        "Information Technology and Services",
-        "Remote"
-      ],
-      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an AI Ethics /"
     },
     {
       "id": "arbeitnow:remote-product-manager-zurich-152623",
@@ -842,6 +688,33 @@
         "UI/UX"
       ],
       "summary": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our "
+    },
+    {
+      "id": "remotive:2091138",
+      "title": "Senior React Full-stack Developer",
+      "org": "Lemon.io",
+      "role": "project",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "source": "Remotive",
+      "remote": false,
+      "visaSponsorshipMentioned": false,
+      "postedAt": "2026-12-18T17:17:18",
+      "tags": [
+        ".Net",
+        "android",
+        "AWS",
+        "C++",
+        "fullstack",
+        "golang",
+        "ios",
+        "java",
+        "magento",
+        "node.js",
+        "php",
+        "python"
+      ],
+      "summary": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitiv"
     }
   ]
 }
