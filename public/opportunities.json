@@ -1,63 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:52:09.331Z",
+  "updatedAt": "2026-12-21T15:43:31.695Z",
   "sourceCount": 2,
-  "totalFetched": 314,
-  "relevantCount": 37,
+  "totalFetched": 313,
+  "relevantCount": 18,
   "sources": [
     "Arbeitnow",
     "Remotive"
   ],
   "sourceErrors": [],
   "jobs": [
-    {
-      "id": "arbeitnow:enterprise-account-executive-major-accounts-dach-remote-europe-germany-137684",
-      "title": "Enterprise Account Executive, Major Accounts (DACH - Remote Europe)",
-      "org": "N8N",
-      "role": "project",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/n8n/enterprise-account-executive-major-accounts-dach-remote-europe-germany-137684",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797792021,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back"
-    },
-    {
-      "id": "arbeitnow:mid-market-account-executive-dach-germany-112318",
-      "title": "Mid-Market Account Executive DACH",
-      "org": "N8N",
-      "role": "marketing",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/n8n/mid-market-account-executive-dach-germany-112318",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797792021,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back"
-    },
-    {
-      "id": "arbeitnow:data-engineer-m-f-magdeburg-saxony-anhalt-384250",
-      "title": "Data Engineer (m/f/*)",
-      "org": "Ultratendency",
-      "role": "marketing",
-      "location": "Magdeburg, Saxony-Anhalt",
-      "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/data-engineer-m-f-magdeburg-saxony-anhalt-384250",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797771320,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "&lt;p&gt;&lt;span data-contrast=\"auto\"&gt;Ultra Tendency is a global Data &amp; AI consultancy with teams across Europe, Asia, and the Americas. As we continue to expand our presence across Europe, we are looking for a (&lt;/span&gt;&lt;strong&gt;&lt;span data"
-    },
     {
       "id": "arbeitnow:mid-market-account-executive-north-united-kingdom-25651",
       "title": "Mid-Market Account Executive North",
@@ -91,54 +43,6 @@
       "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back"
     },
     {
-      "id": "arbeitnow:director-of-sales-emea-legal-london-35738",
-      "title": "Director of Sales (EMEA Legal)",
-      "org": "Imanage",
-      "role": "training",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/imanage/director-of-sales-emea-legal-london-35738",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797782151,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h4&gt;&lt;span data-contrast=\"auto\"&gt;About iManage&lt;/span&gt;&lt;span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"335551550\":0,\"335551620\":0,\"335559738\":240,\"335559739\":240}\"&gt;&nbsp;&lt;/span&gt;&lt;/h4&gt; "
-    },
-    {
-      "id": "arbeitnow:account-executive-mid-market-german-speaker-248102",
-      "title": "Account Executive - Mid Market (German Speaker)",
-      "org": "Coreview",
-      "role": "marketing",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/coreview/account-executive-mid-market-german-speaker-248102",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797771323,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=\"auto\"&gt;About&nbsp;CoreView &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=\"auto\"&gt; &lt;/span&gt;&nbsp;&lt;br&gt;&lt;/p&gt; &lt;p&gt;&lt;span data-contrast=\"none\"&gt;CoreVie"
-    },
-    {
-      "id": "arbeitnow:lead-supply-chain-zurich-45385",
-      "title": "Lead Supply Chain",
-      "org": "Flink",
-      "role": "project",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/flink/lead-supply-chain-zurich-45385",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797640813,
-      "tags": [
-        "Design & Production"
-      ],
-      "summary": "Flink Robotics builds superhuman robots to make logistics zero-touch. Logistics is about to undergo a fundamental transition, from an industry dominated by human labor to zero-touch logistics, and our robots make that transition a reality. Their physical reaso"
-    },
-    {
       "id": "arbeitnow:staff-backend-engineer-real-time-video-amsterdam-293717",
       "title": "Staff Backend Engineer – Real-Time Video",
       "org": "Stream",
@@ -155,337 +59,123 @@
       "summary": "About Stream Stream powers real-time Chat , Video , Activity Feeds , and AI Moderation for more than 1 billion end users across 4,000+ apps, from Strava and Bumble to eBay and Patreon. Our platform processes billions of API requests per month and supports appl"
     },
     {
-      "id": "arbeitnow:remote-sales-director-enterprise-sales-account-executive-dach-358606",
-      "title": "Sales Director / Enterprise Sales Account Executive - DACH",
-      "org": "Zimperium",
-      "role": "marketing",
-      "location": "Germany (Remote)",
-      "url": "https://www.arbeitnow.com/jobs/companies/zimperium/remote-sales-director-enterprise-sales-account-executive-dach-358606",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797823626,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "Zimperium® is an industry leader in enterprise mobile security, being the first and only company to provide a complete mobile threat defense system. Cybercriminals are taking a mobile-first attack strategy, making mobile devices and applications primary target"
-    },
-    {
-      "id": "arbeitnow:remote-enterprise-account-executive-fr-bnl-se-berlin-326402",
-      "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
-      "org": "Makersite GmbH",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-326402",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797813103,
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "summary": "Account Executive (m/f/x) (French Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: France / Benelux / Southern Europe Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. A"
-    },
-    {
-      "id": "arbeitnow:remote-enterprise-account-executive-uki-nordics-berlin-487260",
-      "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
-      "org": "Makersite GmbH",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-487260",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797813103,
-      "tags": [
-        "Sales",
-        "Remote"
-      ],
-      "summary": "Account Executive (m/f/x) (English Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: UKI/Nordics Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform "
-    },
-    {
-      "id": "arbeitnow:engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
-      "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
-      "org": "notara GmbH",
+      "id": "arbeitnow:berater-consultant-managementsysteme-ims-einfuhrung-iso-berlin-486500",
+      "title": "Berater / Consultant (m/w/d) Managementsysteme & IMS-Einführung (ISO)",
+      "org": "QMH Consulting GmbH",
       "role": "project",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+      "url": "https://www.arbeitnow.com/jobs/companies/qmh-consulting-gmbh/berater-consultant-managementsysteme-ims-einfuhrung-iso-berlin-486500",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797823040,
+      "postedAt": 1797854465,
       "tags": [
         "Remote",
-        "Software Development"
+        "Quality Management"
       ],
-      "summary": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgänge"
+      "summary": "Bei QMH Consulting sind Beratungen lebendig, praxisnah und partnerschaftlich. Wir unterstützen Unternehmen aus Automotive, MedTech, Maschinenbau und regulierten Branchen beim Aufbau, der Optimierung und Integration von Managementsystemen. Zur Verstärkung unser"
     },
     {
-      "id": "arbeitnow:junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
-      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
-      "org": "notara GmbH",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797823040,
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "summary": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgänge"
-    },
-    {
-      "id": "arbeitnow:remote-senior-product-builder-hub-20717",
-      "title": "Senior Product Builder - Hub",
-      "org": "Camunda",
+      "id": "arbeitnow:projektmanagerin-messe-eventpromotion-revo-gmbh-unit-revo-vibe-cologne-64022",
+      "title": "ProjektmanagerIn Messe & Eventpromotion REVO GmbH · Unit REVO/VIBE ·",
+      "org": "REVO GmbH",
       "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-product-builder-hub-20717",
+      "location": "Cologne",
+      "url": "https://www.arbeitnow.com/jobs/companies/revo-gmbh/projektmanagerin-messe-eventpromotion-revo-gmbh-unit-revo-vibe-cologne-64022",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797802812,
-      "tags": [
-        "Products"
-      ],
-      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterpr"
-    },
-    {
-      "id": "arbeitnow:ai-engineer-berlin-87342",
-      "title": "AI Engineer (m/w/d)",
-      "org": "Presales Unleashed GmbH",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-87342",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797802228,
+      "postedAt": 1797854465,
       "tags": [
         "Remote",
-        "Data Scientist"
+        "Marketing and Communication"
       ],
-      "summary": "Remote in Deutschland · 3 bis 5 Tage pro Woche · Start: so bald wie möglich Montagmorgen. Eine Solution Engineerin bei einem großen Softwarehaus öffnet unsere Plattform und sieht auf einen Blick, wo sie steht, welche Session sie buchen sollte und welches KI-Ro"
+      "summary": "Du kennst Messehallen nicht nur als BesucherIn und weißt, was auf einem Festivalgelände kurz vor der Eröffnung los sein kann? Auch wenn sich kurzfristig der Aufbauplan ändert, behältst du den Überblick? Bei REVO/VIBE verantwortest du Markenauftritte vom ersten"
     },
     {
-      "id": "arbeitnow:security-engineer-eu-remote-germany-137267",
-      "title": "Security Engineer (EU Remote)",
-      "org": "Gurobioptimization",
+      "id": "arbeitnow:founders-associate-pflichtpraktikum-all-genders-berlin-205972",
+      "title": "Founders Associate Pflichtpraktikum (all genders)",
+      "org": "Code Gaia",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/code-gaia/founders-associate-pflichtpraktikum-all-genders-berlin-205972",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797849038,
+      "tags": [
+        "Remote",
+        "Business Operations"
+      ],
+      "summary": "JOIN US Das Nachhaltigkeitsteam bei Code Gaia ist dafür verantwortlich, dass die Arbeit, die wir leisten, genau den Bedürfnissen unserer Partner und Nutzer entspricht. Das Team besteht aus erfahrenen und aufstrebenden Nachhaltigkeitsexpert:innen, die alle den "
+    },
+    {
+      "id": "arbeitnow:hr-generalist-berlin-187977",
+      "title": "HR Generalist",
+      "org": "Nextcloud",
       "role": "training",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/gurobioptimization/security-engineer-eu-remote-germany-137267",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797800866,
-      "tags": [
-        "R&D"
-      ],
-      "summary": "At Gurobi Optimization, we're on a mission! A mission that focuses on mathematical optimization. We empower our customers to expand their use of mathematical optimization technology in order to make smarter decisions and solve some of the world's toughest and "
-    },
-    {
-      "id": "arbeitnow:werkstudent-linkedin-copywriting-outreach-10-bis-20-std-woche-100-remote-start-asap-bamberg-145614",
-      "title": "Werkstudent LinkedIn Copywriting & Outreach (10 bis 20 Std./Woche | 100 % remote | Start ASAP)",
-      "org": "Anna-Maria Witzgall",
-      "role": "marketing",
-      "location": "Bamberg",
-      "url": "https://www.arbeitnow.com/jobs/companies/anna-maria-witzgall/werkstudent-linkedin-copywriting-outreach-10-bis-20-std-woche-100-remote-start-asap-bamberg-145614",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797789647,
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "summary": "Über Lean LinkedIn und diese Rolle Wir unterstützen Geschäftsführer aus dem Mittelstand bei der Kundengewinnung auf LinkedIn, von der Strategie bis zur operativen Umsetzung: Content, Community Management und Outreach. Um das Kunden-Fulfillment weiter auszubaue"
-    },
-    {
-      "id": "arbeitnow:operations-lead-business-operations-customer-relations-berlin-253703",
-      "title": "Operations Lead (m/w/d), Business Operations & Customer Relations",
-      "org": "ProviPanda GmbH",
-      "role": "marketing",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/operations-lead-business-operations-customer-relations-berlin-253703",
+      "url": "https://www.arbeitnow.com/jobs/companies/nextcloud/hr-generalist-berlin-187977",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797777063,
+      "postedAt": 1797849038,
       "tags": [
         "Remote",
-        "Directors",
-        "Chief Executives"
+        "Personnel Specialist"
       ],
-      "summary": "Hamburg (vor Ort) oder remote mit 1× pro Monat Pflichtpräsenz in Hamburg · Vollzeit · unbefristet · 58.000–70.000 €/Jahr Über ProviPanda ProviPanda ist die größte Sales-Job-Plattform im DACH-Raum. Wir sind ein Team aus 17 Leuten und wachsen sehr schnell. Wir h"
+      "summary": "At Nextcloud we help our users achieve a safe home for all their data. Secure, under your control and developed in an open, transparent and trustworthy way. Our Team of >190 is distributed in 30 countries worldwide. We work remotely and our work culture is sha"
     },
     {
-      "id": "arbeitnow:content-marketing-manager-content-creator-linkedin-video-100-remote-karlsruhe-486691",
-      "title": "Content Marketing Manager / Content Creator (m/w/d) – LinkedIn & Video – 100 % Remote",
-      "org": "neoBIM GmbH",
-      "role": "marketing",
-      "location": "Karlsruhe",
-      "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/content-marketing-manager-content-creator-linkedin-video-100-remote-karlsruhe-486691",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797771656,
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "summary": "Über neoBIM neoBIM entwickelt KI-Software für die Bau- und Immobilienbranche. Unser Konfigurator macht aus einem Grundstück Gebäudevarianten mit Wirtschaftlichkeitsrechnung. Unser zweites Produkt liest Gemeinderatsprotokolle und findet Bauvorhaben, bevor sie a"
-    },
-    {
-      "id": "arbeitnow:remote-staff-security-engineer-agentic-16398",
-      "title": "Staff Security Engineer, Agentic",
-      "org": "Duck Duck Go",
-      "role": "project",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-agentic-16398",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797770412,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use o"
-    },
-    {
-      "id": "arbeitnow:remote-staff-security-engineer-appsec-5477",
-      "title": "Staff Security Engineer, AppSec",
-      "org": "Duck Duck Go",
-      "role": "project",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-appsec-5477",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797770412,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 300+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, annual revenue now exceeds $100m USD and millions use our browser on Mac"
-    },
-    {
-      "id": "arbeitnow:senior-product-manager-berlin-127444",
-      "title": "Senior Product Manager",
-      "org": "Cosuno",
-      "role": "marketing",
-      "location": "Berlin/Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-product-manager-berlin-127444",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797770411,
-      "tags": [
-        "Tech"
-      ],
-      "summary": "Turn new revenue opportunities into products construction companies pay for. Your mission Cosuno is the marketplace where construction companies run their tenders: general contractors invite subcontractors to bid, and subcontractors find and win new projects. "
-    },
-    {
-      "id": "arbeitnow:sales-manager-ma-remote-berlin-167055",
-      "title": "Sales Manager M&A (m/w/d), remote",
-      "org": "Levaris Capital",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/levaris-capital/sales-manager-ma-remote-berlin-167055",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797766268,
-      "tags": [
-        "Remote",
-        "Mergers & Acquisitions"
-      ],
-      "summary": "Übersicht 70.000 € Fixgehalt pro Jahr · 100 % Homeoffice in Deutschland · Vollzeit · Start Januar 2027 Levaris begleitet Inhaber mittelständischer Unternehmen beim Verkauf. Als Sales Manager verantwortest du den Vertrieb von der ersten Anfrage bis zum Erstgesp"
-    },
-    {
-      "id": "arbeitnow:praktikum-sales-ma-berlin-436688",
-      "title": "Praktikum Sales M&A (m/w/d)",
-      "org": "Levaris Capital",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/levaris-capital/praktikum-sales-ma-berlin-436688",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797766268,
-      "tags": [
-        "Remote",
-        "Mergers & Acquisitions"
-      ],
-      "summary": "Übersicht 2.800 € pro Monat · Vollzeit · Dauer flexibel, ab 1 Monat · 100 % Homeoffice in Deutschland · Start ab Januar 2027 Levaris begleitet Inhaber mittelständischer Unternehmen beim Verkauf. Im Praktikum lernst du den Vertrieb im M&A von Grund auf kennen: "
-    },
-    {
-      "id": "arbeitnow:werkstudent-sales-ma-remote-berlin-292797",
-      "title": "Werkstudent Sales M&A (m/w/d), remote",
-      "org": "Levaris Capital",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/levaris-capital/werkstudent-sales-ma-remote-berlin-292797",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797766268,
-      "tags": [
-        "Remote",
-        "Mergers & Acquisitions"
-      ],
-      "summary": "Übersicht 25 € pro Stunde · 20 Std./Woche · 100 % Homeoffice in Deutschland · Start Januar 2027 Levaris begleitet Inhaber mittelständischer Unternehmen beim Verkauf. Als Werkstudent im Sales führst du Gespräche mit Unternehmern, unterstützt beim Gewinnen von M"
-    },
-    {
-      "id": "arbeitnow:remote-product-manager-zurich-152623",
-      "title": "Product Manager",
-      "org": "SkyCell AG",
+      "id": "arbeitnow:senior-it-systems-engineer-linux-berlin-226179",
+      "title": "Senior IT Systems Engineer (Linux)",
+      "org": "noris network AG",
       "role": "training",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.ch/jobs/companies/skycell-ag/remote-product-manager-zurich-152623",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-it-systems-engineer-linux-berlin-226179",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797629493,
+      "postedAt": 1797847237,
       "tags": [
-        "Product",
-        "Remote"
+        "Remote",
+        "System and Network Administration"
       ],
-      "summary": "You'll own Optimize, the module that helps pharma shippers and forwarders improve a lane once it's designed: better routes, packaging, transport modes or partners, weighed against cost, risk, quality and sustainability targets. You'll take it from discovery to"
+      "summary": "Über noris network AG Die noris network AG steht für innovative, sichere und zukunftsfähige IT-Lösungen. Mit über 600 engagierten Mitarbeitenden entwickeln wir leistungsstarke Services in den Bereichen Cloud, Datacenter, Network & Security sowie Managed Applic"
     },
     {
-      "id": "arbeitnow:enterprise-account-executive-benelux-amsterdam-494564",
-      "title": "Enterprise Account Executive - BeNeLux",
-      "org": "Monday.com",
-      "role": "marketing",
-      "location": "Amsterdam (Remote)",
-      "url": "https://www.arbeitnow.nl/jobs/companies/mondaycom/enterprise-account-executive-benelux-amsterdam-494564",
+      "id": "arbeitnow:verkaufsberaterin-im-aussendienst-krantechnik-materialumschlag-berlin-280508",
+      "title": "Verkaufsberater:in im Aussendienst – Krantechnik & Materialumschlag",
+      "org": "e-selection AG",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/e-selection-ag/verkaufsberaterin-im-aussendienst-krantechnik-materialumschlag-berlin-280508",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797673213,
+      "postedAt": 1797845523,
       "tags": [
-        "Consulting"
+        "Remote",
+        "Sales Engineer"
       ],
-      "summary": "monday.com is the AI work platform powering the most ambitious teams. 250,000+ customers across departments use us to bring people, workflows, and AI agents together on one flexible platform where AI doesn't just assist, it executes. We move fast, build things"
+      "summary": "Bewegen Sie Grosses Unsere Auftraggeberin ist ein innovatives und etabliertes Unternehmen im Bereich hochwertiger Baumaschinen, das für seine aussergewöhnlichen, leistungsstarken Lösungen im Einsatz auf anspruchsvollen Baustellen bekannt ist. Mit einem starken"
     },
     {
-      "id": "arbeitnow:partner-growth-manager-north-europe-amsterdam-331384",
-      "title": "Partner Growth Manager - North Europe",
-      "org": "Monday.com",
-      "role": "marketing",
-      "location": "Amsterdam (Remote)",
-      "url": "https://www.arbeitnow.nl/jobs/companies/mondaycom/partner-growth-manager-north-europe-amsterdam-331384",
+      "id": "arbeitnow:working-student-finance-operations-remote-in-dach-berlin-351603",
+      "title": "Working Student - Finance & Operations (m/w/d, remote in DACH)",
+      "org": "Weflow",
+      "role": "hr",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797673213,
+      "postedAt": 1797845521,
       "tags": [
-        "Consulting"
+        "Remote",
+        "Controlling"
       ],
-      "summary": "monday.com is the AI work platform powering the most ambitious teams. 250,000+ customers across departments use us to bring people, workflows, and AI agents together on one flexible platform where AI doesn't just assist, it executes. We move fast, build things"
+      "summary": "Remote in Germany · Working student · 15-20 hours/week · Start: as soon as possible About Weflow Weflow builds a Revenue AI Platform that automates Salesforce data capture and provides full visibility into deal, pipeline, and forecast health. Over 320+ fast-gr"
     },
     {
       "id": "remotive:1680495",
