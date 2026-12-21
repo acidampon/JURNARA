@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:44:20.054Z",
+  "updatedAt": "2026-12-21T05:52:09.331Z",
   "sourceCount": 2,
   "totalFetched": 314,
-  "relevantCount": 42,
+  "relevantCount": 37,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -153,6 +153,139 @@
         "Engineering"
       ],
       "summary": "About Stream Stream powers real-time Chat , Video , Activity Feeds , and AI Moderation for more than 1 billion end users across 4,000+ apps, from Strava and Bumble to eBay and Patreon. Our platform processes billions of API requests per month and supports appl"
+    },
+    {
+      "id": "arbeitnow:remote-sales-director-enterprise-sales-account-executive-dach-358606",
+      "title": "Sales Director / Enterprise Sales Account Executive - DACH",
+      "org": "Zimperium",
+      "role": "marketing",
+      "location": "Germany (Remote)",
+      "url": "https://www.arbeitnow.com/jobs/companies/zimperium/remote-sales-director-enterprise-sales-account-executive-dach-358606",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797823626,
+      "tags": [
+        "Sales"
+      ],
+      "summary": "Zimperium® is an industry leader in enterprise mobile security, being the first and only company to provide a complete mobile threat defense system. Cybercriminals are taking a mobile-first attack strategy, making mobile devices and applications primary target"
+    },
+    {
+      "id": "arbeitnow:remote-enterprise-account-executive-fr-bnl-se-berlin-326402",
+      "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
+      "org": "Makersite GmbH",
+      "role": "marketing",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-326402",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797813103,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "summary": "Account Executive (m/f/x) (French Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: France / Benelux / Southern Europe Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. A"
+    },
+    {
+      "id": "arbeitnow:remote-enterprise-account-executive-uki-nordics-berlin-487260",
+      "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
+      "org": "Makersite GmbH",
+      "role": "marketing",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-487260",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797813103,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "summary": "Account Executive (m/f/x) (English Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: UKI/Nordics Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform "
+    },
+    {
+      "id": "arbeitnow:engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+      "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "org": "notara GmbH",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797823040,
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "summary": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgänge"
+    },
+    {
+      "id": "arbeitnow:junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "org": "notara GmbH",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797823040,
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "summary": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgänge"
+    },
+    {
+      "id": "arbeitnow:remote-senior-product-builder-hub-20717",
+      "title": "Senior Product Builder - Hub",
+      "org": "Camunda",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-product-builder-hub-20717",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797802812,
+      "tags": [
+        "Products"
+      ],
+      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterpr"
+    },
+    {
+      "id": "arbeitnow:ai-engineer-berlin-87342",
+      "title": "AI Engineer (m/w/d)",
+      "org": "Presales Unleashed GmbH",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-87342",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797802228,
+      "tags": [
+        "Remote",
+        "Data Scientist"
+      ],
+      "summary": "Remote in Deutschland · 3 bis 5 Tage pro Woche · Start: so bald wie möglich Montagmorgen. Eine Solution Engineerin bei einem großen Softwarehaus öffnet unsere Plattform und sieht auf einen Blick, wo sie steht, welche Session sie buchen sollte und welches KI-Ro"
+    },
+    {
+      "id": "arbeitnow:security-engineer-eu-remote-germany-137267",
+      "title": "Security Engineer (EU Remote)",
+      "org": "Gurobioptimization",
+      "role": "training",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/gurobioptimization/security-engineer-eu-remote-germany-137267",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797800866,
+      "tags": [
+        "R&D"
+      ],
+      "summary": "At Gurobi Optimization, we're on a mission! A mission that focuses on mathematical optimization. We empower our customers to expand their use of mathematical optimization technology in order to make smarter decisions and solve some of the world's toughest and "
     },
     {
       "id": "arbeitnow:werkstudent-linkedin-copywriting-outreach-10-bis-20-std-woche-100-remote-start-asap-bamberg-145614",
@@ -306,202 +439,6 @@
       "summary": "Übersicht 25 € pro Stunde · 20 Std./Woche · 100 % Homeoffice in Deutschland · Start Januar 2027 Levaris begleitet Inhaber mittelständischer Unternehmen beim Verkauf. Als Werkstudent im Sales führst du Gespräche mit Unternehmern, unterstützt beim Gewinnen von M"
     },
     {
-      "id": "arbeitnow:remote-senior-java-test-automation-engineer-195679",
-      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
-      "org": "ecosio",
-      "role": "training",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797749718,
-      "tags": [
-        "Messaging Development"
-      ],
-      "summary": "&lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solut"
-    },
-    {
-      "id": "arbeitnow:remote-regional-sales-director-39999",
-      "title": "Regional Sales Director",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-regional-sales-director-39999",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797749718,
-      "tags": [
-        "EMEA - Enterprise"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-strategic-account-manager-public-sector-karlsruhe-426911",
-      "title": "Strategic Account Manager Public Sector (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-426911",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797748289,
-      "tags": [
-        "Core Cluster Sales",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:social-media-manager-berlin-201616",
-      "title": "Social Media Manager m/w/d",
-      "org": "Evolution AI",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/evolution-ai/social-media-manager-berlin-201616",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797742832,
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "summary": "Du möchtest etwas Neues lernen und suchst eine berufliche Perspektive, bei der du flexibel im Homeoffice arbeiten kannst? Dann starte jetzt im Bereich Social Media und KI-Management durch – ganz egal, ob du zukünftig in Vollzeit oder Teilzeit arbeiten möchtest"
-    },
-    {
-      "id": "arbeitnow:social-media-manager-remote-quereinsteiger-berlin-296067",
-      "title": "Social Media Manager - Remote - Quereinsteiger",
-      "org": "Evolution AI",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/evolution-ai/social-media-manager-remote-quereinsteiger-berlin-296067",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797742832,
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "summary": "Du möchtest etwas Neues lernen und suchst einen Arbeitsplatz, bei dem du flexibel im Homeoffice arbeiten kannst? Dann starte jetzt im Bereich Social Media und KI-Management durch. Ganz egal, ob in Vollzeit oder Teilzeit. Schritt 1: Die Weiterbildung Wir bereit"
-    },
-    {
-      "id": "arbeitnow:staff-ai-engineer-grafana-ai-ml-germany-remote-363219",
-      "title": "Staff AI Engineer, Grafana AI/ML | Germany | Remote",
-      "org": "grafanalabs",
-      "role": "marketing",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.com/jobs/companies/grafanalabs/staff-ai-engineer-grafana-ai-ml-germany-remote-363219",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797738947,
-      "tags": [
-        "R&D: Artificial Intelligence (AI)"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
-    },
-    {
-      "id": "arbeitnow:remote-enterprise-account-executive-dach-427046",
-      "title": "Enterprise Account Executive - DACH",
-      "org": "Clickup",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/clickup/remote-enterprise-account-executive-dach-427046",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797738013,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI "
-    },
-    {
-      "id": "arbeitnow:remote-senior-customer-success-manager-dach-401891",
-      "title": "Senior Customer Success Manager - DACH",
-      "org": "Saviynt",
-      "role": "training",
-      "location": "Remote Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/saviynt/remote-senior-customer-success-manager-dach-401891",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797736055,
-      "tags": [
-        "Customer Success"
-      ],
-      "summary": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce co"
-    },
-    {
-      "id": "arbeitnow:product-domain-specialist-secteur-agricole-paris-389209",
-      "title": "Product Domain Specialist - secteur agricole",
-      "org": "Pennylane SAS",
-      "role": "project",
-      "location": "All France (remote)",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/product-domain-specialist-secteur-agricole-paris-389209",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797781213,
-      "tags": [
-        "Product"
-      ],
-      "summary": "1. Expert métier Accompagner les équipes produit (principalement les équipes en charge des développements liés au secteur agricole) dans la conception et la validation des fonctionnalités comptables (workshop, revue de prototypes…), ; Aider les product manager"
-    },
-    {
-      "id": "arbeitnow:legal-compliance-ops-anywhere-in-france-442753",
-      "title": "Legal & Compliance Ops",
-      "org": "Alan",
-      "role": "marketing",
-      "location": "Anywhere in France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alan/legal-compliance-ops-anywhere-in-france-442753",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797748813,
-      "tags": [
-        "Corporate"
-      ],
-      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe"
-    },
-    {
-      "id": "arbeitnow:medecin-generaliste-alan-precision-anywhere-in-france-11078",
-      "title": "Médecin Généraliste - Alan Précision 🩸",
-      "org": "Alan",
-      "role": "project",
-      "location": "Anywhere in France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alan/medecin-generaliste-alan-precision-anywhere-in-france-11078",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797748813,
-      "tags": [
-        "Medical Team"
-      ],
-      "summary": "🐻 Qui est Alan ? En France, des millions de personnes renoncent aux soins faute de temps, d'accès ou de moyens. Alan est né pour changer ça — en combinant assurance santé et clinique virtuelle dans une seule application pour devenir un vrai partenaire santé ."
-    },
-    {
-      "id": "arbeitnow:liveuse-tiktok-shop-bijoux-freelance-teletravail-paris-89633",
-      "title": "Liveuse TikTok Shop – Bijoux (freelance, télétravail)",
-      "org": "Les Bijoux de Paloma",
-      "role": "marketing",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/les-bijoux-de-paloma/liveuse-tiktok-shop-bijoux-freelance-teletravail-paris-89633",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797756436,
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "summary": "Les Bijoux de Paloma Paloma, c'est une marque de bijoux en plaqué or 18 carats, argent 925 et acier inoxydable : bagues, colliers, bracelets, dont notre best-seller, la bague anti-stress. On lance nos lives de vente sur TikTok Shop France et on cherche la voix"
-    },
-    {
       "id": "arbeitnow:remote-product-manager-zurich-152623",
       "title": "Product Manager",
       "org": "SkyCell AG",
@@ -517,23 +454,6 @@
         "Remote"
       ],
       "summary": "You'll own Optimize, the module that helps pharma shippers and forwarders improve a lane once it's designed: better routes, packaging, transport modes or partners, weighed against cost, risk, quality and sustainability targets. You'll take it from discovery to"
-    },
-    {
-      "id": "arbeitnow:head-of-product-security-a-zurich-276757",
-      "title": "Head of Industrial Product Security (a)",
-      "org": "cyberunity AG",
-      "role": "training",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797787039,
-      "tags": [
-        "Remote",
-        "IT Security"
-      ],
-      "summary": "KNOW YOUR TALENTS. Your future employer is an internationally active industrial group with several independent business divisions, tens of thousands of employees and production sites on several continents. Its products are complex, long-lived machines and syst"
     },
     {
       "id": "arbeitnow:enterprise-account-executive-benelux-amsterdam-494564",
