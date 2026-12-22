@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T00:46:20.683Z",
+  "updatedAt": "2026-12-22T14:18:15.307Z",
   "sourceCount": 2,
   "totalFetched": 313,
-  "relevantCount": 31,
+  "relevantCount": 34,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -27,323 +27,307 @@
       "summary": "80-100% | as soon as possible | Germany or Switzerland About Exeon Exeon Analytics is a Swiss security analytics software vendor delivering holistic visibility, reliable detection, and actionable response across networks, identities, and applications. By combi"
     },
     {
-      "id": "arbeitnow:founding-deployment-strategist-london-256357",
-      "title": "Founding Deployment Strategist",
-      "org": "True Talent Solutions Partners",
+      "id": "arbeitnow:unsolicited-application-germany-21259",
+      "title": "Unsolicited Application",
+      "org": "Project Q",
       "role": "project",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-deployment-strategist-london-256357",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/project-q/unsolicited-application-germany-21259",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797889218,
+      "postedAt": 1797943213,
       "tags": [
-        "Client Roles"
+        "Project Q"
       ],
-      "summary": "About the Role Join an early-stage AI company building workflow automation for the commercial insurance sector. As the first dedicated deployment hire, you will bring the product into broker firms, make it work for their teams, and shape the deployment playboo"
+      "summary": "About Project Q Project Q is a European defence tech company with offices in Munich and Berlin. We connect existing sensors, effectors and command systems – regardless of manufacturer – so that armed forces, security agencies and critical infrastructure operat"
     },
     {
-      "id": "arbeitnow:remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-309265",
-      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
-      "org": "Kevin Kehr",
+      "id": "arbeitnow:staff-senior-software-engineer-hydris-integrations-berlin-29595",
+      "title": "Staff/Senior Software Engineer – Hydris Integrations (d/f/m)",
+      "org": "Project Q",
       "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-309265",
+      "location": "Berlin-Tegel",
+      "url": "https://www.arbeitnow.com/jobs/companies/project-q/staff-senior-software-engineer-hydris-integrations-berlin-29595",
       "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797888690,
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797943213,
       "tags": [
-        "Remote"
+        "Engineering"
       ],
-      "summary": "Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching und einem klaren Weg i"
+      "summary": "About Project Q Project Q is a European defence tech company with offices in Munich and Berlin. We connect existing sensors, effectors and command systems – regardless of manufacturer – so that armed forces, security agencies and critical infrastructure operat"
     },
     {
-      "id": "arbeitnow:remote-team-lead-talent-acquisition-berlin-143262",
-      "title": "Team Lead Talent Acquisition (m/f/d)",
-      "org": "Recare Deutschland GmbH",
+      "id": "arbeitnow:senior-databricks-consulting-engineer-m-f-magdeburg-saxony-anhalt-145664",
+      "title": "Senior Databricks Consulting Engineer (m/f/*)",
+      "org": "Ultratendency",
       "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-team-lead-talent-acquisition-berlin-143262",
+      "location": "Magdeburg, Saxony-Anhalt",
+      "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/senior-databricks-consulting-engineer-m-f-magdeburg-saxony-anhalt-145664",
       "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797888684,
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797933317,
       "tags": [
-        "People & Culture",
-        "Remote"
+        "Engineering"
       ],
-      "summary": "Recare is one of Germany's leading HealthTech companies, and we're building Europe's leading AI platform for hospitals. Our clinical AI products take documentation, coding and administrative work off clinicians, so the time saved goes back to patients. They co"
+      "summary": "&lt;h3&gt;&lt;strong&gt;About Ultra Tendency&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;Ultra Tendency is a leading data and AI consultancy helping organizations accelerate digital transformation through modern data platforms, advanced analytics, and AI-driven solutio"
     },
     {
-      "id": "arbeitnow:remote-lead-architekt-platform-engineer-frankfurt-am-main-59805",
-      "title": "Lead Architekt & Platform Engineer (m/w/d)",
-      "org": "ANGEHEUERT GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-lead-architekt-platform-engineer-frankfurt-am-main-59805",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797888684,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Lead Architekt & Platform Engineer Du suchst eine Architekturrolle, bei der du nicht in einem jahrzehntelang gewachsenen IT Umfeld nur bestehende Strukturen optimierst? Als Lead Architekt & Platform Engineer erhältst du die Möglichkeit, zentrale Teile einer mo"
-    },
-    {
-      "id": "arbeitnow:remote-product-marketing-manager-ai-native-57143",
-      "title": "Product Marketing Manager | AI-native (d/f/m)",
-      "org": "Luminovo GmbH",
+      "id": "arbeitnow:databricks-resident-solutions-architect-m-f-magdeburg-saxony-anhalt-387648",
+      "title": "Databricks Resident Solutions Architect (m/f/*)",
+      "org": "Ultratendency",
       "role": "marketing",
-      "location": "🇪🇺 Europe (remote)",
-      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-product-marketing-manager-ai-native-57143",
+      "location": "Magdeburg, Saxony-Anhalt",
+      "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/databricks-resident-solutions-architect-m-f-magdeburg-saxony-anhalt-387648",
       "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797878420,
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797933317,
       "tags": [
-        "Revenue"
+        "Engineering"
       ],
-      "summary": "About the role From autonomous vehicles to medical devices, we believe the electronics industry is at the heart of global innovation, and we're here to remove the bottlenecks that slow it down. Luminovo helps innovators to bring new electronic products to life"
+      "summary": "&lt;h3&gt;&lt;strong&gt;About Ultra Tendency&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;Ultra Tendency is a leading data and AI consultancy helping organizations accelerate digital transformation through modern data platforms, advanced analytics, and AI-driven solutio"
     },
     {
-      "id": "arbeitnow:remote-customer-success-manager-pcb-238513",
-      "title": "Customer Success Manager - PCB (d/f/m)",
-      "org": "Luminovo GmbH",
+      "id": "arbeitnow:senior-infrastructure-software-engineer-london-202118",
+      "title": "Senior Infrastructure Software Engineer",
+      "org": "Lightningai",
       "role": "training",
-      "location": "🇪🇺 Germany (remote)",
-      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-customer-success-manager-pcb-238513",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lightningai/senior-infrastructure-software-engineer-london-202118",
       "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797878420,
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797944133,
       "tags": [
-        "Revenue"
+        "Infrastructure"
       ],
-      "summary": "From autonomous vehicles to medical devices, we believe the electronics industry is at the heart of global innovation, and we’re here to remove the bottlenecks that slow it down. Luminovo helps innovators to bring new electronic products to life: faster, cheap"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;Who &lt;strong&gt;We Are&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Lightning AI is the company behind PyTorch Lightning. Founded in 2019, we build an end-to-end platform for developing, training, and deploying AI systems—des"
     },
     {
-      "id": "arbeitnow:remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-488905",
-      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-488905",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797877909,
-      "tags": [
-        "Customer Cluster Healthcare",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:remote-senior-it-recruiter-karlsruhe-388829",
-      "title": "Senior IT Recruiter (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-388829",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797877909,
-      "tags": [
-        "Core Cluster Recruiting",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:personaler-fur-die-eisenbahn-gesucht-berlin-271278",
-      "title": "Personaler (m/w/d) für die Eisenbahn gesucht!",
-      "org": "Auraport UG",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/auraport-ug/personaler-fur-die-eisenbahn-gesucht-berlin-271278",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797877857,
-      "tags": [
-        "Remote",
-        "Recruitment and Selection"
-      ],
-      "summary": "Recruiter (m/w/d) im Nebenjob Bundesweit | 100 % Homeoffice | Flexible Arbeitszeiten 550 € garantiert + X € pro Vermittlung. Dein Netzwerk zahlt sich aus! Du bist bestens vernetzt und kennst Kollegen, die offen für eine berufliche Veränderung sind? Dann werde "
-    },
-    {
-      "id": "arbeitnow:marketing-kommunikations-managerin-berlin-142472",
-      "title": "Marketing- & Kommunikations-Manager:in (d/w/m)",
-      "org": "Project Bay Workation Hotel UG (haftungsbeschränkt)",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/project-bay-workation-hotel-ug-haftungsbeschrankt/marketing-kommunikations-managerin-berlin-142472",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797868886,
-      "tags": [
-        "Remote",
-        "Online Marketing"
-      ],
-      "summary": "Project Bay ist der erste CoWorking-Living Space mit direktem Meerzugang und neuer Hotspot für Innovation im Norden. Die Themen „Digitalisierung, Künstliche Intelligenz und neue Mobilitätslösungen“ werden hierbei mit regionaler Community, Work-Life-Balance und"
-    },
-    {
-      "id": "arbeitnow:remote-senior-python-backend-engineer-berlin-57472",
-      "title": "Senior Python Backend Engineer (m/f/x)",
-      "org": "Makersite GmbH",
-      "role": "hr",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-57472",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797867109,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "summary": "Job Title: (Senior) Python Engineer (m/f/x) Location: EU (Remote) Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empo"
-    },
-    {
-      "id": "arbeitnow:remote-mitarbeiter-vertrieb-landwirtschaftliche-software-fur-mehrere-regionen-in-deutschland-munchen-165319",
-      "title": "Mitarbeiter Vertrieb (m/w/d) landwirtschaftliche Software für mehrere Regionen in Deutschland",
-      "org": "Wimex-Gruppe",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/wimex-gruppe/remote-mitarbeiter-vertrieb-landwirtschaftliche-software-fur-mehrere-regionen-in-deutschland-munchen-165319",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797867108,
-      "tags": [
-        "geo-konzept GmbH",
-        "Remote"
-      ],
-      "summary": "Die geo-konzept GmbH (ein Partnerunternehmen der Wimex Group) steht bereits seit 1992 für zuverlässige und robuste Sensorik, GPS- und GIS-Technologien für die Agrar- und Forstwirtschaft sowie die Steinindustrie. Das Unternehmen zählt zu den Marktführern im Ber"
-    },
-    {
-      "id": "arbeitnow:technical-account-manager-cloud-solutions-remote-f-h-berlin-486146",
-      "title": "Technical Account Manager - Cloud Solutions - Remote - F/H",
-      "org": "Scalingo",
-      "role": "support",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/scalingo/technical-account-manager-cloud-solutions-remote-f-h-berlin-486146",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797865264,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "summary": "🌍 À propos de Scalingo Scalingo est une startup technologique en forte croissance. Notre plateforme cloud européenne, robuste et souveraine, libère les équipes techniques des contraintes d'infrastructure, pour leur permettre de se concentrer sur ce qui compte"
-    },
-    {
-      "id": "arbeitnow:technical-support-engineer-cloud-solution-remote-f-h-berlin-267736",
-      "title": "Technical Support Engineer - Cloud Solution - Remote - F/H",
-      "org": "Scalingo",
-      "role": "support",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/scalingo/technical-support-engineer-cloud-solution-remote-f-h-berlin-267736",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797865264,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "summary": "🌍 À propos de Scalingo Scalingo est une startup technologique en forte croissance. Notre plateforme cloud européenne, robuste et souveraine, libère les équipes techniques des contraintes d'infrastructure, pour leur permettre de se concentrer sur ce qui compte"
-    },
-    {
-      "id": "arbeitnow:senior-crm-manager-berlin-330313",
-      "title": "Senior CRM Manager (m/w/d)",
-      "org": "A-LEVEL",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/a-level/senior-crm-manager-berlin-330313",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797863464,
-      "tags": [
-        "Remote",
-        "CRM",
-        "Direct Marketing"
-      ],
-      "summary": "Du baust als erste CRM-Person das Retention-Ressort einer Supplement-Marke mit über 200.000 Kund:innen auf — von null, mit eigenem Budget und Tool-Stack. Über 200.000 Menschen haben bei Wehle Sports, eine Marke der Supplement Hub Gruppe, schon bestellt. Die Ma"
-    },
-    {
-      "id": "arbeitnow:working-student-robot-remote-operator-munich-347964",
-      "title": "Working Student (f/m/x) Robot Remote Operator",
-      "org": "Magazino GmbH",
+      "id": "arbeitnow:senior-account-executive-remote-germany-104752",
+      "title": "Senior Account Executive | Remote",
+      "org": "360Dialog Gmbh",
       "role": "training",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/working-student-robot-remote-operator-munich-347964",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/360dialog-gmbh/senior-account-executive-remote-germany-104752",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797863464,
+      "postedAt": 1797942018,
       "tags": [
-        "Remote",
-        "Automation Engineering"
+        "Information Technology and Services",
+        "Messaging Platform",
+        "Remote"
       ],
-      "summary": "Your tasks You monitor and troubleshoot robotic systems remotely, resolving issues as they arise. You communicate effectively, both internally and with clients, ensuring smooth operations. You identify patterns in errors and performance, helping improve our ro"
+      "summary": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap tabl"
     },
     {
-      "id": "arbeitnow:werkstudent-robot-remote-operator-munich-256509",
-      "title": "Werkstudent (w/m/x) Robot Remote Operator",
-      "org": "Magazino GmbH",
-      "role": "project",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/werkstudent-robot-remote-operator-munich-256509",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797863463,
-      "tags": [
-        "Remote",
-        "Automation Engineering"
-      ],
-      "summary": "Deine Aufgaben Du überwachst unsere Roboter Flotte und löst auftretende Fehler. Du kommunizierst Probleme und Lösungen an unsere Kunden und Kollegen um die Flottenperformance zu sichern. Du erkennst Problemmuster und Leistungsengpässe, sodass wir unsere Flotte"
-    },
-    {
-      "id": "arbeitnow:werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729",
-      "title": "Werkstudent:in Data Engineering / Medizininformatik (m/w/d) – 100 % remote",
-      "org": "Firemetrics GmbH",
-      "role": "project",
+      "id": "arbeitnow:senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
+      "title": "Senior Data Engineer - Modern Data Platform & AI (all genders) | Berlin, hybrid or remote",
+      "org": "Aroundhome",
+      "role": "training",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/firemetrics-gmbh/werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729",
+      "url": "https://www.arbeitnow.com/jobs/companies/aroundhome/senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797863463,
+      "postedAt": 1797939088,
       "tags": [
         "Remote",
         "Data Processing",
         "Data Engineer"
       ],
-      "summary": "Datenverarbeitung und Medizininformatik Die Firemetrics GmbH entwickelt Softwarelösungen im medizinischen Bereich. Unser Clinical Data Repository speichert Gesundheitsdaten FHIR-nativ und relational. So können Kliniken und Forschende ihre Daten in Echtzeit mit"
+      "summary": "Responsibilities With a mission to empower 15.6 million house owners across Germany and the broader DACH region, we at Aroundhome are building a platform where every strategic decision is powered by data. We're a team of around 250 people, and to accelerate ou"
     },
     {
-      "id": "arbeitnow:senior-fullstack-engineer-uk-242548",
-      "title": "Senior FullStack Engineer",
-      "org": "Gorgias",
-      "role": "marketing",
-      "location": "United Kingdom | Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gorgias/senior-fullstack-engineer-uk-242548",
+      "id": "arbeitnow:trainer-im-customer-service-100-home-office-berlin-57223",
+      "title": "Trainer (m/w/d) im Customer Service 100% Home-Office",
+      "org": "hey contact heroes GmbH",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/trainer-im-customer-service-100-home-office-berlin-57223",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797878423,
+      "postedAt": 1797939087,
       "tags": [
-        "Engineering"
+        "Remote",
+        "Training",
+        "Development"
       ],
-      "summary": "We believe conversations will become the #1 way to shop. At Gorgias, we’re building the platform that makes this real: a unified AI agent that sells, supports, and re-engages customers across the entire journey. Conversational Commerce is the future of ecommer"
+      "summary": "Bei den hey contact heroes begleiten mehr als 550 Heldinnen und Helden aus 17 Ländern unsere Auftraggeber und deren Kundinnen und Kunden mit Leidenschaft, Empathie und exzellentem Service. Jetzt suchen wir Dich als Trainer im Customer Service , um unsere Teams"
+    },
+    {
+      "id": "arbeitnow:kundenberaterin-energie-remote-100-im-home-office-hamburg-370735",
+      "title": "Kundenberater:in Energie - Remote 100% im Home-Office",
+      "org": "hey contact heroes GmbH",
+      "role": "support",
+      "location": "Hamburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/kundenberaterin-energie-remote-100-im-home-office-hamburg-370735",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797939087,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Kennst du schon die hey contact heroes? Noch nicht? Dann wird’s Zeit! Steig‘ ein bei der Nummer eins der “work at home”-Dienstleister am Markt und werde auch du ein Hero! Wir haben uns auf die Fahne geschrieben, sowohl all unsere Heroes als auch unsere Auftrag"
+    },
+    {
+      "id": "arbeitnow:ux-ui-designer-e-commerce-cro-berlin-95675",
+      "title": "UX/UI Designer (m/w/d) – E-Commerce & CRO",
+      "org": "Sectionheroes",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-95675",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797933697,
+      "tags": [
+        "Remote",
+        "Media",
+        "Screen and Web Design"
+      ],
+      "summary": "100 % Remote | Vollzeit | Festanstellung | ab sofort Stell dir vor, dein Design verschwindet nicht im Backlog, sondern ist eine Woche später live im Shop einer Brand, die du aus Instagram kennst. Und der A/B-Test zeigt: 30.000 € mehr Umsatz im Monat. Genau sol"
+    },
+    {
+      "id": "arbeitnow:mediengestalter-webdesign-e-commerce-berlin-297646",
+      "title": "Mediengestalter (m/w/d) – Webdesign & E-Commerce",
+      "org": "Sectionheroes",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/mediengestalter-webdesign-e-commerce-berlin-297646",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797933697,
+      "tags": [
+        "Remote",
+        "Media",
+        "Screen and Web Design"
+      ],
+      "summary": "100 % Remote | Vollzeit | Festanstellung | ab sofort Stell dir vor, du gestaltest statt des nächsten Flyers die Produktseite einer Brand, die du aus Instagram kennst, und ein paar Wochen später zeigt dein A/B-Test: 30.000 € mehr Umsatz im Monat. Genau solche E"
+    },
+    {
+      "id": "arbeitnow:e-commerce-manager-schwerpunkt-design-cro-berlin-310083",
+      "title": "E-Commerce Manager (m/w/d) – Schwerpunkt Design & CRO",
+      "org": "Sectionheroes",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/e-commerce-manager-schwerpunkt-design-cro-berlin-310083",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797933697,
+      "tags": [
+        "Remote",
+        "Online Marketing"
+      ],
+      "summary": "100 % Remote | Vollzeit | Festanstellung | ab sofort Stell dir vor, du gestaltest die Produktseite einer Brand, die du aus Instagram kennst, und ein paar Wochen später zeigt dein A/B-Test: 30.000 € mehr Umsatz im Monat. Genau solche Ergebnisse liefern wir, und"
+    },
+    {
+      "id": "arbeitnow:remote-strategy-growth-leader-global-ai-sales-443078",
+      "title": "Strategy & Growth Leader, Global AI Sales",
+      "org": "purestorage",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-strategy-growth-leader-global-ai-sales-443078",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797922519,
+      "tags": [
+        "Sales"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans th"
+    },
+    {
+      "id": "arbeitnow:remote-account-executive-national-security-uk-367283",
+      "title": "Account Executive, National Security (UK)",
+      "org": "purestorage",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-account-executive-national-security-uk-367283",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797922519,
+      "tags": [
+        "Sales"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans th"
+    },
+    {
+      "id": "arbeitnow:senior-solutions-engineer-france-remote-294518",
+      "title": "Senior Solutions Engineer | France | Remote",
+      "org": "grafanalabs",
+      "role": "marketing",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.fr/jobs/companies/grafanalabs/senior-solutions-engineer-france-remote-294518",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797911721,
+      "tags": [
+        "Solutions Engineering (EMEA)"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Bui"
+    },
+    {
+      "id": "arbeitnow:remote-1270-devsecops-engineer-english-and-french-france-189347",
+      "title": "1270 | DevSecOps Engineer (English and French)",
+      "org": "Intetics 2",
+      "role": "support",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-1270-devsecops-engineer-english-and-french-france-189347",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797906008,
+      "tags": [
+        "Information Technology and Services",
+        "Remote"
+      ],
+      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a DevSecOps En"
+    },
+    {
+      "id": "arbeitnow:remote-job-home-office-job-als-social-media-und-online-promotor-in-zurich-423521",
+      "title": "Remote Job / Home Office Job als Social Media und Online Promotor/in",
+      "org": "HomeOfficeClub.ch",
+      "role": "marketing",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/homeofficeclubch/remote-job-home-office-job-als-social-media-und-online-promotor-in-zurich-423521",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797942652,
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "summary": "Wir bieten für die Promotion der Angebote von Home Office Club Schweiz, die Möglichkeit als Promo / Admin / Social Media Quereinsteiger-/in mitzuarbeiten. Aufgaben Remote Job / Home Office Job / von zu Hause arbeiten möglich • Sie teilen die Website vom Home O"
+    },
+    {
+      "id": "arbeitnow:senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
+      "title": "Senior Datenbank-Spezialist / Business Data Engineer & Analyst (22194 / 80–100%)",
+      "org": "IQ Plus AG",
+      "role": "hr",
+      "location": "Winterthur",
+      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797931871,
+      "tags": [
+        "Remote",
+        "Database Administration"
+      ],
+      "summary": "Für unseren Kunden suchen wir einen Senior Datenbank-Spezialisten / Business Data Engineer & Analyst für die Datenaufbereitung und Datenpflege auf der zentralen Verkaufsplattform des Schweizer öffentlichen Verkehrs. Der Schwerpunkt liegt auf der Netzdatenpfleg"
     },
     {
       "id": "arbeitnow:senior-scrum-master-iam-bizdevops-22193-60-winterthur-49024",
@@ -396,6 +380,75 @@
         "Data Scientist"
       ],
       "summary": "Für unseren Kunden suchen wir einen erfahrenen Senior Applikations-Entwickler / Business Data Analyst & DevOps für die zentrale Verkaufsplattform des Schweizer öffentlichen Verkehrs. In dieser Funktion sind Sie für die Datenaufbereitung und Datenpflege sowie d"
+    },
+    {
+      "id": "arbeitnow:remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
+      "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
+      "org": "Itility B.V.",
+      "role": "project",
+      "location": "Werken op afstand",
+      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797943901,
+      "tags": [
+        "Software",
+        "Remote"
+      ],
+      "summary": "Bij Itility werken we aan complexe digitale transformaties binnen onder andere semicon, energy, manufacturing, defensie en retail. In deze omgevingen zijn applicaties, integraties, data en platformen nauw met elkaar verbonden en heeft softwarekwaliteit directe"
+    },
+    {
+      "id": "arbeitnow:remote-commercial-account-executive-benelux-47182",
+      "title": "Commercial Account Executive, Benelux",
+      "org": "gitlab",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-commercial-account-executive-benelux-47182",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797911724,
+      "tags": [
+        "EMEA - Commercial"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+    },
+    {
+      "id": "arbeitnow:senior-community-marketing-manager-with-tech-background-remote-netherlands-262055",
+      "title": "Senior Community Marketing Manager (with Tech Background) | Remote",
+      "org": "360Dialog Gmbh",
+      "role": "training",
+      "location": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/360dialog-gmbh/senior-community-marketing-manager-with-tech-background-remote-netherlands-262055",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797902416,
+      "tags": [
+        "Information Technology and Services",
+        "Messaging Platform",
+        "Remote"
+      ],
+      "summary": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap tabl"
+    },
+    {
+      "id": "arbeitnow:senior-account-executive-remote-netherlands-421714",
+      "title": "Senior Account Executive | Remote",
+      "org": "360Dialog Gmbh",
+      "role": "training",
+      "location": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/360dialog-gmbh/senior-account-executive-remote-netherlands-421714",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797902416,
+      "tags": [
+        "Information Technology and Services",
+        "Messaging Platform",
+        "Remote"
+      ],
+      "summary": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap tabl"
     },
     {
       "id": "remotive:1680495",
