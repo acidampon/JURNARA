@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:43:31.695Z",
+  "updatedAt": "2026-12-22T00:46:20.683Z",
   "sourceCount": 2,
   "totalFetched": 313,
-  "relevantCount": 18,
+  "relevantCount": 31,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,171 +11,391 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:mid-market-account-executive-north-united-kingdom-25651",
-      "title": "Mid-Market Account Executive North",
-      "org": "n8n",
-      "role": "marketing",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/n8n/mid-market-account-executive-north-united-kingdom-25651",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797792017,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back"
-    },
-    {
-      "id": "arbeitnow:enterprise-account-executive-major-accounts-uk-i-united-kingdom-388119",
-      "title": "Enterprise Account Executive, Major Accounts (UK & I)",
-      "org": "n8n",
-      "role": "project",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/n8n/enterprise-account-executive-major-accounts-uk-i-united-kingdom-388119",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797792017,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back"
-    },
-    {
-      "id": "arbeitnow:staff-backend-engineer-real-time-video-amsterdam-293717",
-      "title": "Staff Backend Engineer – Real-Time Video",
-      "org": "Stream",
+      "id": "arbeitnow:remote-customer-success-team-lead-398707",
+      "title": "Customer Success Team Lead",
+      "org": "Exeon Analytics",
       "role": "training",
-      "location": "Amsterdam office",
-      "url": "https://www.arbeitnow.nl/jobs/companies/stream/staff-backend-engineer-real-time-video-amsterdam-293717",
+      "location": "remote, Zürich, Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/exeon-analytics/remote-customer-success-team-lead-398707",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1797888685,
+      "tags": [
+        "Technical Success"
+      ],
+      "summary": "80-100% | as soon as possible | Germany or Switzerland About Exeon Exeon Analytics is a Swiss security analytics software vendor delivering holistic visibility, reliable detection, and actionable response across networks, identities, and applications. By combi"
+    },
+    {
+      "id": "arbeitnow:founding-deployment-strategist-london-256357",
+      "title": "Founding Deployment Strategist",
+      "org": "True Talent Solutions Partners",
+      "role": "project",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-deployment-strategist-london-256357",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1797684019,
+      "postedAt": 1797889218,
+      "tags": [
+        "Client Roles"
+      ],
+      "summary": "About the Role Join an early-stage AI company building workflow automation for the commercial insurance sector. As the first dedicated deployment hire, you will bring the product into broker firms, make it work for their teams, and shape the deployment playboo"
+    },
+    {
+      "id": "arbeitnow:remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-309265",
+      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
+      "org": "Kevin Kehr",
+      "role": "training",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-309265",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797888690,
+      "tags": [
+        "Remote"
+      ],
+      "summary": "Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching und einem klaren Weg i"
+    },
+    {
+      "id": "arbeitnow:remote-team-lead-talent-acquisition-berlin-143262",
+      "title": "Team Lead Talent Acquisition (m/f/d)",
+      "org": "Recare Deutschland GmbH",
+      "role": "marketing",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-team-lead-talent-acquisition-berlin-143262",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797888684,
+      "tags": [
+        "People & Culture",
+        "Remote"
+      ],
+      "summary": "Recare is one of Germany's leading HealthTech companies, and we're building Europe's leading AI platform for hospitals. Our clinical AI products take documentation, coding and administrative work off clinicians, so the time saved goes back to patients. They co"
+    },
+    {
+      "id": "arbeitnow:remote-lead-architekt-platform-engineer-frankfurt-am-main-59805",
+      "title": "Lead Architekt & Platform Engineer (m/w/d)",
+      "org": "ANGEHEUERT GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-lead-architekt-platform-engineer-frankfurt-am-main-59805",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797888684,
+      "tags": [
+        "Remote"
+      ],
+      "summary": "Lead Architekt & Platform Engineer Du suchst eine Architekturrolle, bei der du nicht in einem jahrzehntelang gewachsenen IT Umfeld nur bestehende Strukturen optimierst? Als Lead Architekt & Platform Engineer erhältst du die Möglichkeit, zentrale Teile einer mo"
+    },
+    {
+      "id": "arbeitnow:remote-product-marketing-manager-ai-native-57143",
+      "title": "Product Marketing Manager | AI-native (d/f/m)",
+      "org": "Luminovo GmbH",
+      "role": "marketing",
+      "location": "🇪🇺 Europe (remote)",
+      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-product-marketing-manager-ai-native-57143",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797878420,
+      "tags": [
+        "Revenue"
+      ],
+      "summary": "About the role From autonomous vehicles to medical devices, we believe the electronics industry is at the heart of global innovation, and we're here to remove the bottlenecks that slow it down. Luminovo helps innovators to bring new electronic products to life"
+    },
+    {
+      "id": "arbeitnow:remote-customer-success-manager-pcb-238513",
+      "title": "Customer Success Manager - PCB (d/f/m)",
+      "org": "Luminovo GmbH",
+      "role": "training",
+      "location": "🇪🇺 Germany (remote)",
+      "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-customer-success-manager-pcb-238513",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797878420,
+      "tags": [
+        "Revenue"
+      ],
+      "summary": "From autonomous vehicles to medical devices, we believe the electronics industry is at the heart of global innovation, and we’re here to remove the bottlenecks that slow it down. Luminovo helps innovators to bring new electronic products to life: faster, cheap"
+    },
+    {
+      "id": "arbeitnow:remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-488905",
+      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-488905",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797877909,
+      "tags": [
+        "Customer Cluster Healthcare",
+        "Remote"
+      ],
+      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
+    },
+    {
+      "id": "arbeitnow:remote-senior-it-recruiter-karlsruhe-388829",
+      "title": "Senior IT Recruiter (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-388829",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797877909,
+      "tags": [
+        "Core Cluster Recruiting",
+        "Remote"
+      ],
+      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
+    },
+    {
+      "id": "arbeitnow:personaler-fur-die-eisenbahn-gesucht-berlin-271278",
+      "title": "Personaler (m/w/d) für die Eisenbahn gesucht!",
+      "org": "Auraport UG",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/auraport-ug/personaler-fur-die-eisenbahn-gesucht-berlin-271278",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797877857,
+      "tags": [
+        "Remote",
+        "Recruitment and Selection"
+      ],
+      "summary": "Recruiter (m/w/d) im Nebenjob Bundesweit | 100 % Homeoffice | Flexible Arbeitszeiten 550 € garantiert + X € pro Vermittlung. Dein Netzwerk zahlt sich aus! Du bist bestens vernetzt und kennst Kollegen, die offen für eine berufliche Veränderung sind? Dann werde "
+    },
+    {
+      "id": "arbeitnow:marketing-kommunikations-managerin-berlin-142472",
+      "title": "Marketing- & Kommunikations-Manager:in (d/w/m)",
+      "org": "Project Bay Workation Hotel UG (haftungsbeschränkt)",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/project-bay-workation-hotel-ug-haftungsbeschrankt/marketing-kommunikations-managerin-berlin-142472",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797868886,
+      "tags": [
+        "Remote",
+        "Online Marketing"
+      ],
+      "summary": "Project Bay ist der erste CoWorking-Living Space mit direktem Meerzugang und neuer Hotspot für Innovation im Norden. Die Themen „Digitalisierung, Künstliche Intelligenz und neue Mobilitätslösungen“ werden hierbei mit regionaler Community, Work-Life-Balance und"
+    },
+    {
+      "id": "arbeitnow:remote-senior-python-backend-engineer-berlin-57472",
+      "title": "Senior Python Backend Engineer (m/f/x)",
+      "org": "Makersite GmbH",
+      "role": "hr",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-57472",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797867109,
+      "tags": [
+        "Technology",
+        "Remote"
+      ],
+      "summary": "Job Title: (Senior) Python Engineer (m/f/x) Location: EU (Remote) Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empo"
+    },
+    {
+      "id": "arbeitnow:remote-mitarbeiter-vertrieb-landwirtschaftliche-software-fur-mehrere-regionen-in-deutschland-munchen-165319",
+      "title": "Mitarbeiter Vertrieb (m/w/d) landwirtschaftliche Software für mehrere Regionen in Deutschland",
+      "org": "Wimex-Gruppe",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/wimex-gruppe/remote-mitarbeiter-vertrieb-landwirtschaftliche-software-fur-mehrere-regionen-in-deutschland-munchen-165319",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797867108,
+      "tags": [
+        "geo-konzept GmbH",
+        "Remote"
+      ],
+      "summary": "Die geo-konzept GmbH (ein Partnerunternehmen der Wimex Group) steht bereits seit 1992 für zuverlässige und robuste Sensorik, GPS- und GIS-Technologien für die Agrar- und Forstwirtschaft sowie die Steinindustrie. Das Unternehmen zählt zu den Marktführern im Ber"
+    },
+    {
+      "id": "arbeitnow:technical-account-manager-cloud-solutions-remote-f-h-berlin-486146",
+      "title": "Technical Account Manager - Cloud Solutions - Remote - F/H",
+      "org": "Scalingo",
+      "role": "support",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/scalingo/technical-account-manager-cloud-solutions-remote-f-h-berlin-486146",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797865264,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "🌍 À propos de Scalingo Scalingo est une startup technologique en forte croissance. Notre plateforme cloud européenne, robuste et souveraine, libère les équipes techniques des contraintes d'infrastructure, pour leur permettre de se concentrer sur ce qui compte"
+    },
+    {
+      "id": "arbeitnow:technical-support-engineer-cloud-solution-remote-f-h-berlin-267736",
+      "title": "Technical Support Engineer - Cloud Solution - Remote - F/H",
+      "org": "Scalingo",
+      "role": "support",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/scalingo/technical-support-engineer-cloud-solution-remote-f-h-berlin-267736",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797865264,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "🌍 À propos de Scalingo Scalingo est une startup technologique en forte croissance. Notre plateforme cloud européenne, robuste et souveraine, libère les équipes techniques des contraintes d'infrastructure, pour leur permettre de se concentrer sur ce qui compte"
+    },
+    {
+      "id": "arbeitnow:senior-crm-manager-berlin-330313",
+      "title": "Senior CRM Manager (m/w/d)",
+      "org": "A-LEVEL",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/a-level/senior-crm-manager-berlin-330313",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797863464,
+      "tags": [
+        "Remote",
+        "CRM",
+        "Direct Marketing"
+      ],
+      "summary": "Du baust als erste CRM-Person das Retention-Ressort einer Supplement-Marke mit über 200.000 Kund:innen auf — von null, mit eigenem Budget und Tool-Stack. Über 200.000 Menschen haben bei Wehle Sports, eine Marke der Supplement Hub Gruppe, schon bestellt. Die Ma"
+    },
+    {
+      "id": "arbeitnow:working-student-robot-remote-operator-munich-347964",
+      "title": "Working Student (f/m/x) Robot Remote Operator",
+      "org": "Magazino GmbH",
+      "role": "training",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/working-student-robot-remote-operator-munich-347964",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797863464,
+      "tags": [
+        "Remote",
+        "Automation Engineering"
+      ],
+      "summary": "Your tasks You monitor and troubleshoot robotic systems remotely, resolving issues as they arise. You communicate effectively, both internally and with clients, ensuring smooth operations. You identify patterns in errors and performance, helping improve our ro"
+    },
+    {
+      "id": "arbeitnow:werkstudent-robot-remote-operator-munich-256509",
+      "title": "Werkstudent (w/m/x) Robot Remote Operator",
+      "org": "Magazino GmbH",
+      "role": "project",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/werkstudent-robot-remote-operator-munich-256509",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797863463,
+      "tags": [
+        "Remote",
+        "Automation Engineering"
+      ],
+      "summary": "Deine Aufgaben Du überwachst unsere Roboter Flotte und löst auftretende Fehler. Du kommunizierst Probleme und Lösungen an unsere Kunden und Kollegen um die Flottenperformance zu sichern. Du erkennst Problemmuster und Leistungsengpässe, sodass wir unsere Flotte"
+    },
+    {
+      "id": "arbeitnow:werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729",
+      "title": "Werkstudent:in Data Engineering / Medizininformatik (m/w/d) – 100 % remote",
+      "org": "Firemetrics GmbH",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/firemetrics-gmbh/werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797863463,
+      "tags": [
+        "Remote",
+        "Data Processing",
+        "Data Engineer"
+      ],
+      "summary": "Datenverarbeitung und Medizininformatik Die Firemetrics GmbH entwickelt Softwarelösungen im medizinischen Bereich. Unser Clinical Data Repository speichert Gesundheitsdaten FHIR-nativ und relational. So können Kliniken und Forschende ihre Daten in Echtzeit mit"
+    },
+    {
+      "id": "arbeitnow:senior-fullstack-engineer-uk-242548",
+      "title": "Senior FullStack Engineer",
+      "org": "Gorgias",
+      "role": "marketing",
+      "location": "United Kingdom | Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gorgias/senior-fullstack-engineer-uk-242548",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1797878423,
       "tags": [
         "Engineering"
       ],
-      "summary": "About Stream Stream powers real-time Chat , Video , Activity Feeds , and AI Moderation for more than 1 billion end users across 4,000+ apps, from Strava and Bumble to eBay and Patreon. Our platform processes billions of API requests per month and supports appl"
+      "summary": "We believe conversations will become the #1 way to shop. At Gorgias, we’re building the platform that makes this real: a unified AI agent that sells, supports, and re-engages customers across the entire journey. Conversational Commerce is the future of ecommer"
     },
     {
-      "id": "arbeitnow:berater-consultant-managementsysteme-ims-einfuhrung-iso-berlin-486500",
-      "title": "Berater / Consultant (m/w/d) Managementsysteme & IMS-Einführung (ISO)",
-      "org": "QMH Consulting GmbH",
+      "id": "arbeitnow:senior-scrum-master-iam-bizdevops-22193-60-winterthur-49024",
+      "title": "Senior Scrum Master – IAM / BizDevOps (22193 / 60%)",
+      "org": "IQ Plus AG",
       "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/qmh-consulting-gmbh/berater-consultant-managementsysteme-ims-einfuhrung-iso-berlin-486500",
+      "location": "Winterthur",
+      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-scrum-master-iam-bizdevops-22193-60-winterthur-49024",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797854465,
+      "postedAt": 1797879643,
       "tags": [
         "Remote",
-        "Quality Management"
+        "Process Management"
       ],
-      "summary": "Bei QMH Consulting sind Beratungen lebendig, praxisnah und partnerschaftlich. Wir unterstützen Unternehmen aus Automotive, MedTech, Maschinenbau und regulierten Branchen beim Aufbau, der Optimierung und Integration von Managementsystemen. Zur Verstärkung unser"
+      "summary": "Für unseren Kunden suchen wir einen erfahrenen Senior Scrum Master zur Unterstützung eines 14-köpfigen BizDevOps-Teams, welches das Provisioning und Account Management einer zentralen Identity & Access Management (IAM)-Plattform auf Basis von Omada verantworte"
     },
     {
-      "id": "arbeitnow:projektmanagerin-messe-eventpromotion-revo-gmbh-unit-revo-vibe-cologne-64022",
-      "title": "ProjektmanagerIn Messe & Eventpromotion REVO GmbH · Unit REVO/VIBE ·",
-      "org": "REVO GmbH",
-      "role": "marketing",
-      "location": "Cologne",
-      "url": "https://www.arbeitnow.com/jobs/companies/revo-gmbh/projektmanagerin-messe-eventpromotion-revo-gmbh-unit-revo-vibe-cologne-64022",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797854465,
-      "tags": [
-        "Remote",
-        "Marketing and Communication"
-      ],
-      "summary": "Du kennst Messehallen nicht nur als BesucherIn und weißt, was auf einem Festivalgelände kurz vor der Eröffnung los sein kann? Auch wenn sich kurzfristig der Aufbauplan ändert, behältst du den Überblick? Bei REVO/VIBE verantwortest du Markenauftritte vom ersten"
-    },
-    {
-      "id": "arbeitnow:founders-associate-pflichtpraktikum-all-genders-berlin-205972",
-      "title": "Founders Associate Pflichtpraktikum (all genders)",
-      "org": "Code Gaia",
+      "id": "arbeitnow:professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
+      "title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
+      "org": "IQ Plus AG",
       "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/code-gaia/founders-associate-pflichtpraktikum-all-genders-berlin-205972",
+      "location": "Winterthur",
+      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797849038,
+      "postedAt": 1797877857,
       "tags": [
         "Remote",
-        "Business Operations"
+        "Quality Assurance",
+        "Inspection"
       ],
-      "summary": "JOIN US Das Nachhaltigkeitsteam bei Code Gaia ist dafür verantwortlich, dass die Arbeit, die wir leisten, genau den Bedürfnissen unserer Partner und Nutzer entspricht. Das Team besteht aus erfahrenen und aufstrebenden Nachhaltigkeitsexpert:innen, die alle den "
+      "summary": "Für unseren Kunden suchen wir einen erfahrenen ICT Test Engineer zur Unterstützung eines bestehenden interdisziplinären BizDevOps-Teams im Bereich der Weiterentwicklung einer Applikation zur Auftragsplanung und Ressourcendisposition. Die Produktentwicklung erf"
     },
     {
-      "id": "arbeitnow:hr-generalist-berlin-187977",
-      "title": "HR Generalist",
-      "org": "Nextcloud",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/nextcloud/hr-generalist-berlin-187977",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797849038,
-      "tags": [
-        "Remote",
-        "Personnel Specialist"
-      ],
-      "summary": "At Nextcloud we help our users achieve a safe home for all their data. Secure, under your control and developed in an open, transparent and trustworthy way. Our Team of >190 is distributed in 30 countries worldwide. We work remotely and our work culture is sha"
-    },
-    {
-      "id": "arbeitnow:senior-it-systems-engineer-linux-berlin-226179",
-      "title": "Senior IT Systems Engineer (Linux)",
-      "org": "noris network AG",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-it-systems-engineer-linux-berlin-226179",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797847237,
-      "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "summary": "Über noris network AG Die noris network AG steht für innovative, sichere und zukunftsfähige IT-Lösungen. Mit über 600 engagierten Mitarbeitenden entwickeln wir leistungsstarke Services in den Bereichen Cloud, Datacenter, Network & Security sowie Managed Applic"
-    },
-    {
-      "id": "arbeitnow:verkaufsberaterin-im-aussendienst-krantechnik-materialumschlag-berlin-280508",
-      "title": "Verkaufsberater:in im Aussendienst – Krantechnik & Materialumschlag",
-      "org": "e-selection AG",
+      "id": "arbeitnow:senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
+      "title": "Senior Applikations-Entwickler / Business Data Analyst & DevOps (22192 / 80–100%)",
+      "org": "IQ Plus AG",
       "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/e-selection-ag/verkaufsberaterin-im-aussendienst-krantechnik-materialumschlag-berlin-280508",
+      "location": "Winterthur",
+      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797845523,
+      "postedAt": 1797877857,
       "tags": [
         "Remote",
-        "Sales Engineer"
+        "Data Scientist"
       ],
-      "summary": "Bewegen Sie Grosses Unsere Auftraggeberin ist ein innovatives und etabliertes Unternehmen im Bereich hochwertiger Baumaschinen, das für seine aussergewöhnlichen, leistungsstarken Lösungen im Einsatz auf anspruchsvollen Baustellen bekannt ist. Mit einem starken"
-    },
-    {
-      "id": "arbeitnow:working-student-finance-operations-remote-in-dach-berlin-351603",
-      "title": "Working Student - Finance & Operations (m/w/d, remote in DACH)",
-      "org": "Weflow",
-      "role": "hr",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797845521,
-      "tags": [
-        "Remote",
-        "Controlling"
-      ],
-      "summary": "Remote in Germany · Working student · 15-20 hours/week · Start: as soon as possible About Weflow Weflow builds a Revenue AI Platform that automates Salesforce data capture and provides full visibility into deal, pipeline, and forecast health. Over 320+ fast-gr"
+      "summary": "Für unseren Kunden suchen wir einen erfahrenen Senior Applikations-Entwickler / Business Data Analyst & DevOps für die zentrale Verkaufsplattform des Schweizer öffentlichen Verkehrs. In dieser Funktion sind Sie für die Datenaufbereitung und Datenpflege sowie d"
     },
     {
       "id": "remotive:1680495",
