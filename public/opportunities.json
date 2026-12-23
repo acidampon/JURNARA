@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T14:01:11.207Z",
+  "updatedAt": "2026-12-23T23:11:38.499Z",
   "sourceCount": 2,
   "totalFetched": 312,
-  "relevantCount": 37,
+  "relevantCount": 28,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,450 +11,307 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:remote-senior-product-manager-germany-24925",
-      "title": "Senior Product Manager (m/f/d)",
-      "org": "Hilobyaktiia",
-      "role": "project",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-senior-product-manager-germany-24925",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798017615,
-      "tags": [
-        "Medical Devices",
-        "Product",
-        "Remote"
-      ],
-      "summary": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the effects of high blood pressure. Our mission is to make this a"
-    },
-    {
-      "id": "arbeitnow:remote-senior-mobile-engineer-ios-android-germany-199303",
-      "title": "Senior Mobile Engineer iOS & Android (m/f/d)",
-      "org": "Hilobyaktiia",
-      "role": "project",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-senior-mobile-engineer-ios-android-germany-199303",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798017615,
-      "tags": [
-        "Medical Devices",
-        "Remote"
-      ],
-      "summary": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the effects of high blood pressure. Our mission is to make this a"
-    },
-    {
-      "id": "arbeitnow:remote-senior-backend-engineer-architecture-germany-157483",
-      "title": "Senior Backend Engineer Architecture (m/f/d)",
-      "org": "Hilobyaktiia",
-      "role": "project",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-senior-backend-engineer-architecture-germany-157483",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798017615,
-      "tags": [
-        "Medical Devices",
-        "Software Engineering",
-        "Remote"
-      ],
-      "summary": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the effects of high blood pressure. Our mission is to make this a"
-    },
-    {
-      "id": "arbeitnow:remote-senior-product-manager-france-111767",
-      "title": "Senior Product Manager (m/f/d)",
-      "org": "Hilobyaktiia",
-      "role": "project",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-product-manager-france-111767",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797992412,
-      "tags": [
-        "Medical Devices",
-        "Product",
-        "Remote"
-      ],
-      "summary": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the effects of high blood pressure. Our mission is to make this a"
-    },
-    {
-      "id": "arbeitnow:remote-senior-mobile-engineer-ios-android-france-320238",
-      "title": "Senior Mobile Engineer iOS & Android (m/f/d)",
-      "org": "Hilobyaktiia",
-      "role": "project",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-mobile-engineer-ios-android-france-320238",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797992412,
-      "tags": [
-        "Medical Devices",
-        "Remote"
-      ],
-      "summary": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the effects of high blood pressure. Our mission is to make this a"
-    },
-    {
-      "id": "arbeitnow:remote-senior-backend-engineer-architecture-france-153206",
-      "title": "Senior Backend Engineer Architecture (m/f/d)",
-      "org": "Hilobyaktiia",
-      "role": "project",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-backend-engineer-architecture-france-153206",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797992412,
-      "tags": [
-        "Medical Devices",
-        "Software Engineering",
-        "Remote"
-      ],
-      "summary": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the effects of high blood pressure. Our mission is to make this a"
-    },
-    {
-      "id": "arbeitnow:director-partnerships-europe-123724",
-      "title": "Director Partnerships, Europe",
-      "org": "Cloudbedsthirdpartyboard",
+      "id": "arbeitnow:working-student-data-engineering-mlops-munich-363574",
+      "title": "Working Student – Data Engineering & MLOps (m/f/d)",
+      "org": "TYTAN Technologies GmbH",
       "role": "training",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.fr/jobs/companies/cloudbedsthirdpartyboard/director-partnerships-europe-123724",
+      "location": "Munich, Bayern, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/working-student-data-engineering-mlops-munich-363574",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1798030519,
+      "postedAt": 1798061514,
       "tags": [
-        "Strategic Partnerships"
+        "Engineering"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;𝗪𝗵𝗮𝘁 𝗠𝗮𝗸𝗲𝘀 𝗖𝗹𝗼𝘂𝗱𝗯𝗲𝗱𝘀 𝗨𝗻𝗶𝗾𝘂𝗲&lt;/p&gt; &lt;p&gt;At &lt;a href=\"https://www.cloudbeds.com/\"&gt;Cloudbeds&lt;/a&gt;, we're not just building software, we're transforming hospitality. Our platform p"
+      "summary": "The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything we do, and we're l"
     },
     {
-      "id": "arbeitnow:finance-ai-automation-analyst-amsterdam-274254",
-      "title": "Finance AI & Automation Analyst",
-      "org": "Experiencegift",
-      "role": "marketing",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/experiencegift/finance-ai-automation-analyst-amsterdam-274254",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1797996710,
-      "tags": [
-        "Finance"
-      ],
-      "summary": "About us Experiencegift is home to Hotelgift, Flightgift, Traingift, Activitygift and Travelgift. Our gift cards can be redeemed for hotels, flights, train journeys and activities worldwide, and are sold in over 50 countries. Because we believe in experiences "
-    },
-    {
-      "id": "arbeitnow:remote-data-analytics-engineer-bonn-345441",
-      "title": "Data Analytics Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "hr",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-345441",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798029113,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
-    },
-    {
-      "id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-385201",
-      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798029113,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
-    },
-    {
-      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
-      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-      "org": "virtual7 GmbH",
+      "id": "arbeitnow:remote-ai-engineer-berlin-184216",
+      "title": "AI Engineer (m/w/d)",
+      "org": "Natuvion GmbH",
       "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-ai-engineer-berlin-184216",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798029113,
+      "postedAt": 1798061509,
       "tags": [
-        "Customer Cluster Defense & Public Security",
+        "Product Development",
         "Remote"
       ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
+      "summary": "Wir suchen eine Persönlichkeit, die KI-Systeme entwickelt, die im Produktivbetrieb echten Mehrwert schaffen (nicht nur in Demos), und die bereits mit Retrieval- oder agentenbasierten Ansätzen auf Unternehmensdaten gearbeitet hat. Bei Natuvion übertragen wir ge"
     },
     {
-      "id": "arbeitnow:remote-trainee-redaktion-journalismus-seo-augsburg-349015",
-      "title": "Trainee Redaktion / Journalismus / SEO (m/w/d)",
-      "org": "pd media",
-      "role": "marketing",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/pd-media/remote-trainee-redaktion-journalismus-seo-augsburg-349015",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798029106,
-      "tags": [
-        "pd.digital Hub GmbH",
-        "Remote"
-      ],
-      "summary": "pd digital ist die digitale Heimat der Mediengruppe Pressedruck, eines der größten regionalen Medienunternehmen Deutschlands. Gemeinsam mit unseren starken Medienmarken wie Augsburger Allgemeine, Main-Post und Südkurier gestalten wir den Journalismus von morge"
-    },
-    {
-      "id": "arbeitnow:remote-werkstudent-marketing-content-creation-employer-branding-munchen-410852",
-      "title": "Werkstudent Marketing, Content Creation & Employer Branding (m/w/d)",
-      "org": "Franklin Institute",
+      "id": "arbeitnow:senior-product-engineer-ai-remote-berlin-59075",
+      "title": "(Senior) Product Engineer – AI (m/f/d) – Remote",
+      "org": "MAIA",
       "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/franklin-institute/remote-werkstudent-marketing-content-creation-employer-branding-munchen-410852",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-59075",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798029105,
-      "tags": [
-        "People Team/HR",
-        "Remote"
-      ],
-      "summary": "Über uns Wir sind ein Münchner Scale-Up, das die deutsche Weiterbildungslandschaft im Bereich KI und Tech umkrempelt. Unter unserem Dach wachsen zwei Marken parallel: Franklin Institute (B2C-Weiterbildungen für Privatpersonen, oft über Bildungsgutschein) und F"
-    },
-    {
-      "id": "arbeitnow:remote-werkstudent-datenschutz-compliance-munchen-79387",
-      "title": "Werkstudent Datenschutz & Compliance (m/w/d)",
-      "org": "Franklin Institute",
-      "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/franklin-institute/remote-werkstudent-datenschutz-compliance-munchen-79387",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798029105,
-      "tags": [
-        "IT & Tech",
-        "Remote"
-      ],
-      "summary": "Über uns Wir sind ein Münchner Scale-Up, das die deutsche Weiterbildungslandschaft im Bereich KI und Tech umkrempelt. Unter unserem Dach wachsen zwei Marken parallel: Franklin Institute (B2C-Weiterbildungen für Privatpersonen, oft über Bildungsgutschein) und F"
-    },
-    {
-      "id": "arbeitnow:lead-software-engineer-platform-karlsruhe-116800",
-      "title": "Lead Software Engineer, Platform (m/f/d)",
-      "org": "RhymeQ Technologies GmbH",
-      "role": "project",
-      "location": "Karlsruhe",
-      "url": "https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-software-engineer-platform-karlsruhe-116800",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798027262,
+      "postedAt": 1798056045,
       "tags": [
         "Remote",
         "Software Development"
       ],
-      "summary": "Remote within Europe · Full-time · Start Q2 2027 or earlier Headquarters: Karlsruhe, Germany About RhymeQ RhymeQ is on a mission to make quantum programmable for every developer. Today, developing quantum software often requires deep physics expertise and code"
+      "summary": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a technical level, this"
     },
     {
-      "id": "arbeitnow:customer-success-manager-berlin-291315",
-      "title": "Customer Success Manager (m/w/d)",
-      "org": "Lovebetter Gesellschaft für männliche Sexualität mbH",
-      "role": "support",
+      "id": "arbeitnow:senior-software-engineer-ai-remote-berlin-3009",
+      "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
+      "org": "MAIA",
+      "role": "training",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/lovebetter-gesellschaft-fur-mannliche-sexualitat-mbh/customer-success-manager-berlin-291315",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-3009",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798025453,
+      "postedAt": 1798056045,
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "summary": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a technical level, this"
+    },
+    {
+      "id": "arbeitnow:senior-ai-engineer-remote-berlin-29246",
+      "title": "(Senior) AI Engineer (m/f/d) – Remote",
+      "org": "MAIA",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-29246",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798056045,
+      "tags": [
+        "Remote",
+        "Data Scientist"
+      ],
+      "summary": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a technical level, this"
+    },
+    {
+      "id": "arbeitnow:remote-senior-solutions-engineer-dach-481101",
+      "title": "Senior Solutions Engineer - DACH",
+      "org": "Amplitude",
+      "role": "training",
+      "location": "Remote-Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/amplitude/remote-senior-solutions-engineer-dach-481101",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798051217,
+      "tags": [
+        "Sales"
+      ],
+      "summary": "Amplitude is the leading AI analytics platform, helping over 5,200 customers—including Atlassian, Burger King, NBCUniversal, and Square—build better products and digital experiences. With powerful AI Agents embedded across our platform, teams can analyze, test"
+    },
+    {
+      "id": "arbeitnow:remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736",
+      "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
+      "org": "Cloudfactory",
+      "role": "marketing",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798050007,
+      "tags": [
+        "Information Technology and Services",
+        "Operations",
+        "Remote"
+      ],
+      "summary": "Who we are At CloudFactory, we are a mission-driven team passionate about unlocking the disruptive potential of AI for the world. By combining advanced technology with a global network of talented experts, we make unusable data usable and inference reliable an"
+    },
+    {
+      "id": "arbeitnow:data-annotation-contributor-eea-based-berlin-204071",
+      "title": "Data Annotation Contributor - EEA Based",
+      "org": "Lightly AG",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/lightly-ag/data-annotation-contributor-eea-based-berlin-204071",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798043444,
+      "tags": [
+        "Remote",
+        "Data Processing",
+        "Data Engineer"
+      ],
+      "summary": "Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and visual inspection. We are "
+    },
+    {
+      "id": "arbeitnow:marketing-kommunikations-managerin-berlin-126257",
+      "title": "Marketing- & Kommunikations-Manager:in (d/w/m)",
+      "org": "Project Bay Workation Hotel UG (haftungsbeschränkt)",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/project-bay-workation-hotel-ug-haftungsbeschrankt/marketing-kommunikations-managerin-berlin-126257",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798038049,
+      "tags": [
+        "Remote",
+        "Online Marketing"
+      ],
+      "summary": "Project Bay ist der erste CoWorking-Living Space mit direktem Meerzugang und neuer Hotspot für Innovation im Norden. Die Themen „Digitalisierung, Künstliche Intelligenz und neue Mobilitätslösungen“ werden hierbei mit regionaler Community, Work-Life-Balance und"
+    },
+    {
+      "id": "arbeitnow:customer-service-specialist-fur-premium-hundezubehor-berlin-297216",
+      "title": "Customer Service Specialist (m/w/d) für Premium Hundezubehör",
+      "org": "William Walker GmbH",
+      "role": "support",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/william-walker-gmbh/customer-service-specialist-fur-premium-hundezubehor-berlin-297216",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798036254,
       "tags": [
         "Remote",
         "Customer Service"
       ],
-      "summary": "Jobbeschreibung Bei Lovebetter helfen wir Männern bei Erektionsproblemen und vorzeitigem Samenerguss, einem Thema, über das kaum jemand offen spricht. Du begleitest Kunden, die schon in unseren Programmen sind, und verkaufst ihnen den nächsten Schritt: hochpre"
+      "summary": "Moin, wir sind William Walker. Hast du Lust, die Stimme einer der spannendsten Premium-Marken für Hundezubehör zu sein – und unseren Kund:innen jeden Tag weiterzuhelfen? „Creating products dogs need and humans love“ – das ist unser Anspruch an alles, was wir m"
     },
     {
-      "id": "arbeitnow:mitarbeiterin-gis-in-teilzeit-30-std-woche-berlin-28339",
-      "title": "Mitarbeiter:in GIS in Teilzeit (30 Std./Woche)",
-      "org": "Orrön Energieprojekte GmbH",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/orron-energieprojekte-gmbh/mitarbeiterin-gis-in-teilzeit-30-std-woche-berlin-28339",
+      "id": "arbeitnow:consultante-gitlab-senior-freelance-h-f-paris-445763",
+      "title": "Consultant(e) GitLab senior, freelance (h/f)",
+      "org": "demicon GmbH",
+      "role": "hr",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/demicon-gmbh/consultante-gitlab-senior-freelance-h-f-paris-445763",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798021861,
+      "postedAt": 1798057832,
       "tags": [
         "Remote",
-        "Information Systems"
+        "System and Network Administration"
       ],
-      "summary": "Mitarbeiter:in GIS in Teilzeit (30 Std./Woche) - Planung von Freiflächensolar-, Agri-PV-, Batteriespeicher- und Rechenzentrumsprojekten (w/m/d) Orrön Energieprojekte GmbH -> Remote (100% Homeoffice) Orrön Energy ist ein börsennotiertes Unternehmen der schwedis"
+      "summary": "Votre mission en bref Vous administrez GitLab en production depuis des années et les montées de version ne vous font pas peur ? Rejoignez-nous en freelance pour accompagner, au nom de GitLab, de grands comptes français : banques, secteur public, industrie. Ins"
     },
     {
-      "id": "arbeitnow:mitarbeiter-identifizierung-berlin-477143",
-      "title": "Mitarbeiter Identifizierung (w/m/d)",
-      "org": "secupay AG",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/secupay-ag/mitarbeiter-identifizierung-berlin-477143",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798020051,
-      "tags": [
-        "Remote",
-        "Compliance",
-        "Security"
-      ],
-      "summary": "Festanstellung | Vollzeit/ Teilzeit | Remote | Deutschland Unser Unternehmen wächst, und mit ihm unser Team! Zur Verstärkung im Bereich Identifizierung suchen wir Sie: eine engagierte Persönlichkeit mit geschultem Blick für Details und hohem Verantwortungsbewu"
-    },
-    {
-      "id": "arbeitnow:remote-associate-counsel-295071",
-      "title": "Associate Counsel",
-      "org": "Fieldguide",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/fieldguide/remote-associate-counsel-295071",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798018813,
-      "tags": [
-        "General & Administrative"
-      ],
-      "summary": "About Us Fieldguide is establishing a new state of trust for global commerce and capital markets through automating and streamlining the work of assurance and audit practitioners specifically within cybersecurity, privacy, and financial audit. Put simply, we b"
-    },
-    {
-      "id": "arbeitnow:remote-marketing-manager-germany-290917",
-      "title": "Marketing Manager, Germany",
-      "org": "Sierra",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/sierra/remote-marketing-manager-germany-290917",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798018812,
-      "tags": [
-        "Marketing & Communications"
-      ],
-      "summary": "About us Sierra is the leading platform for customer-facing AI agents, working with many of the world's biggest brands — including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank — to transform how they serve customers and grow their businesses. We"
-    },
-    {
-      "id": "arbeitnow:account-executive-london-193151",
-      "title": "Account Executive",
-      "org": "Jua",
+      "id": "arbeitnow:compliance-counsel-anywhere-in-france-157986",
+      "title": "Compliance Counsel",
+      "org": "Alan",
       "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/jua/account-executive-london-193151",
+      "location": "Anywhere in France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/compliance-counsel-anywhere-in-france-157986",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798029616,
+      "postedAt": 1798051218,
       "tags": [
-        "Sales"
+        "Corporate"
       ],
-      "summary": "Overview Physical AI, a real model of the world, is the next trillion dollar opportunity and a foundational pillar for energy, robotics and superintelligence. At Jua we are building it now. Our models already run on four continents and help power the energy bu"
+      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe"
     },
     {
-      "id": "arbeitnow:remote-machine-learning-engineer-part-time-french-english-france-154718",
-      "title": "Machine Learning Engineer (Part-Time | French & English)",
-      "org": "Intetics 2",
+      "id": "arbeitnow:growth-marketer-linkedin-ads-anywhere-in-france-497745",
+      "title": "Growth Marketer - LinkedIn Ads",
+      "org": "Alan",
+      "role": "marketing",
+      "location": "Anywhere in France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/growth-marketer-linkedin-ads-anywhere-in-france-497745",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798051218,
+      "tags": [
+        "Marketing"
+      ],
+      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe"
+    },
+    {
+      "id": "arbeitnow:growth-marketer-referral-anywhere-in-france-229393",
+      "title": "Growth Marketer - Referral",
+      "org": "Alan",
+      "role": "marketing",
+      "location": "Anywhere in France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/growth-marketer-referral-anywhere-in-france-229393",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798051218,
+      "tags": [
+        "Marketing"
+      ],
+      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe"
+    },
+    {
+      "id": "arbeitnow:remote-account-manager-parijs-1-fte-and-lyon-1-fte-nvt-253241",
+      "title": "Account Manager - Parijs (1 FTE) and Lyon (1 FTE)",
+      "org": "Eichholtz",
       "role": "training",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-machine-learning-engineer-part-time-french-english-france-154718",
+      "location": "Werken op afstand",
+      "url": "https://www.arbeitnow.fr/jobs/companies/eichholtz/remote-account-manager-parijs-1-fte-and-lyon-1-fte-nvt-253241",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798014020,
+      "postedAt": 1798050695,
       "tags": [
-        "Information Technology and Services",
-        "Machine Learning",
+        "Sales​​",
         "Remote"
       ],
-      "summary": "Intetics Inc. , a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking an experienced Machine Learning Engineer / AI Arc"
+      "summary": "Your mission Your mission is to grow Eichholtz’s business within your territory. You will spend most of your time in the market: visiting customers, opening new doors, developing relationships with architects and designers, identifying projects and converting "
     },
     {
-      "id": "arbeitnow:remote-data-scientist-part-time-french-english-france-496534",
-      "title": "Data Scientist (Part-Time | French & English)",
-      "org": "Intetics 2",
-      "role": "project",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-part-time-french-english-france-496534",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798014020,
-      "tags": [
-        "Information Technology and Services",
-        "Data",
-        "Remote"
-      ],
-      "summary": "Intetics Inc. , a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking an experienced Data Scientist to join our network"
-    },
-    {
-      "id": "arbeitnow:remote-data-engineer-part-time-french-english-france-318872",
-      "title": "Data Engineer (Part-Time | French & English)",
-      "org": "Intetics 2",
-      "role": "project",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-part-time-french-english-france-318872",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798014020,
-      "tags": [
-        "Information Technology and Services",
-        "Data",
-        "Remote"
-      ],
-      "summary": "Intetics Inc. , a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking an experienced Data Engineer to join our network "
-    },
-    {
-      "id": "arbeitnow:remote-data-architect-part-time-french-english-france-190494",
-      "title": "Data Architect (Part-Time | French & English)",
-      "org": "Intetics 2",
-      "role": "project",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-part-time-french-english-france-190494",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798014020,
-      "tags": [
-        "Information Technology and Services",
-        "Data",
-        "Remote"
-      ],
-      "summary": "Intetics Inc. , a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking an experienced Data Architect to join our network"
-    },
-    {
-      "id": "arbeitnow:remote-customer-success-manager-southwest-europe-france-83745",
-      "title": "Customer Success Manager - Southwest Europe",
-      "org": "Trackman A/S",
+      "id": "arbeitnow:senior-customer-success-managerin-50-100-remote-freelance-zurich-220996",
+      "title": "Senior Customer Success Manager*in (50-100%) Remote / Freelance",
+      "org": "Imnoo AG",
       "role": "marketing",
       "location": "Remote job",
-      "url": "https://www.arbeitnow.fr/jobs/companies/trackman-as/remote-customer-success-manager-southwest-europe-france-83745",
+      "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/senior-customer-success-managerin-50-100-remote-freelance-zurich-220996",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1797996706,
+      "postedAt": 1798050690,
       "tags": [
-        "Sales / Business Dev.",
+        "Operations",
         "Remote"
       ],
-      "summary": "Do you have a passion for managing customer success and satisfaction? And do you thrive by working closely with customers on site at their facilities? Then, we can offer you an exciting opportunity in this position. At Trackman we are growing, as we are consta"
+      "summary": "Imnoo ist ein Hightech-AI-Softwareunternehmen mit einer klaren Mission: Wir automatisieren und revolutionieren Kalkulations- und Angebotsprozesse in der Fertigungsindustrie . Mit Pioniergeist, modernster KI-Technologie und tiefem Branchenverständnis unterstütz"
+    },
+    {
+      "id": "arbeitnow:remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
+      "title": "AI CAD CAM IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
+      "org": "Imnoo AG",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798050690,
+      "tags": [
+        "Software Department",
+        "Remote"
+      ],
+      "summary": "For over 10 years at Imnoo at Imnoo, we are bridging the gap between applied artificial intelligence and heavy industrial machinery. We aren't just riding the recent AI wave, we have been deeply rooted in machine learning and statistical analysis for 10 years,"
+    },
+    {
+      "id": "arbeitnow:machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
+      "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
+      "org": "Imnoo AG",
+      "role": "training",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798050690,
+      "tags": [
+        "Software Department",
+        "Remote"
+      ],
+      "summary": "Geometry with consequences. Deep learning on 3D CAD data where correctness translates into steel and aluminum, not pixels. The ultimate tinkerer's playground. Physical machines, shop floors, and modern cloud architectures all in one stack. Tangible impact. You"
     },
     {
       "id": "arbeitnow:data-engineer-azure-databricks-data-lakehouse-zurich-448388",
@@ -475,37 +332,23 @@
       "summary": "................ Für unseren Kunden in Österreich (Remote) , suchen wir eine:n erfahrene:n Data Engineer – Azure Databricks / Data Lakehouse. Deine Aufgaben: Weiterentwicklung und Optimierung einer modernen Data-Lakehouse-Plattform auf Basis von Azure Databric"
     },
     {
-      "id": "arbeitnow:remote-software-test-engineer-bern-20092",
-      "title": "Software Test Engineer",
-      "org": "SwissPeak Partners GmbH",
-      "role": "project",
+      "id": "arbeitnow:remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
+      "title": "Data Privacy Compliance Specialist",
+      "org": "DeepHealth",
+      "role": "training",
       "location": "Remote job",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-20092",
+      "url": "https://www.arbeitnow.nl/jobs/companies/deephealth/remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798007494,
+      "postedAt": 1798061513,
       "tags": [
-        "Software Engineering",
+        "Quality",
+        "Regulatory",
+        "and Compliance",
         "Remote"
       ],
-      "summary": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und ve"
-    },
-    {
-      "id": "arbeitnow:remote-global-lead-agronomist-374782",
-      "title": "Global Lead Agronomist",
-      "org": "Finagra",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.nl/jobs/companies/finagra/remote-global-lead-agronomist-374782",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1797964817,
-      "tags": [
-        "Agronomy"
-      ],
-      "summary": "About FinAgra FinAgra is building a new model for commercial agriculture in emerging markets. We combine financing, agronomy, technology and farm operations to turn underperforming farmland into professionally managed, productive farming businesses. We’re look"
+      "summary": "The Data Privacy Compliance Specialist supports DeepHealth's global data privacy programs, including HIPAA and GDPR. Reporting to the Data Privacy Compliance Lead, this role collaborates across the organization to help ensure personal data is collected, proces"
     },
     {
       "id": "remotive:1680495",
