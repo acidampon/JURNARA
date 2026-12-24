@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T23:11:38.499Z",
+  "updatedAt": "2026-12-24T06:20:44.028Z",
   "sourceCount": 2,
   "totalFetched": 312,
-  "relevantCount": 28,
+  "relevantCount": 55,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -25,6 +25,267 @@
         "Engineering"
       ],
       "summary": "The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything we do, and we're l"
+    },
+    {
+      "id": "arbeitnow:lead-data-scientist-cardiff-105856",
+      "title": "Lead Data Scientist",
+      "org": "Monzoreferrals",
+      "role": "training",
+      "location": "Cardiff",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzoreferrals/lead-data-scientist-cardiff-105856",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798084524,
+      "tags": [
+        "Data"
+      ],
+      "summary": "&lt;h4&gt;📍London or Barcelona | UK remote | 💰 £95,000 to £130,000 + Incentive Awards tied to your performance +&lt;a href=\"https://monzo.com/careers/#benefits\"&gt; Benefits&lt;/a&gt;|&lt;a href=\"https://monzo.com/blog/technology\"&gt; Technology&lt;/a&gt; -&"
+    },
+    {
+      "id": "arbeitnow:lead-analytics-engineer-borrowing-cardiff-275287",
+      "title": "Lead Analytics Engineer, Borrowing",
+      "org": "Monzoreferrals",
+      "role": "training",
+      "location": "Cardiff",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzoreferrals/lead-analytics-engineer-borrowing-cardiff-275287",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798084524,
+      "tags": [
+        "Data"
+      ],
+      "summary": "&lt;p&gt;📍London, Cardiff or Remote in the UK | 💰 £97,800 -125,000 + &lt;a href=\"https://monzo.com/careers/\"&gt;Benefits&lt;/a&gt; |&lt;a href=\"https://www.youtube.com/watch?v=U62l09nB0M4\"&gt; Hear from the team&lt;/a&gt; ✨&nbsp;&lt;/p&gt; &lt;p&gt;&lt;stron"
+    },
+    {
+      "id": "arbeitnow:data-science-manager-cardiff-103703",
+      "title": "Data Science Manager",
+      "org": "Monzoreferrals",
+      "role": "training",
+      "location": "Cardiff",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzoreferrals/data-science-manager-cardiff-103703",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798084524,
+      "tags": [
+        "Data"
+      ],
+      "summary": "&lt;h4&gt;📍London or UK remote | 💰 £100,000 to £130,000 + Incentive Awards tied to your performance +&lt;a href=\"https://monzo.com/careers/#benefits\"&gt; Benefits &lt;/a&gt;|&lt;a href=\"https://monzo.com/blog/technology\"&gt; Technology&lt;/a&gt; -&lt;a href="
+    },
+    {
+      "id": "arbeitnow:engineering-manager-model-development-platform-london-367836",
+      "title": "Engineering Manager, Model Development Platform",
+      "org": "Wayve",
+      "role": "training",
+      "location": "London, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/engineering-manager-model-development-platform-london-367836",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798083613,
+      "tags": [
+        "AI Platform"
+      ],
+      "summary": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the t"
+    },
+    {
+      "id": "arbeitnow:controls-engineer-london-226840",
+      "title": "Controls Engineer",
+      "org": "Wayve",
+      "role": "training",
+      "location": "London, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/controls-engineer-london-226840",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798083613,
+      "tags": [
+        "AV Engineering"
+      ],
+      "summary": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the t"
+    },
+    {
+      "id": "arbeitnow:senior-product-manager-consumer-lifecycle-london-256733",
+      "title": "Senior Product Manager - Consumer Lifecycle",
+      "org": "sumup",
+      "role": "training",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sumup/senior-product-manager-consumer-lifecycle-london-256733",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798073723,
+      "tags": [
+        "Product & Design"
+      ],
+      "summary": "&lt;h1&gt;Senior Product Manager – Consumer Lifecycle&lt;/h1&gt; &lt;p&gt;&lt;strong&gt;Location:&lt;/strong&gt; London, United Kingdom&nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Employment type:&lt;/strong&gt; Permanent, full-time, Office first&lt;/p&gt; &lt;p&gt"
+    },
+    {
+      "id": "arbeitnow:director-partnerships-europe-457184",
+      "title": "Director Partnerships, Europe",
+      "org": "cloudbeds",
+      "role": "training",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.fr/jobs/companies/cloudbeds/director-partnerships-europe-457184",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798073726,
+      "tags": [
+        "Strategic Partnerships"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p data-path-to-node=\"0\"&gt;&lt;strong data-path-to-node=\"0\" data-index-in-node=\"0\"&gt;What Makes Cloudbeds Unique&lt;/strong&gt;&lt;/p&gt; &lt;p data-path-to-node=\"1\"&gt;At &lt;a href=\"https://www.cloudbeds.com/\"&gt;Cloudbe"
+    },
+    {
+      "id": "arbeitnow:growth-engineer-recruiting-people-paris-30084",
+      "title": "Growth Engineer, Recruiting & People",
+      "org": "Genesis",
+      "role": "project",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/genesis/growth-engineer-recruiting-people-paris-30084",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798072813,
+      "tags": [
+        "Talent & People"
+      ],
+      "summary": "About the role Genesis brings together AI research, simulation, and robotics to build general-purpose robots that can work in the real world. Our mission is to unlock unlimited physical labor. Our ability to grow depends on how well we find exceptional people,"
+    },
+    {
+      "id": "arbeitnow:enterprise-customer-success-paris-france-233836",
+      "title": "Enterprise Customer Success",
+      "org": "2501",
+      "role": "project",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/2501/enterprise-customer-success-paris-france-233836",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798072812,
+      "tags": [
+        "Sales"
+      ],
+      "summary": "About 2501 2501 builds autonomous AI agents that operate directly in the shell to complete real production tasks - not just synthetic evals. We treat LLMs as pluggable brains, mixing open‑source and flagship models to get the best result. By fusing their outpu"
+    },
+    {
+      "id": "arbeitnow:solution-architect-paris-france-160",
+      "title": "Solution Architect",
+      "org": "2501",
+      "role": "project",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/2501/solution-architect-paris-france-160",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798072812,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "About 2501 2501 builds autonomous AI agents that operate directly in the shell to complete real production tasks - not just synthetic evals. We treat LLMs as pluggable brains, mixing open‑source and flagship models to get the best result. By fusing their outpu"
+    },
+    {
+      "id": "arbeitnow:remote-test-automation-engineer-with-devops-skills-germany-91275",
+      "title": "Test Automation Engineer with DevOps Skills (m/f/d)",
+      "org": "Fioneer",
+      "role": "marketing",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798082414,
+      "tags": [
+        "Information Technology and Services",
+        "Banking",
+        "Remote"
+      ],
+      "summary": "Innovation is and will always be the core of SAP Fioneer, and it is the promise of why we were spun out of SAP: agility, innovation, and delivery. SAP Fioneer builds on a heritage of outstanding technology and a deep understanding of corporate and consumer dem"
+    },
+    {
+      "id": "arbeitnow:remote-full-stack-developer-java-react-357658",
+      "title": "Full Stack Developer - Java & React (f/m/d)",
+      "org": "ecosio",
+      "role": "marketing",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798073726,
+      "tags": [
+        "Web App Development"
+      ],
+      "summary": "&lt;div&gt; &lt;h2 class=\"title\"&gt;Company Description&lt;/h2&gt; &lt;/div&gt; &lt;div class=\"wysiwyg\"&gt; &lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (ED"
+    },
+    {
+      "id": "arbeitnow:remote-incident-response-lead-139514",
+      "title": "Incident Response Lead",
+      "org": "Artemis",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-incident-response-lead-139514",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798072811,
+      "tags": [
+        "Security"
+      ],
+      "summary": "Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves in an era where AI is fighting AI on the cyber battlefield. Our platform brings a new approach to the $100B security operations market. It builds a live model of eac"
+    },
+    {
+      "id": "arbeitnow:remote-staff-ai-software-engineer-318607",
+      "title": "Staff AI Software Engineer",
+      "org": "Matchmatch",
+      "role": "project",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/remote-staff-ai-software-engineer-318607",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798072811,
+      "tags": [
+        "Software Development"
+      ],
+      "summary": "Role We are looking for a software engineer to own the creation, design, and maintenance of agentic systems within the company. The role will require the candidate to apply the latest advancements in AI to build a fully agentic user experience on top of the co"
+    },
+    {
+      "id": "arbeitnow:senior-solutions-consultant-value-engineering-berlin-60870",
+      "title": "Senior Solutions Consultant (Value Engineering) (m/w/d)",
+      "org": "SPREAD GmbH",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-solutions-consultant-value-engineering-berlin-60870",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798068631,
+      "tags": [
+        "Remote",
+        "Consulting",
+        "Engineering"
+      ],
+      "summary": "Kurzbeschreibung Als Senior Solutions Consultant/Value Engineer bist du die entscheidende Schnittstelle zwischen Kundenbedarf, Lösungsstrategie und Plattformkompetenz. Du arbeitest mit Kunden aus der Verteidigungsindustrie, dem Automotive-Bereich und weiteren "
+    },
+    {
+      "id": "arbeitnow:senior-product-marketing-manager-berlin-306418",
+      "title": "Senior Product Marketing Manager (f/m/d)",
+      "org": "SPREAD GmbH",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-product-marketing-manager-berlin-306418",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798080440,
+      "tags": [
+        "Remote",
+        "Marketing Manager"
+      ],
+      "summary": "Short Description SPREAD builds engineering intelligence for the world's most complex products. Our AI-native platform gives automotive OEMs, defense primes, and industrial manufacturers a single source of product truth so engineering teams can make confident "
     },
     {
       "id": "arbeitnow:remote-ai-engineer-berlin-184216",
@@ -129,138 +390,308 @@
       "summary": "Who we are At CloudFactory, we are a mission-driven team passionate about unlocking the disruptive potential of AI for the world. By combining advanced technology with a global network of talented experts, we make unusable data usable and inference reliable an"
     },
     {
-      "id": "arbeitnow:data-annotation-contributor-eea-based-berlin-204071",
-      "title": "Data Annotation Contributor - EEA Based",
-      "org": "Lightly AG",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/lightly-ag/data-annotation-contributor-eea-based-berlin-204071",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798043444,
-      "tags": [
-        "Remote",
-        "Data Processing",
-        "Data Engineer"
-      ],
-      "summary": "Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and visual inspection. We are "
-    },
-    {
-      "id": "arbeitnow:marketing-kommunikations-managerin-berlin-126257",
-      "title": "Marketing- & Kommunikations-Manager:in (d/w/m)",
-      "org": "Project Bay Workation Hotel UG (haftungsbeschränkt)",
+      "id": "arbeitnow:remote-full-stack-developer-java-react-262610",
+      "title": "Full Stack Developer - Java & React (f/m/d)",
+      "org": "ecosio",
       "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/project-bay-workation-hotel-ug-haftungsbeschrankt/marketing-kommunikations-managerin-berlin-126257",
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-full-stack-developer-java-react-262610",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798038049,
+      "postedAt": 1798073726,
       "tags": [
-        "Remote",
-        "Online Marketing"
+        "Web App Development"
       ],
-      "summary": "Project Bay ist der erste CoWorking-Living Space mit direktem Meerzugang und neuer Hotspot für Innovation im Norden. Die Themen „Digitalisierung, Künstliche Intelligenz und neue Mobilitätslösungen“ werden hierbei mit regionaler Community, Work-Life-Balance und"
+      "summary": "&lt;div&gt; &lt;h2 class=\"title\"&gt;Company Description&lt;/h2&gt; &lt;/div&gt; &lt;div class=\"wysiwyg\"&gt; &lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (ED"
     },
     {
-      "id": "arbeitnow:customer-service-specialist-fur-premium-hundezubehor-berlin-297216",
-      "title": "Customer Service Specialist (m/w/d) für Premium Hundezubehör",
-      "org": "William Walker GmbH",
-      "role": "support",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/william-walker-gmbh/customer-service-specialist-fur-premium-hundezubehor-berlin-297216",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798036254,
-      "tags": [
-        "Remote",
-        "Customer Service"
-      ],
-      "summary": "Moin, wir sind William Walker. Hast du Lust, die Stimme einer der spannendsten Premium-Marken für Hundezubehör zu sein – und unseren Kund:innen jeden Tag weiterzuhelfen? „Creating products dogs need and humans love“ – das ist unser Anspruch an alles, was wir m"
-    },
-    {
-      "id": "arbeitnow:consultante-gitlab-senior-freelance-h-f-paris-445763",
-      "title": "Consultant(e) GitLab senior, freelance (h/f)",
-      "org": "demicon GmbH",
-      "role": "hr",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/demicon-gmbh/consultante-gitlab-senior-freelance-h-f-paris-445763",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798057832,
-      "tags": [
-        "Remote",
-        "System and Network Administration"
-      ],
-      "summary": "Votre mission en bref Vous administrez GitLab en production depuis des années et les montées de version ne vous font pas peur ? Rejoignez-nous en freelance pour accompagner, au nom de GitLab, de grands comptes français : banques, secteur public, industrie. Ins"
-    },
-    {
-      "id": "arbeitnow:compliance-counsel-anywhere-in-france-157986",
-      "title": "Compliance Counsel",
-      "org": "Alan",
-      "role": "training",
-      "location": "Anywhere in France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alan/compliance-counsel-anywhere-in-france-157986",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798051218,
-      "tags": [
-        "Corporate"
-      ],
-      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe"
-    },
-    {
-      "id": "arbeitnow:growth-marketer-linkedin-ads-anywhere-in-france-497745",
-      "title": "Growth Marketer - LinkedIn Ads",
-      "org": "Alan",
+      "id": "arbeitnow:remote-strategic-pursuits-account-executive-uki-362684",
+      "title": "Strategic Pursuits Account Executive, UKI",
+      "org": "gitlab",
       "role": "marketing",
-      "location": "Anywhere in France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alan/growth-marketer-linkedin-ads-anywhere-in-france-497745",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-strategic-pursuits-account-executive-uki-362684",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798051218,
+      "postedAt": 1798073726,
       "tags": [
-        "Marketing"
+        "EMEA - Enterprise"
       ],
-      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
     },
     {
-      "id": "arbeitnow:growth-marketer-referral-anywhere-in-france-229393",
-      "title": "Growth Marketer - Referral",
-      "org": "Alan",
+      "id": "arbeitnow:remote-staff-product-designer-ai-models-304375",
+      "title": "Staff Product Designer, AI Models",
+      "org": "gitlab",
       "role": "marketing",
-      "location": "Anywhere in France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alan/growth-marketer-referral-anywhere-in-france-229393",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-designer-ai-models-304375",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798051218,
+      "postedAt": 1798073726,
       "tags": [
-        "Marketing"
+        "Product Design"
       ],
-      "summary": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
     },
     {
-      "id": "arbeitnow:remote-account-manager-parijs-1-fte-and-lyon-1-fte-nvt-253241",
-      "title": "Account Manager - Parijs (1 FTE) and Lyon (1 FTE)",
-      "org": "Eichholtz",
-      "role": "training",
-      "location": "Werken op afstand",
-      "url": "https://www.arbeitnow.fr/jobs/companies/eichholtz/remote-account-manager-parijs-1-fte-and-lyon-1-fte-nvt-253241",
+      "id": "arbeitnow:remote-staff-product-designer-ai-automations-and-events-190417",
+      "title": "Staff Product Designer, AI Automations and Events",
+      "org": "gitlab",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-designer-ai-automations-and-events-190417",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798050695,
+      "postedAt": 1798073726,
       "tags": [
-        "Sales​​",
-        "Remote"
+        "Product Design"
       ],
-      "summary": "Your mission Your mission is to grow Eichholtz’s business within your territory. You will spend most of your time in the market: visiting customers, opening new doors, developing relationships with architects and designers, identifying projects and converting "
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+    },
+    {
+      "id": "arbeitnow:remote-staff-backend-engineer-go-async-137904",
+      "title": "Staff Backend Engineer (Go), Async",
+      "org": "gitlab",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-backend-engineer-go-async-137904",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798073726,
+      "tags": [
+        "Architecture Engineering"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+    },
+    {
+      "id": "arbeitnow:remote-engineering-manager-trigger-and-catalogue-284809",
+      "title": "Engineering Manager, Trigger and Catalogue",
+      "org": "gitlab",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-trigger-and-catalogue-284809",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798073726,
+      "tags": [
+        "Architecture Engineering"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+    },
+    {
+      "id": "arbeitnow:remote-counsel-senior-compliance-specialist-376527",
+      "title": "Counsel, Senior Compliance Specialist",
+      "org": "gitlab",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-counsel-senior-compliance-specialist-376527",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798073726,
+      "tags": [
+        "Legal"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+    },
+    {
+      "id": "arbeitnow:lead-kyb-kyc-escalation-officer-lod2-paris-300902",
+      "title": "Lead KYB/KYC Escalation Officer (Lod2)",
+      "org": "Pennylane SAS",
+      "role": "training",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/lead-kyb-kyc-escalation-officer-lod2-paris-300902",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798083615,
+      "tags": [
+        "Financial Services"
+      ],
+      "summary": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Then Pennylane is the right place for you ! Our vision We "
+    },
+    {
+      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-bordeaux-gironde-landes-paris-88056",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Bordeaux / Gironde / Landes)",
+      "org": "Pennylane SAS",
+      "role": "marketing",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-bordeaux-gironde-landes-paris-88056",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798083615,
+      "tags": [
+        "Customer Success"
+      ],
+      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
+    },
+    {
+      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-normandie-nord-paris-463883",
+      "title": "Expert Support Technique et Comptable (Télétravail Normandie / Nord)",
+      "org": "Pennylane SAS",
+      "role": "marketing",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-normandie-nord-paris-463883",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798083615,
+      "tags": [
+        "Customer Success"
+      ],
+      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
+    },
+    {
+      "id": "arbeitnow:expert-support-technique-et-comptable-paris-5998",
+      "title": "Expert Support Technique et Comptable",
+      "org": "Pennylane SAS",
+      "role": "marketing",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-paris-5998",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798083615,
+      "tags": [
+        "Customer Success"
+      ],
+      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
+    },
+    {
+      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-grand-est-paris-57203",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Grand Est)",
+      "org": "Pennylane SAS",
+      "role": "marketing",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-grand-est-paris-57203",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798083615,
+      "tags": [
+        "Customer Success"
+      ],
+      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
+    },
+    {
+      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-auvergne-rhone-alpes-paca-paris-364233",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Auvergne Rhône Alpes & PACA)",
+      "org": "Pennylane SAS",
+      "role": "marketing",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-auvergne-rhone-alpes-paca-paris-364233",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798083615,
+      "tags": [
+        "Customer Success"
+      ],
+      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
+    },
+    {
+      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-bretagne-paris-208189",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Bretagne)",
+      "org": "Pennylane SAS",
+      "role": "marketing",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-bretagne-paris-208189",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798083615,
+      "tags": [
+        "Customer Success"
+      ],
+      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
+    },
+    {
+      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-pays-basque-et-bearn-paris-169271",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Pays Basque et Béarn)",
+      "org": "Pennylane SAS",
+      "role": "marketing",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-pays-basque-et-bearn-paris-169271",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798083615,
+      "tags": [
+        "Customer Success"
+      ],
+      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
+    },
+    {
+      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-occitanie-paris-254366",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Occitanie)",
+      "org": "Pennylane SAS",
+      "role": "marketing",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-occitanie-paris-254366",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798083615,
+      "tags": [
+        "Customer Success"
+      ],
+      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
+    },
+    {
+      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-limousin-dordogne-lot-et-garonne-paris-19330",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Limousin / Dordogne / Lot-et-Garonne)",
+      "org": "Pennylane SAS",
+      "role": "marketing",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-limousin-dordogne-lot-et-garonne-paris-19330",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798083615,
+      "tags": [
+        "Customer Success"
+      ],
+      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
+    },
+    {
+      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-charente-charente-maritime-deux-sevres-paris-43607",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Charente / Charente-Maritime / Deux-Sèvres)",
+      "org": "Pennylane SAS",
+      "role": "marketing",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-charente-charente-maritime-deux-sevres-paris-43607",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798083615,
+      "tags": [
+        "Customer Success"
+      ],
+      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
+    },
+    {
+      "id": "arbeitnow:remote-international-trail-data-contractor-france-295292",
+      "title": "International Trail Data Contractor, France",
+      "org": "Alltrails",
+      "role": "marketing",
+      "location": "REMOTE",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alltrails/remote-international-trail-data-contractor-france-295292",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798082827,
+      "tags": [
+        "Data Integrity"
+      ],
+      "summary": "About AllTrails AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the world’s largest outdoor community, with members and trails around the globe, and suppor"
     },
     {
       "id": "arbeitnow:senior-customer-success-managerin-50-100-remote-freelance-zurich-220996",
