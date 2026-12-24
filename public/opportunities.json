@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T06:20:44.028Z",
+  "updatedAt": "2026-12-24T18:54:31.916Z",
   "sourceCount": 2,
   "totalFetched": 312,
-  "relevantCount": 55,
+  "relevantCount": 52,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,495 +11,552 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:working-student-data-engineering-mlops-munich-363574",
-      "title": "Working Student – Data Engineering & MLOps (m/f/d)",
-      "org": "TYTAN Technologies GmbH",
-      "role": "training",
-      "location": "Munich, Bayern, Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/working-student-data-engineering-mlops-munich-363574",
+      "id": "arbeitnow:applied-ai-engineer-berlin-5119",
+      "title": "Applied AI Engineer",
+      "org": "Resonance",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/resonance/applied-ai-engineer-berlin-5119",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1798061514,
+      "postedAt": 1798126814,
       "tags": [
         "Engineering"
       ],
-      "summary": "The PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundaries, think big, and hold ourselves to the highest standard. Our mission and values guide everything we do, and we're l"
+      "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward engineers to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the ec"
     },
     {
-      "id": "arbeitnow:lead-data-scientist-cardiff-105856",
-      "title": "Lead Data Scientist",
-      "org": "Monzoreferrals",
+      "id": "arbeitnow:graduate-ai-transformation-lead-berlin-433792",
+      "title": "Graduate AI Transformation Lead",
+      "org": "Resonance",
       "role": "training",
-      "location": "Cardiff",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzoreferrals/lead-data-scientist-cardiff-105856",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-ai-transformation-lead-berlin-433792",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1798084524,
+      "postedAt": 1798126814,
       "tags": [
-        "Data"
+        "Transformation"
       ],
-      "summary": "&lt;h4&gt;📍London or Barcelona | UK remote | 💰 £95,000 to £130,000 + Incentive Awards tied to your performance +&lt;a href=\"https://monzo.com/careers/#benefits\"&gt; Benefits&lt;/a&gt;|&lt;a href=\"https://monzo.com/blog/technology\"&gt; Technology&lt;/a&gt; -&"
+      "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward graduates to join the first graduate cohort at Resonance in Berlin as AI Transformation Leads. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg C"
     },
     {
-      "id": "arbeitnow:lead-analytics-engineer-borrowing-cardiff-275287",
-      "title": "Lead Analytics Engineer, Borrowing",
-      "org": "Monzoreferrals",
+      "id": "arbeitnow:graduate-applied-ai-engineer-berlin-74945",
+      "title": "Graduate Applied AI Engineer",
+      "org": "Resonance",
       "role": "training",
-      "location": "Cardiff",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzoreferrals/lead-analytics-engineer-borrowing-cardiff-275287",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/resonance/graduate-applied-ai-engineer-berlin-74945",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1798084524,
+      "postedAt": 1798126814,
       "tags": [
-        "Data"
+        "Engineering"
       ],
-      "summary": "&lt;p&gt;📍London, Cardiff or Remote in the UK | 💰 £97,800 -125,000 + &lt;a href=\"https://monzo.com/careers/\"&gt;Benefits&lt;/a&gt; |&lt;a href=\"https://www.youtube.com/watch?v=U62l09nB0M4\"&gt; Hear from the team&lt;/a&gt; ✨&nbsp;&lt;/p&gt; &lt;p&gt;&lt;stron"
+      "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward graduates to join the first graduate cohort at Resonance in Berlin as Applied AI Engineers. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capi"
     },
     {
-      "id": "arbeitnow:data-science-manager-cardiff-103703",
-      "title": "Data Science Manager",
-      "org": "Monzoreferrals",
-      "role": "training",
-      "location": "Cardiff",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzoreferrals/data-science-manager-cardiff-103703",
+      "id": "arbeitnow:senior-ai-transformation-lead-berlin-410310",
+      "title": "Senior AI Transformation Lead",
+      "org": "Resonance",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-ai-transformation-lead-berlin-410310",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1798084524,
+      "postedAt": 1798126814,
       "tags": [
-        "Data"
+        "Transformation"
       ],
-      "summary": "&lt;h4&gt;📍London or UK remote | 💰 £100,000 to £130,000 + Incentive Awards tied to your performance +&lt;a href=\"https://monzo.com/careers/#benefits\"&gt; Benefits &lt;/a&gt;|&lt;a href=\"https://monzo.com/blog/technology\"&gt; Technology&lt;/a&gt; -&lt;a href="
+      "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward transformation leads to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI "
     },
     {
-      "id": "arbeitnow:engineering-manager-model-development-platform-london-367836",
-      "title": "Engineering Manager, Model Development Platform",
-      "org": "Wayve",
+      "id": "arbeitnow:ai-transformation-lead-berlin-445361",
+      "title": "AI Transformation Lead",
+      "org": "Resonance",
       "role": "training",
-      "location": "London, United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/engineering-manager-model-development-platform-london-367836",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/resonance/ai-transformation-lead-berlin-445361",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1798083613,
+      "postedAt": 1798126814,
       "tags": [
-        "AI Platform"
+        "Transformation"
       ],
-      "summary": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the t"
+      "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward transformation leads to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI "
     },
     {
-      "id": "arbeitnow:controls-engineer-london-226840",
-      "title": "Controls Engineer",
-      "org": "Wayve",
-      "role": "training",
-      "location": "London, United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/controls-engineer-london-226840",
+      "id": "arbeitnow:senior-applied-ai-engineer-berlin-79583",
+      "title": "Senior Applied AI Engineer",
+      "org": "Resonance",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-applied-ai-engineer-berlin-79583",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1798083613,
+      "postedAt": 1798126814,
       "tags": [
-        "AV Engineering"
+        "Engineering"
       ],
-      "summary": "Before the detail, here's the challenge you'd help us solve. We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the t"
+      "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward senior engineers to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into"
     },
     {
-      "id": "arbeitnow:senior-product-manager-consumer-lifecycle-london-256733",
-      "title": "Senior Product Manager - Consumer Lifecycle",
-      "org": "sumup",
+      "id": "arbeitnow:in-orbit-services-mechanical-architect-isos-host-munich-290960",
+      "title": "In-Orbit Services Mechanical Architect [ISOS Host]",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/in-orbit-services-mechanical-architect-isos-host-munich-290960",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798105216,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are seeking a talented and experienced Mechanical Architect to help us in our mission by owning the overall mechanical architecture of a robotic space station developed under the fram"
+    },
+    {
+      "id": "arbeitnow:mmod-protection-hardware-and-analysis-engineer-munich-81373",
+      "title": "MMOD Protection Hardware and Analysis Engineer",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mmod-protection-hardware-and-analysis-engineer-munich-81373",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798105216,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We want you as a talented MMOD Protection Hardware and Safety Engineer to support our mission by contributing to the end-to-end development, verification, and delivery of Nyx’s protectio"
+    },
+    {
+      "id": "arbeitnow:launcher-propulsion-system-architect-munich-36814",
+      "title": "Launcher Propulsion System Architect",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/launcher-propulsion-system-architect-munich-36814",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798105216,
+      "tags": [
+        "US & Future Programs"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are looking for a Propulsion System Architect to join our team in Munich, Germany. You will own the architecture of the main propulsion system: the feed, pressurisation, fill-and-drai"
+    },
+    {
+      "id": "arbeitnow:launcher-propulsion-functional-engineer-munich-464021",
+      "title": "Launcher Propulsion Functional Engineer",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/launcher-propulsion-functional-engineer-munich-464021",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798105216,
+      "tags": [
+        "US & Future Programs"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are looking for a Propulsion Functional Engineer to join our team in Munich, Germany. As part of the Propulsion System team, you will help define how the main propulsion system is lai"
+    },
+    {
+      "id": "arbeitnow:non-destructive-testing-technician-level-2-munich-182359",
+      "title": "Non-Destructive Testing Technician – Level 2",
+      "org": "The Exploration Company",
+      "role": "training",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/non-destructive-testing-technician-level-2-munich-182359",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798105216,
+      "tags": [
+        "MAIT"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are developing, producing and operating Nyx, a modular and reusable orbital vehicle designed to carry cargo and, in the longer term, potentially crew. To support the ramp-up of our pr"
+    },
+    {
+      "id": "arbeitnow:talent-operations-enablement-partner-germany-112091",
+      "title": "Talent Operations & Enablement Partner",
+      "org": "N8N",
+      "role": "training",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/n8n/talent-operations-enablement-partner-germany-112091",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798105214,
+      "tags": [
+        "People"
+      ],
+      "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back"
+    },
+    {
+      "id": "arbeitnow:project-manager-maritime-situational-awareness-msa-berlin-435621",
+      "title": "Project Manager - Maritime Situational Awareness (MSA) (d/f/m)",
+      "org": "Project Q",
+      "role": "training",
+      "location": "Berlin-Mitte",
+      "url": "https://www.arbeitnow.com/jobs/companies/project-q/project-manager-maritime-situational-awareness-msa-berlin-435621",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798094411,
+      "tags": [
+        "Programs"
+      ],
+      "summary": "About Project Q Project Q is a European defence tech company with offices in Munich and Berlin. We connect existing sensors, effectors and command systems – regardless of manufacturer – so that armed forces, security agencies and critical infrastructure operat"
+    },
+    {
+      "id": "arbeitnow:graduate-ai-transformation-lead-london-334716",
+      "title": "Graduate AI Transformation Lead",
+      "org": "Resonance",
       "role": "training",
       "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/sumup/senior-product-manager-consumer-lifecycle-london-256733",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/resonance/graduate-ai-transformation-lead-london-334716",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1798073723,
+      "postedAt": 1798126816,
       "tags": [
-        "Product & Design"
+        "Transformation"
       ],
-      "summary": "&lt;h1&gt;Senior Product Manager – Consumer Lifecycle&lt;/h1&gt; &lt;p&gt;&lt;strong&gt;Location:&lt;/strong&gt; London, United Kingdom&nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Employment type:&lt;/strong&gt; Permanent, full-time, Office first&lt;/p&gt; &lt;p&gt"
+      "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward graduates to join the first graduate cohort at Resonance as AI Transformation Leads. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to"
     },
     {
-      "id": "arbeitnow:director-partnerships-europe-457184",
-      "title": "Director Partnerships, Europe",
-      "org": "cloudbeds",
+      "id": "arbeitnow:graduate-applied-ai-engineer-london-8267",
+      "title": "Graduate Applied AI Engineer",
+      "org": "Resonance",
       "role": "training",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/resonance/graduate-applied-ai-engineer-london-8267",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798126816,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward graduates to join the first graduate cohort at Resonance as Applied AI Engineers. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to de"
+    },
+    {
+      "id": "arbeitnow:applied-ai-engineer-london-301075",
+      "title": "Applied AI Engineer",
+      "org": "Resonance",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/resonance/applied-ai-engineer-london-301075",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798126816,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward engineers to be part of our early team at Resonance. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the economy and "
+    },
+    {
+      "id": "arbeitnow:senior-applied-ai-engineer-london-276884",
+      "title": "Senior Applied AI Engineer",
+      "org": "Resonance",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/resonance/senior-applied-ai-engineer-london-276884",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798126816,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward senior engineers to be part of our early team at Resonance. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the econo"
+    },
+    {
+      "id": "arbeitnow:ai-transformation-lead-london-350907",
+      "title": "AI Transformation Lead",
+      "org": "Resonance",
+      "role": "training",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/resonance/ai-transformation-lead-london-350907",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798126816,
+      "tags": [
+        "Transformation"
+      ],
+      "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward transformation leads to be part of our early team at Resonance. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the e"
+    },
+    {
+      "id": "arbeitnow:senior-ai-transformation-lead-london-458176",
+      "title": "Senior AI Transformation Lead",
+      "org": "Resonance",
+      "role": "project",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/resonance/senior-ai-transformation-lead-london-458176",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798126815,
+      "tags": [
+        "Transformation"
+      ],
+      "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward transformation leads to be part of our early team at Resonance. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into the e"
+    },
+    {
+      "id": "arbeitnow:expansion-lead-france-london-305801",
+      "title": "Expansion Lead – France",
+      "org": "Spruce",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/expansion-lead-france-london-305801",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798116016,
+      "tags": [
+        "Commercial"
+      ],
+      "summary": "Getting homes off fossil fuels means fitting millions of heat pumps, solar panels and batteries, and every one has to be designed, sold and fitted by an installer. The assets themselves already work brilliantly, but getting them into homes is still slow, compl"
+    },
+    {
+      "id": "arbeitnow:founders-associate-germany-dach-london-253730",
+      "title": "Founder's Associate – Germany/DACH",
+      "org": "Spruce",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/founders-associate-germany-dach-london-253730",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798116016,
+      "tags": [
+        "Commercial"
+      ],
+      "summary": "In under three years, Spruce has become the number one platform for heat pump installers in the UK, and we've just added solar and batteries. Next: Germany. We're looking for someone to work with Jo, our founder and CEO, on launching us there: selling to our f"
+    },
+    {
+      "id": "arbeitnow:expansion-lead-germany-dach-london-214919",
+      "title": "Expansion Lead – Germany/DACH",
+      "org": "Spruce",
+      "role": "marketing",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/expansion-lead-germany-dach-london-214919",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798116016,
+      "tags": [
+        "Commercial"
+      ],
+      "summary": "In under three years, Spruce has become the number one platform for heat pump installers in the UK, and we've just added solar and batteries. Next: Germany. We're looking for the person who'll launch us there, win our first German installers and build the team"
+    },
+    {
+      "id": "arbeitnow:storm-test-bench-principal-engineer-bordeaux-334402",
+      "title": "Storm Test Bench Principal Engineer",
+      "org": "The Exploration Company",
+      "role": "project",
+      "location": "Bordeaux",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/storm-test-bench-principal-engineer-bordeaux-334402",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798105217,
+      "tags": [
+        "MAIT"
+      ],
+      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Here at The Exploration Company we are developing, producing, and operating Nyx, a modular and reusable space orbital vehicle that can eventually be refuelled in orbit, and which carries"
+    },
+    {
+      "id": "arbeitnow:strategic-sourcing-manager-fuel-cell-stack-nyon-282967",
+      "title": "Strategic Sourcing Manager, Fuel Cell Stack",
+      "org": "Eh Energy",
+      "role": "marketing",
+      "location": "Nyon",
+      "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/strategic-sourcing-manager-fuel-cell-stack-nyon-282967",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798126816,
+      "tags": [
+        "Supply Chain"
+      ],
+      "summary": "About EH Energy EH Energy is a rapidly growing fuel cell power platform delivering onsite power to data centers, defense and industry, and mobile power to the aviation and maritime sectors. Our fuel-agnostic proton exchange membrane (PEM) systems run on natura"
+    },
+    {
+      "id": "arbeitnow:remote-people-lead-283831",
+      "title": "People Lead",
+      "org": "Nebuly",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/nebuly/remote-people-lead-283831",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798116014,
+      "tags": [
+        "People"
+      ],
+      "summary": "Location: Remote, Europe Type: Full-time Level: Mid-Senior Reporting to: CEO About Nebuly Every large company is investing in AI agents. Ask what that money has returned, and most can’t tell you. Nebuly is the ROI platform for AI agents. We show companies whic"
+    },
+    {
+      "id": "arbeitnow:senior-product-manager-agent-tools-munich-394177",
+      "title": "Senior Product Manager: Agent Tools",
+      "org": "Constructor",
+      "role": "training",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-product-manager-agent-tools-munich-394177",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798116014,
+      "tags": [
+        "Product"
+      ],
+      "summary": "Senior Product Manager, Agent Tools About You You build tools for business users, such as merchandisers or category managers. You have shipped analytics, setup or review tools that people use every day without help from engineers. You know how AI agents make m"
+    },
+    {
+      "id": "arbeitnow:remote-implementation-manager-457451",
+      "title": "Implementation Manager",
+      "org": "Everfield",
+      "role": "marketing",
+      "location": "Germany - Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/everfield/remote-implementation-manager-457451",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798116013,
+      "tags": [
+        "ParkHere"
+      ],
+      "summary": "Über Everfield Everfield kauft, entwickelt und skaliert europäische Softwareunternehmen aus vertikalen Märkten und Spezialnischen und gibt ihnen die Werkzeuge an die Hand, um den nächsten Schritt zu gehen. Unsere Mission ist es, Ambitionen zu fördern, Wachstum"
+    },
+    {
+      "id": "arbeitnow:remote-social-lead-330062",
+      "title": "Social Lead",
+      "org": "Rillet",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/rillet/remote-social-lead-330062",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798105224,
+      "tags": [
+        "GTM"
+      ],
+      "summary": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams. We help companies au"
+    },
+    {
+      "id": "arbeitnow:remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
+      "title": "Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)",
+      "org": "Camunda",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798105216,
+      "tags": [
+        "Finance"
+      ],
+      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterpr"
+    },
+    {
+      "id": "arbeitnow:senior-lead-ai-engineer-remote-uk-london-479023",
+      "title": "Senior/Lead AI Engineer - Remote (UK)",
+      "org": "Mimica",
+      "role": "marketing",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mimica/senior-lead-ai-engineer-remote-uk-london-479023",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798126815,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "What we are building Mimica is an AI-powered process intelligence platform enabling enterprises and individuals to reclaim their most precious resource: time. We've all seen repetitive tasks and redundant processes quietly drain productivity and creativity. No"
+    },
+    {
+      "id": "arbeitnow:senior-lead-ai-engineer-remote-europe-201858",
+      "title": "Senior/Lead AI Engineer - Remote (Europe)",
+      "org": "Mimica",
+      "role": "marketing",
+      "location": "Europe",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mimica/senior-lead-ai-engineer-remote-europe-201858",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798126815,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "What we are building Mimica is an AI-powered process intelligence platform enabling enterprises and individuals to reclaim their most precious resource: time. We've all seen repetitive tasks and redundant processes quietly drain productivity and creativity. No"
+    },
+    {
+      "id": "arbeitnow:principal-java-engineer-distributed-systems-serverless-elasticsearch-234008",
+      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "org": "Elastic",
+      "role": "marketing",
       "location": "Location not specified",
-      "url": "https://www.arbeitnow.fr/jobs/companies/cloudbeds/director-partnerships-europe-457184",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/principal-java-engineer-distributed-systems-serverless-elasticsearch-234008",
       "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798073726,
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798116921,
       "tags": [
-        "Strategic Partnerships"
+        "Platform - Elasticsearch"
       ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p data-path-to-node=\"0\"&gt;&lt;strong data-path-to-node=\"0\" data-index-in-node=\"0\"&gt;What Makes Cloudbeds Unique&lt;/strong&gt;&lt;/p&gt; &lt;p data-path-to-node=\"1\"&gt;At &lt;a href=\"https://www.cloudbeds.com/\"&gt;Cloudbe"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by m"
     },
     {
-      "id": "arbeitnow:growth-engineer-recruiting-people-paris-30084",
-      "title": "Growth Engineer, Recruiting & People",
-      "org": "Genesis",
-      "role": "project",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/genesis/growth-engineer-recruiting-people-paris-30084",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798072813,
-      "tags": [
-        "Talent & People"
-      ],
-      "summary": "About the role Genesis brings together AI research, simulation, and robotics to build general-purpose robots that can work in the real world. Our mission is to unlock unlimited physical labor. Our ability to grow depends on how well we find exceptional people,"
-    },
-    {
-      "id": "arbeitnow:enterprise-customer-success-paris-france-233836",
-      "title": "Enterprise Customer Success",
-      "org": "2501",
-      "role": "project",
+      "id": "arbeitnow:remote-platform-devops-sre-engineer-paris-322007",
+      "title": "Platform / DevOps / SRE Engineer",
+      "org": "European Dynamics",
+      "role": "hr",
       "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/2501/enterprise-customer-success-paris-france-233836",
+      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-platform-devops-sre-engineer-paris-322007",
       "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798072812,
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798132804,
       "tags": [
-        "Sales"
+        "Computer Software",
+        "PRD",
+        "Remote"
       ],
-      "summary": "About 2501 2501 builds autonomous AI agents that operate directly in the shell to complete real production tasks - not just synthetic evals. We treat LLMs as pluggable brains, mixing open‑source and flagship models to get the best result. By fusing their outpu"
+      "summary": "We currently have a vacancy for a Platform / DevOps / SRE Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of t"
     },
     {
-      "id": "arbeitnow:solution-architect-paris-france-160",
-      "title": "Solution Architect",
-      "org": "2501",
-      "role": "project",
+      "id": "arbeitnow:remote-data-engineer-paris-60367",
+      "title": "Data Engineer",
+      "org": "European Dynamics",
+      "role": "hr",
       "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/2501/solution-architect-paris-france-160",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798072812,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "About 2501 2501 builds autonomous AI agents that operate directly in the shell to complete real production tasks - not just synthetic evals. We treat LLMs as pluggable brains, mixing open‑source and flagship models to get the best result. By fusing their outpu"
-    },
-    {
-      "id": "arbeitnow:remote-test-automation-engineer-with-devops-skills-germany-91275",
-      "title": "Test Automation Engineer with DevOps Skills (m/f/d)",
-      "org": "Fioneer",
-      "role": "marketing",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
+      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798082414,
+      "postedAt": 1798132804,
       "tags": [
-        "Information Technology and Services",
-        "Banking",
+        "Computer Software",
+        "PRD",
         "Remote"
       ],
-      "summary": "Innovation is and will always be the core of SAP Fioneer, and it is the promise of why we were spun out of SAP: agility, innovation, and delivery. SAP Fioneer builds on a heritage of outstanding technology and a deep understanding of corporate and consumer dem"
-    },
-    {
-      "id": "arbeitnow:remote-full-stack-developer-java-react-357658",
-      "title": "Full Stack Developer - Java & React (f/m/d)",
-      "org": "ecosio",
-      "role": "marketing",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798073726,
-      "tags": [
-        "Web App Development"
-      ],
-      "summary": "&lt;div&gt; &lt;h2 class=\"title\"&gt;Company Description&lt;/h2&gt; &lt;/div&gt; &lt;div class=\"wysiwyg\"&gt; &lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (ED"
-    },
-    {
-      "id": "arbeitnow:remote-incident-response-lead-139514",
-      "title": "Incident Response Lead",
-      "org": "Artemis",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-incident-response-lead-139514",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798072811,
-      "tags": [
-        "Security"
-      ],
-      "summary": "Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves in an era where AI is fighting AI on the cyber battlefield. Our platform brings a new approach to the $100B security operations market. It builds a live model of eac"
-    },
-    {
-      "id": "arbeitnow:remote-staff-ai-software-engineer-318607",
-      "title": "Staff AI Software Engineer",
-      "org": "Matchmatch",
-      "role": "project",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/remote-staff-ai-software-engineer-318607",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798072811,
-      "tags": [
-        "Software Development"
-      ],
-      "summary": "Role We are looking for a software engineer to own the creation, design, and maintenance of agentic systems within the company. The role will require the candidate to apply the latest advancements in AI to build a fully agentic user experience on top of the co"
-    },
-    {
-      "id": "arbeitnow:senior-solutions-consultant-value-engineering-berlin-60870",
-      "title": "Senior Solutions Consultant (Value Engineering) (m/w/d)",
-      "org": "SPREAD GmbH",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-solutions-consultant-value-engineering-berlin-60870",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798068631,
-      "tags": [
-        "Remote",
-        "Consulting",
-        "Engineering"
-      ],
-      "summary": "Kurzbeschreibung Als Senior Solutions Consultant/Value Engineer bist du die entscheidende Schnittstelle zwischen Kundenbedarf, Lösungsstrategie und Plattformkompetenz. Du arbeitest mit Kunden aus der Verteidigungsindustrie, dem Automotive-Bereich und weiteren "
-    },
-    {
-      "id": "arbeitnow:senior-product-marketing-manager-berlin-306418",
-      "title": "Senior Product Marketing Manager (f/m/d)",
-      "org": "SPREAD GmbH",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-product-marketing-manager-berlin-306418",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798080440,
-      "tags": [
-        "Remote",
-        "Marketing Manager"
-      ],
-      "summary": "Short Description SPREAD builds engineering intelligence for the world's most complex products. Our AI-native platform gives automotive OEMs, defense primes, and industrial manufacturers a single source of product truth so engineering teams can make confident "
-    },
-    {
-      "id": "arbeitnow:remote-ai-engineer-berlin-184216",
-      "title": "AI Engineer (m/w/d)",
-      "org": "Natuvion GmbH",
-      "role": "project",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-ai-engineer-berlin-184216",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798061509,
-      "tags": [
-        "Product Development",
-        "Remote"
-      ],
-      "summary": "Wir suchen eine Persönlichkeit, die KI-Systeme entwickelt, die im Produktivbetrieb echten Mehrwert schaffen (nicht nur in Demos), und die bereits mit Retrieval- oder agentenbasierten Ansätzen auf Unternehmensdaten gearbeitet hat. Bei Natuvion übertragen wir ge"
-    },
-    {
-      "id": "arbeitnow:senior-product-engineer-ai-remote-berlin-59075",
-      "title": "(Senior) Product Engineer – AI (m/f/d) – Remote",
-      "org": "MAIA",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-59075",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798056045,
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "summary": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a technical level, this"
-    },
-    {
-      "id": "arbeitnow:senior-software-engineer-ai-remote-berlin-3009",
-      "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
-      "org": "MAIA",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-3009",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798056045,
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "summary": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a technical level, this"
-    },
-    {
-      "id": "arbeitnow:senior-ai-engineer-remote-berlin-29246",
-      "title": "(Senior) AI Engineer (m/f/d) – Remote",
-      "org": "MAIA",
-      "role": "training",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-29246",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798056045,
-      "tags": [
-        "Remote",
-        "Data Scientist"
-      ],
-      "summary": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a technical level, this"
-    },
-    {
-      "id": "arbeitnow:remote-senior-solutions-engineer-dach-481101",
-      "title": "Senior Solutions Engineer - DACH",
-      "org": "Amplitude",
-      "role": "training",
-      "location": "Remote-Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/amplitude/remote-senior-solutions-engineer-dach-481101",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798051217,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "Amplitude is the leading AI analytics platform, helping over 5,200 customers—including Atlassian, Burger King, NBCUniversal, and Square—build better products and digital experiences. With powerful AI Agents embedded across our platform, teams can analyze, test"
-    },
-    {
-      "id": "arbeitnow:remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736",
-      "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
-      "org": "Cloudfactory",
-      "role": "marketing",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798050007,
-      "tags": [
-        "Information Technology and Services",
-        "Operations",
-        "Remote"
-      ],
-      "summary": "Who we are At CloudFactory, we are a mission-driven team passionate about unlocking the disruptive potential of AI for the world. By combining advanced technology with a global network of talented experts, we make unusable data usable and inference reliable an"
-    },
-    {
-      "id": "arbeitnow:remote-full-stack-developer-java-react-262610",
-      "title": "Full Stack Developer - Java & React (f/m/d)",
-      "org": "ecosio",
-      "role": "marketing",
-      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-full-stack-developer-java-react-262610",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798073726,
-      "tags": [
-        "Web App Development"
-      ],
-      "summary": "&lt;div&gt; &lt;h2 class=\"title\"&gt;Company Description&lt;/h2&gt; &lt;/div&gt; &lt;div class=\"wysiwyg\"&gt; &lt;p&gt;ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (ED"
-    },
-    {
-      "id": "arbeitnow:remote-strategic-pursuits-account-executive-uki-362684",
-      "title": "Strategic Pursuits Account Executive, UKI",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-strategic-pursuits-account-executive-uki-362684",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798073726,
-      "tags": [
-        "EMEA - Enterprise"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-staff-product-designer-ai-models-304375",
-      "title": "Staff Product Designer, AI Models",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-designer-ai-models-304375",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798073726,
-      "tags": [
-        "Product Design"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-staff-product-designer-ai-automations-and-events-190417",
-      "title": "Staff Product Designer, AI Automations and Events",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-designer-ai-automations-and-events-190417",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798073726,
-      "tags": [
-        "Product Design"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-staff-backend-engineer-go-async-137904",
-      "title": "Staff Backend Engineer (Go), Async",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-backend-engineer-go-async-137904",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798073726,
-      "tags": [
-        "Architecture Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-engineering-manager-trigger-and-catalogue-284809",
-      "title": "Engineering Manager, Trigger and Catalogue",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-trigger-and-catalogue-284809",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798073726,
-      "tags": [
-        "Architecture Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-counsel-senior-compliance-specialist-376527",
-      "title": "Counsel, Senior Compliance Specialist",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-counsel-senior-compliance-specialist-376527",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798073726,
-      "tags": [
-        "Legal"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
+      "summary": "We currently have a vacancy for a Data Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that wil"
     },
     {
       "id": "arbeitnow:lead-kyb-kyc-escalation-officer-lod2-paris-300902",
@@ -582,116 +639,20 @@
       "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
     },
     {
-      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-auvergne-rhone-alpes-paca-paris-364233",
-      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Auvergne Rhône Alpes & PACA)",
-      "org": "Pennylane SAS",
+      "id": "arbeitnow:principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
+      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "org": "Elastic",
       "role": "marketing",
-      "location": "All France (remote)",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-auvergne-rhone-alpes-paca-paris-364233",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798083615,
+      "postedAt": 1798116921,
       "tags": [
-        "Customer Success"
+        "Platform - Elasticsearch"
       ],
-      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
-    },
-    {
-      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-bretagne-paris-208189",
-      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Bretagne)",
-      "org": "Pennylane SAS",
-      "role": "marketing",
-      "location": "All France (remote)",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-bretagne-paris-208189",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798083615,
-      "tags": [
-        "Customer Success"
-      ],
-      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
-    },
-    {
-      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-pays-basque-et-bearn-paris-169271",
-      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Pays Basque et Béarn)",
-      "org": "Pennylane SAS",
-      "role": "marketing",
-      "location": "All France (remote)",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-pays-basque-et-bearn-paris-169271",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798083615,
-      "tags": [
-        "Customer Success"
-      ],
-      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
-    },
-    {
-      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-occitanie-paris-254366",
-      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Occitanie)",
-      "org": "Pennylane SAS",
-      "role": "marketing",
-      "location": "All France (remote)",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-occitanie-paris-254366",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798083615,
-      "tags": [
-        "Customer Success"
-      ],
-      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
-    },
-    {
-      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-limousin-dordogne-lot-et-garonne-paris-19330",
-      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Limousin / Dordogne / Lot-et-Garonne)",
-      "org": "Pennylane SAS",
-      "role": "marketing",
-      "location": "All France (remote)",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-limousin-dordogne-lot-et-garonne-paris-19330",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798083615,
-      "tags": [
-        "Customer Success"
-      ],
-      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
-    },
-    {
-      "id": "arbeitnow:expert-support-technique-et-comptable-teletravail-complet-possible-charente-charente-maritime-deux-sevres-paris-43607",
-      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Charente / Charente-Maritime / Deux-Sèvres)",
-      "org": "Pennylane SAS",
-      "role": "marketing",
-      "location": "All France (remote)",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-charente-charente-maritime-deux-sevres-paris-43607",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798083615,
-      "tags": [
-        "Customer Success"
-      ],
-      "summary": "Tu as une solide expérience en comptabilité et tu aimes comprendre comment fonctionnent les outils SaaS ? Tu souhaites intervenir sur des problématiques complexes, à la frontière entre métier, produit et technologie ? Rejoins Pennylane en tant qu’Expert·e Supp"
-    },
-    {
-      "id": "arbeitnow:remote-international-trail-data-contractor-france-295292",
-      "title": "International Trail Data Contractor, France",
-      "org": "Alltrails",
-      "role": "marketing",
-      "location": "REMOTE",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alltrails/remote-international-trail-data-contractor-france-295292",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798082827,
-      "tags": [
-        "Data Integrity"
-      ],
-      "summary": "About AllTrails AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the world’s largest outdoor community, with members and trails around the globe, and suppor"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by m"
     },
     {
       "id": "arbeitnow:senior-customer-success-managerin-50-100-remote-freelance-zurich-220996",
@@ -711,56 +672,20 @@
       "summary": "Imnoo ist ein Hightech-AI-Softwareunternehmen mit einer klaren Mission: Wir automatisieren und revolutionieren Kalkulations- und Angebotsprozesse in der Fertigungsindustrie . Mit Pioniergeist, modernster KI-Technologie und tiefem Branchenverständnis unterstütz"
     },
     {
-      "id": "arbeitnow:remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
-      "title": "AI CAD CAM IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
-      "org": "Imnoo AG",
-      "role": "project",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
+      "id": "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-354601",
+      "title": "Senior Product Designer (Remote in Europe)",
+      "org": "Finom",
+      "role": "marketing",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-354601",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798050690,
+      "postedAt": 1798093643,
       "tags": [
-        "Software Department",
-        "Remote"
+        "Product Design"
       ],
-      "summary": "For over 10 years at Imnoo at Imnoo, we are bridging the gap between applied artificial intelligence and heavy industrial machinery. We aren't just riding the recent AI wave, we have been deeply rooted in machine learning and statistical analysis for 10 years,"
-    },
-    {
-      "id": "arbeitnow:machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
-      "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
-      "org": "Imnoo AG",
-      "role": "training",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798050690,
-      "tags": [
-        "Software Department",
-        "Remote"
-      ],
-      "summary": "Geometry with consequences. Deep learning on 3D CAD data where correctness translates into steel and aluminum, not pixels. The ultimate tinkerer's playground. Physical machines, shop floors, and modern cloud architectures all in one stack. Tangible impact. You"
-    },
-    {
-      "id": "arbeitnow:data-engineer-azure-databricks-data-lakehouse-zurich-448388",
-      "title": "Data Engineer – Azure Databricks / Data Lakehouse",
-      "org": "Coopers Group AG",
-      "role": "project",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798023641,
-      "tags": [
-        "Remote",
-        "Data Processing",
-        "Data Engineer"
-      ],
-      "summary": "................ Für unseren Kunden in Österreich (Remote) , suchen wir eine:n erfahrene:n Data Engineer – Azure Databricks / Data Lakehouse. Deine Aufgaben: Weiterentwicklung und Optimierung einer modernen Data-Lakehouse-Plattform auf Basis von Azure Databric"
+      "summary": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking "
     },
     {
       "id": "arbeitnow:remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
@@ -938,6 +863,22 @@
         "UI/UX"
       ],
       "summary": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our "
+    },
+    {
+      "id": "arbeitnow:senior-product-manager-berlin-432797",
+      "title": "Senior Product Manager",
+      "org": "Pergolux",
+      "role": "marketing",
+      "location": "Berlin | Global Team",
+      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/senior-product-manager-berlin-432797",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798105215,
+      "tags": [
+        "E-Commerce"
+      ],
+      "summary": "As a Senior Product Manager (m/w/d), you will own eCommerce storefront initiatives end to end, from concept and discovery through launch and optimization, with a global scope across PERGOLUX markets. You will define product solutions, scope, and success metric"
     },
     {
       "id": "remotive:2091138",
