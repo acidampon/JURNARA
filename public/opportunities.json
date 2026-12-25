@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T06:23:11.874Z",
+  "updatedAt": "2026-12-25T18:48:47.211Z",
   "sourceCount": 2,
   "totalFetched": 312,
-  "relevantCount": 44,
+  "relevantCount": 37,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -123,150 +123,6 @@
       "summary": "TLDR: We’re looking for top 1%, high agency, AI-forward senior engineers to be part of our early team at Resonance in Berlin. We have recently raised one of the largest ever European seed rounds, with investment from Anthropic and Hg Capital, to deploy AI into"
     },
     {
-      "id": "arbeitnow:in-orbit-services-mechanical-architect-isos-host-munich-290960",
-      "title": "In-Orbit Services Mechanical Architect [ISOS Host]",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/in-orbit-services-mechanical-architect-isos-host-munich-290960",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798105216,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are seeking a talented and experienced Mechanical Architect to help us in our mission by owning the overall mechanical architecture of a robotic space station developed under the fram"
-    },
-    {
-      "id": "arbeitnow:mmod-protection-hardware-and-analysis-engineer-munich-81373",
-      "title": "MMOD Protection Hardware and Analysis Engineer",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mmod-protection-hardware-and-analysis-engineer-munich-81373",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798105216,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We want you as a talented MMOD Protection Hardware and Safety Engineer to support our mission by contributing to the end-to-end development, verification, and delivery of Nyx’s protectio"
-    },
-    {
-      "id": "arbeitnow:launcher-propulsion-system-architect-munich-36814",
-      "title": "Launcher Propulsion System Architect",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/launcher-propulsion-system-architect-munich-36814",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798105216,
-      "tags": [
-        "US & Future Programs"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are looking for a Propulsion System Architect to join our team in Munich, Germany. You will own the architecture of the main propulsion system: the feed, pressurisation, fill-and-drai"
-    },
-    {
-      "id": "arbeitnow:launcher-propulsion-functional-engineer-munich-464021",
-      "title": "Launcher Propulsion Functional Engineer",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/launcher-propulsion-functional-engineer-munich-464021",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798105216,
-      "tags": [
-        "US & Future Programs"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are looking for a Propulsion Functional Engineer to join our team in Munich, Germany. As part of the Propulsion System team, you will help define how the main propulsion system is lai"
-    },
-    {
-      "id": "arbeitnow:non-destructive-testing-technician-level-2-munich-182359",
-      "title": "Non-Destructive Testing Technician – Level 2",
-      "org": "The Exploration Company",
-      "role": "training",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/non-destructive-testing-technician-level-2-munich-182359",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798105216,
-      "tags": [
-        "MAIT"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are developing, producing and operating Nyx, a modular and reusable orbital vehicle designed to carry cargo and, in the longer term, potentially crew. To support the ramp-up of our pr"
-    },
-    {
-      "id": "arbeitnow:talent-operations-enablement-partner-germany-112091",
-      "title": "Talent Operations & Enablement Partner",
-      "org": "N8N",
-      "role": "training",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/n8n/talent-operations-enablement-partner-germany-112091",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798105214,
-      "tags": [
-        "People"
-      ],
-      "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back"
-    },
-    {
-      "id": "arbeitnow:senior-machine-learning-manager-borrowing-cardiff-495532",
-      "title": "Senior Machine Learning Manager, Borrowing",
-      "org": "Monzo",
-      "role": "training",
-      "location": "Cardiff",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/senior-machine-learning-manager-borrowing-cardiff-495532",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798160115,
-      "tags": [
-        "Borrowing"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;&lt;em&gt;🚀 We’re on a mission to make money work for everyone.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;We’re waving goodbye to the complicated and confusing ways of traditional banking.&lt;/p&gt; &"
-    },
-    {
-      "id": "arbeitnow:senior-engineering-manager-cardiff-308753",
-      "title": "Senior Engineering Manager",
-      "org": "Monzo",
-      "role": "training",
-      "location": "Cardiff",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/senior-engineering-manager-cardiff-308753",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798160115,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;&lt;em&gt;🚀 We’re on a mission to make money work for everyone.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;We’re waving goodbye to the complicated and confusing ways of traditional banking.&lt;/p&gt; &"
-    },
-    {
-      "id": "arbeitnow:storm-test-bench-principal-engineer-bordeaux-334402",
-      "title": "Storm Test Bench Principal Engineer",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Bordeaux",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/storm-test-bench-principal-engineer-bordeaux-334402",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798105217,
-      "tags": [
-        "MAIT"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Here at The Exploration Company we are developing, producing, and operating Nyx, a modular and reusable space orbital vehicle that can eventually be refuelled in orbit, and which carries"
-    },
-    {
       "id": "arbeitnow:strategic-sourcing-manager-fuel-cell-stack-nyon-282967",
       "title": "Strategic Sourcing Manager, Fuel Cell Stack",
       "org": "Eh Energy",
@@ -295,6 +151,125 @@
       "postedAt": 1798158692,
       "tags": [],
       "summary": "Forward Deployed Engineer Location: Amsterdam (hybrid) · Employment type: full-time (40 h/week) · Seniority: Senior Consultant to Manager (minimum 5 years’ work experience) · Visa sponsorship available A little bit about us Riverflex was founded in Amsterdam a"
+    },
+    {
+      "id": "arbeitnow:senior-paid-social-manager-meta-ads-berlin-133294",
+      "title": "Senior Paid Social Manager – Meta Ads (m/w/d)",
+      "org": "frisk Media GmbH",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/frisk-media-gmbh/senior-paid-social-manager-meta-ads-berlin-133294",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798214451,
+      "tags": [
+        "Remote",
+        "Online Marketing"
+      ],
+      "summary": "frisk Media · 100 % Remote (Deutschland) · Vollzeit · 60.000 – 70.000 € brutto/Jahr · ab sofort Du kannst Meta. Und du kannst es erklären. Accounts optimieren können viele. Unsere Kund:innen brauchen jemanden, der versteht, was im Account passiert, die Potenzi"
+    },
+    {
+      "id": "arbeitnow:remote-enterprise-account-executive-fr-bnl-se-berlin-265826",
+      "title": "Enterprise Account Executive - FR/BNL/SE (m/f/x)",
+      "org": "Makersite GmbH",
+      "role": "marketing",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-265826",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798212690,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "summary": "Account Executive (m/f/x) (French Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: France / Benelux / Southern Europe Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. A"
+    },
+    {
+      "id": "arbeitnow:remote-enterprise-account-executive-uki-nordics-berlin-275978",
+      "title": "Enterprise Account Executive - UKI/Nordics (m/f/x)",
+      "org": "Makersite GmbH",
+      "role": "marketing",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-275978",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798212690,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "summary": "Account Executive (m/f/x) (English Speaking) Location: EU (Remote) Comp: 120k EUR base Territories: UKI/Nordics Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform "
+    },
+    {
+      "id": "arbeitnow:remote-ai-solution-architect-nurnberg-mittelfranken-68916",
+      "title": "AI Solution Architect (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "training",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-68916",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798212688,
+      "tags": [
+        "Customer Cluster Environment",
+        "Transportation & Energy",
+        "Remote"
+      ],
+      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
+    },
+    {
+      "id": "arbeitnow:remote-senior-oracle-data-engineer-karlsruhe-133997",
+      "title": "Senior Oracle Data Engineer (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798212688,
+      "tags": [
+        "Customer Cluster Finance",
+        "Remote"
+      ],
+      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
+    },
+    {
+      "id": "arbeitnow:remote-director-consulting-public-sector-karlsruhe-303851",
+      "title": "Director Consulting Public Sector (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-director-consulting-public-sector-karlsruhe-303851",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798212688,
+      "tags": [
+        "Core Cluster Sales",
+        "Remote"
+      ],
+      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
+    },
+    {
+      "id": "arbeitnow:customer-success-team-lead-german-speaking-berlin-365133",
+      "title": "Customer Success Team Lead (German-speaking)",
+      "org": "Secfix",
+      "role": "marketing",
+      "location": "Remote - Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/secfix/customer-success-team-lead-german-speaking-berlin-365133",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798202421,
+      "tags": [
+        "Customer Success"
+      ],
+      "summary": "Remote within EU time zones · Fluent German and English required At Secfix, we're at the forefront of automating security compliance in Europe. We help companies get and stay ISO 27001, GDPR, TISAX, and SOC 2 fast and easy and reduce hundreds of hours of manua"
     },
     {
       "id": "arbeitnow:remote-junior-campaign-manager-influencer-marketing-cpg-freelance-german-based-100307",
@@ -415,138 +390,88 @@
       "summary": "This role is for one of our clients Location Requirements: Australia, France, Germany, Japan, South Korea, Spain, United Kingdom, United States Role Type: Independent Contractor Work Arrangement: Fully Remote Compensation: $100–$140 per hour Commitment: Flexib"
     },
     {
-      "id": "arbeitnow:remote-people-lead-283831",
-      "title": "People Lead",
-      "org": "Nebuly",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/nebuly/remote-people-lead-283831",
+      "id": "arbeitnow:remote-responsable-reseau-retail-f-h-paris-2452",
+      "title": "Responsable Réseau retail F/H",
+      "org": "RH Partners",
+      "role": "project",
+      "location": "Poste à distance",
+      "url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/remote-responsable-reseau-retail-f-h-paris-2452",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798116014,
+      "postedAt": 1798191114,
       "tags": [
-        "People"
-      ],
-      "summary": "Location: Remote, Europe Type: Full-time Level: Mid-Senior Reporting to: CEO About Nebuly Every large company is investing in AI agents. Ask what that money has returned, and most can’t tell you. Nebuly is the ROI platform for AI agents. We show companies whic"
-    },
-    {
-      "id": "arbeitnow:senior-product-manager-agent-tools-munich-394177",
-      "title": "Senior Product Manager: Agent Tools",
-      "org": "Constructor",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-product-manager-agent-tools-munich-394177",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798116014,
-      "tags": [
-        "Product"
-      ],
-      "summary": "Senior Product Manager, Agent Tools About You You build tools for business users, such as merchandisers or category managers. You have shipped analytics, setup or review tools that people use every day without help from engineers. You know how AI agents make m"
-    },
-    {
-      "id": "arbeitnow:remote-implementation-manager-457451",
-      "title": "Implementation Manager",
-      "org": "Everfield",
-      "role": "marketing",
-      "location": "Germany - Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/everfield/remote-implementation-manager-457451",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798116013,
-      "tags": [
-        "ParkHere"
-      ],
-      "summary": "Über Everfield Everfield kauft, entwickelt und skaliert europäische Softwareunternehmen aus vertikalen Märkten und Spezialnischen und gibt ihnen die Werkzeuge an die Hand, um den nächsten Schritt zu gehen. Unsere Mission ist es, Ambitionen zu fördern, Wachstum"
-    },
-    {
-      "id": "arbeitnow:remote-social-lead-330062",
-      "title": "Social Lead",
-      "org": "Rillet",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/rillet/remote-social-lead-330062",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798105224,
-      "tags": [
-        "GTM"
-      ],
-      "summary": "What We Do Rillet serves accounting and finance teams, the financial brains of their companies. Our job is to help them run the numbers with impossible speed, accuracy, and insight. Rillet is the Agentic ERP built for modern finance teams. We help companies au"
-    },
-    {
-      "id": "arbeitnow:remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
-      "title": "Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)",
-      "org": "Camunda",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798105216,
-      "tags": [
-        "Finance"
-      ],
-      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterpr"
-    },
-    {
-      "id": "arbeitnow:remote-ai-translation-quality-reviewer-french-italian-independent-contractor-france-356286",
-      "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
-      "org": "Cloudfactory",
-      "role": "marketing",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-france-356286",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798143619,
-      "tags": [
-        "Information Technology and Services",
-        "Operations",
+        "Commerce et Vente",
         "Remote"
       ],
-      "summary": "Who we are At CloudFactory, we are a mission-driven team passionate about unlocking the disruptive potential of AI for the world. By combining advanced technology with a global network of talented experts, we make unusable data usable and inference reliable an"
+      "summary": "Poste basé à Paris / Île-de-France, en home office ou possibilité d'un espace de travail partagé CDI - A partir de 55 K€ de fixe + variable + voiture de fonction Maison française de chocolat premium , Yves Thuriès imagine, fabrique et commercialise ses créatio"
     },
     {
-      "id": "arbeitnow:remote-platform-devops-sre-engineer-paris-322007",
-      "title": "Platform / DevOps / SRE Engineer",
-      "org": "European Dynamics",
-      "role": "hr",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-platform-devops-sre-engineer-paris-322007",
+      "id": "arbeitnow:remote-clinical-account-manager-h-f-dispositif-medical-innovant-obstetrique-nord-est-france-annecy-274241",
+      "title": "CLINICAL ACCOUNT MANAGER (H/F) Dispositif médical innovant – Obstétrique - Nord-Est France",
+      "org": "Maternal Newborn Health Innovations",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.fr/jobs/companies/maternal-newborn-health-innovations/remote-clinical-account-manager-h-f-dispositif-medical-innovant-obstetrique-nord-est-france-annecy-274241",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798132804,
+      "postedAt": 1798180289,
       "tags": [
-        "Computer Software",
-        "PRD",
+        "Commercial",
         "Remote"
       ],
-      "summary": "We currently have a vacancy for a Platform / DevOps / SRE Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of t"
+      "summary": "Votre mission MNHI a lancé en France le OdonAssist™ device, un dispositif médical pour l'accouchement assisté. Nous recrutons un(e) Clinical Account Manager pour piloter le développement commercial et favoriser l'adoption de l'OdonAssist™ device dans le Nord-E"
     },
     {
-      "id": "arbeitnow:remote-data-engineer-paris-60367",
-      "title": "Data Engineer",
-      "org": "European Dynamics",
-      "role": "hr",
-      "location": "Paris, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
+      "id": "arbeitnow:remote-clinical-account-manager-h-f-dispositif-medical-innovant-obstetrique-ouest-france-nantes-331714",
+      "title": "CLINICAL ACCOUNT MANAGER (H/F) Dispositif médical innovant – Obstétrique - Ouest France",
+      "org": "Maternal Newborn Health Innovations",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.fr/jobs/companies/maternal-newborn-health-innovations/remote-clinical-account-manager-h-f-dispositif-medical-innovant-obstetrique-ouest-france-nantes-331714",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798132804,
+      "postedAt": 1798180289,
       "tags": [
-        "Computer Software",
-        "PRD",
+        "Commercial",
         "Remote"
       ],
-      "summary": "We currently have a vacancy for a Data Engineer fluent in English, to offer his/her services as an expert remotely (within EU) . In the context of the first assignment, the successful candidate will be integrated in the Development team of the company that wil"
+      "summary": "Votre mission MNHI a lancé en France le OdonAssist™ device, un dispositif médical pour l'accouchement assisté. Nous recrutons un(e) Clinical Account Manager pour piloter le développement commercial et favoriser l'adoption de l'OdonAssist™ device dans l’Ouest: "
+    },
+    {
+      "id": "arbeitnow:senior-backend-ai-engineer-remote-zurich-252480",
+      "title": "Senior Backend & AI Engineer (Remote)",
+      "org": "Scalera",
+      "role": "project",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/scalera/senior-backend-ai-engineer-remote-zurich-252480",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798202422,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "This role is open only to candidates living in the EU or EEA. We can't consider applications from other locations. If you've built something before, start here The hardest part of a startup usually isn't the code. It's finding customers who really need what yo"
+    },
+    {
+      "id": "arbeitnow:founder-associate-intern-ai-first-startup-zurich-432965",
+      "title": "Founder Associate Intern (AI-First Startup)",
+      "org": "HeyEla AI AG",
+      "role": "marketing",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/heyela-ai-ag/founder-associate-intern-ai-first-startup-zurich-432965",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798200050,
+      "tags": [
+        "Remote",
+        "Business Operations"
+      ],
+      "summary": "About HeyEla HeyEla is a Swiss AI platform for boards and management teams. It records meetings, transcribes them automatically, even in Swiss German, and turns them into minutes, decisions and tasks. More than 80 organisations use it. We run HeyEla as an AI-f"
     },
     {
       "id": "arbeitnow:principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
@@ -563,22 +488,6 @@
         "Platform - Elasticsearch"
       ],
       "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by m"
-    },
-    {
-      "id": "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-354601",
-      "title": "Senior Product Designer (Remote in Europe)",
-      "org": "Finom",
-      "role": "marketing",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-354601",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798093643,
-      "tags": [
-        "Product Design"
-      ],
-      "summary": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking "
     },
     {
       "id": "remotive:1680495",
@@ -737,22 +646,6 @@
         "UI/UX"
       ],
       "summary": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our "
-    },
-    {
-      "id": "arbeitnow:senior-product-manager-berlin-432797",
-      "title": "Senior Product Manager",
-      "org": "Pergolux",
-      "role": "marketing",
-      "location": "Berlin | Global Team",
-      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/senior-product-manager-berlin-432797",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798105215,
-      "tags": [
-        "E-Commerce"
-      ],
-      "summary": "As a Senior Product Manager (m/w/d), you will own eCommerce storefront initiatives end to end, from concept and discovery through launch and optimization, with a global scope across PERGOLUX markets. You will define product solutions, scope, and success metric"
     },
     {
       "id": "remotive:2091138",
