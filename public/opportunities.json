@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T13:24:26.750Z",
+  "updatedAt": "2026-12-26T22:00:04.418Z",
   "sourceCount": 2,
   "totalFetched": 311,
-  "relevantCount": 51,
+  "relevantCount": 54,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -75,6 +75,38 @@
       "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
     },
     {
+      "id": "arbeitnow:signal-power-integrity-senior-manager-bristol-454346",
+      "title": "Signal & Power Integrity Senior Manager",
+      "org": "Graphcore",
+      "role": "project",
+      "location": "Bristol",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/signal-power-integrity-senior-manager-bristol-454346",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798289720,
+      "tags": [
+        "HW Circuit Design"
+      ],
+      "summary": "&lt;div&gt; &lt;div&gt; &lt;h2&gt;About the Role&nbsp;&lt;/h2&gt; &lt;p&gt;You’ll help specialists shape requirements, design margins and acceptance criteria across silicon, package, PCB and system boundaries. Your team’s constraints and verification evidence "
+    },
+    {
+      "id": "arbeitnow:hardware-design-senior-manager-bristol-335600",
+      "title": "Hardware Design Senior Manager",
+      "org": "Graphcore",
+      "role": "project",
+      "location": "Bristol",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/hardware-design-senior-manager-bristol-335600",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798289720,
+      "tags": [
+        "HW Circuit Design"
+      ],
+      "summary": "&lt;h1&gt;Hardware Design Senior Manager&nbsp;&lt;/h1&gt; &lt;p&gt;Bristol, UK&lt;/p&gt; &lt;h2&gt;About the job&lt;/h2&gt; &lt;p&gt;Lead the engineers behind the power, timing and control circuits that make Graphcore’s AI compute hardware work.&lt;/p&gt; &lt;"
+    },
+    {
       "id": "arbeitnow:tcs-and-eclss-certification-engineer-bordeaux-25183",
       "title": "TCS and ECLSS Certification Engineer",
       "org": "The Exploration Company",
@@ -121,6 +153,90 @@
         "Supply Chain"
       ],
       "summary": "About EH Energy EH Energy is a rapidly growing fuel cell power platform delivering onsite power to data centers, defense and industry, and mobile power to the aviation and maritime sectors. Our fuel-agnostic proton exchange membrane (PEM) systems run on natura"
+    },
+    {
+      "id": "arbeitnow:unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
+      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
+      "org": "thexton armstrong",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798304440,
+      "tags": [
+        "Remote",
+        "Business Consulting"
+      ],
+      "summary": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Hamburg / Partnerschaft (Exklusivgebiet) Ihre Führungserfahrung. Ihr eigenes Unternehmen. Ein erprobtes System. Sie haben über viele Jahre als Geschäftsführer, Bereic"
+    },
+    {
+      "id": "arbeitnow:unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
+      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
+      "org": "thexton armstrong",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798304440,
+      "tags": [
+        "Remote",
+        "Business Consulting"
+      ],
+      "summary": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Hannover / Partnerschaft (Exklusivgebiet) Ihre Führungserfahrung. Ihr eigenes Unternehmen. Ein erprobtes System. Sie haben über viele Jahre als Geschäftsführer, Berei"
+    },
+    {
+      "id": "arbeitnow:unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-337186",
+      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
+      "org": "thexton armstrong",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-337186",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798304440,
+      "tags": [
+        "Remote",
+        "Business Consulting"
+      ],
+      "summary": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Leipzig / Partnerschaft (Exklusivgebiet) Ihre Führungserfahrung. Ihr eigenes Unternehmen. Ein erprobtes System. Sie haben über viele Jahre als Geschäftsführer, Bereic"
+    },
+    {
+      "id": "arbeitnow:remote-senior-ma-associate-berlin-320906",
+      "title": "(Senior) M&A Associate (w/m/d)",
+      "org": "Arsipa GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-ma-associate-berlin-320906",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798299086,
+      "tags": [
+        "Arsipa Holding",
+        "Remote"
+      ],
+      "summary": "Du möchtest den Wachstumskurs einer dynamischen Unternehmensgruppe durch anspruchsvolle M&A-Transaktionen aktiv mitgestalten? Dann suchen wir genau Dich, zum nächstmöglichen Zeitpunkt als: Senior M&A Associate (w/m/d) - Berlin Als Senior M&A Associate (w/m/d) "
+    },
+    {
+      "id": "arbeitnow:remote-senior-project-manager-intralogistics-and-robotics-337041",
+      "title": "Senior Project Manager (Intralogistics and Robotics)",
+      "org": "Nomagic",
+      "role": "support",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/nomagic/remote-senior-project-manager-intralogistics-and-robotics-337041",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798286847,
+      "tags": [
+        "230 - Customer support"
+      ],
+      "summary": "Do you dream of deploying the perfect picking robots in warehouses all around the world? Are you ready to learn the new, exciting world of smart robots? Are you excited about joining a startup and contributing to building its future? Would you like to cooperat"
     },
     {
       "id": "arbeitnow:supply-chain-co-founder-head-of-product-100-remote-duisburg-364622",
@@ -384,133 +500,69 @@
       "summary": "Die Baubranche ist eine 14-Billionen-Euro-Industrie, die noch immer auf E-Mails, Excel-Tabellen und eingescannten PDFs läuft. Cosuno ersetzt das durch KI. Generalunternehmer schreiben ihre Projekte auf unserer Plattform an mehr als 250.000 Nachunternehmer aus,"
     },
     {
-      "id": "arbeitnow:mobility-co-founder-head-of-product-100-remote-coventry-191907",
-      "title": "Mobility Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Coventry",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-coventry-191907",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798268122,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:medtech-co-founder-head-of-product-100-remote-nottingham-300990",
-      "title": "MedTech Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Nottingham",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/medtech-co-founder-head-of-product-100-remote-nottingham-300990",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798268122,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:industry-40-co-founder-head-of-engineering-100-remote-birmingham-308916",
-      "title": "Industry 4.0 Co-Founder / Head of Engineering (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Birmingham",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/industry-40-co-founder-head-of-engineering-100-remote-birmingham-308916",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798268122,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:healthtech-co-founder-head-of-product-100-remote-liverpool-163953",
-      "title": "HealthTech Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Liverpool",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ewor/healthtech-co-founder-head-of-product-100-remote-liverpool-163953",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798268122,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:remote-manager-developer-advocacy-emea-11566",
-      "title": "Manager, Developer Advocacy, EMEA",
-      "org": "Temporal Technologies",
+      "id": "arbeitnow:remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968",
+      "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
+      "org": "Datadog",
       "role": "training",
-      "location": "United Kingdom (Remote)",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/temporal-technologies/remote-manager-developer-advocacy-emea-11566",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798256416,
+      "postedAt": 1798311320,
       "tags": [
-        "Developer Relations"
+        "Enterprise Sales Engineering"
       ],
-      "summary": "About the Role We’re looking for someone to run Developer Advocacy in EMEA. You’ll get to shape how developers across the region first find Temporal, and you’ll also see it through to the other end, helping our biggest customers build serious systems on it. Yo"
+      "summary": "&lt;p&gt;As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high"
     },
     {
-      "id": "arbeitnow:remote-sales-director-uk-london-468655",
-      "title": "Sales Director - UK (m/f/t)",
-      "org": "Zeotap",
-      "role": "training",
+      "id": "arbeitnow:remote-join-our-trusted-contractor-network-skelmersdale-152448",
+      "title": "Join our trusted contractor network",
+      "org": "The Config Team",
+      "role": "project",
       "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/zeotap/remote-sales-director-uk-london-468655",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798255893,
+      "postedAt": 1798309900,
       "tags": [
-        "Sales",
         "Remote"
       ],
-      "summary": "About Zeotap Founded in Berlin in 2014, Zeotap started with a mission to provide high-quality data to marketers. As we evolved, we recognized a greater challenge: helping brands create personalized, multi-channel experiences in a world that demands strict data"
+      "summary": "Join our network of trusted contractors. Our trusted contractor partners are essential in project delivery, bringing expertise, reliability, and specific skills to projects. They help us ensure projects are completed efficiently, on time, and to the highest st"
     },
     {
-      "id": "arbeitnow:remote-director-business-development-dach-377283",
-      "title": "Director, Business Development (DACH)",
-      "org": "Endpointclinical",
+      "id": "arbeitnow:remote-technical-solution-architect-distributed-ledger-regulated-financial-services-london-196857",
+      "title": "Technical & Solution Architect (Distributed Ledger / Regulated Financial Services)",
+      "org": "Delta Capita",
+      "role": "marketing",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/delta-capita/remote-technical-solution-architect-distributed-ledger-regulated-financial-services-london-196857",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798309900,
+      "tags": [
+        "MACH",
+        "Remote"
+      ],
+      "summary": "Job Title: Technical & Solution Architect (Distributed Ledger / Regulated Financial Services) Location : Hybrid - remote + regular on-site (London) This is a hands-on technical leadership position in the making. You will work across product management, enginee"
+    },
+    {
+      "id": "arbeitnow:remote-strategic-account-executive-emea-application-access-governance-aag-258547",
+      "title": "Strategic Account Executive EMEA – Application Access Governance (AAG)",
+      "org": "Saviynt",
       "role": "training",
       "location": "Remote UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/endpointclinical/remote-director-business-development-dach-377283",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/saviynt/remote-strategic-account-executive-emea-application-access-governance-aag-258547",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798254570,
+      "postedAt": 1798286847,
       "tags": [
-        "610 G&A - Sales"
+        "Field Sales"
       ],
-      "summary": "About Us: Endpoint is an interactive response technology (IRT®) systems and solutions provider that supports the life sciences industry. Since 2009, we have been working with a single vision in mind, to help sponsors and pharmaceutical companies achieve clinic"
-    },
-    {
-      "id": "arbeitnow:remote-sr-data-platform-engineer-448429",
-      "title": "Sr Data Platform Engineer",
-      "org": "dataiku",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798246525,
-      "tags": [
-        "Enterprise Data & Analytics"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;a href=\"https://www.dataiku.com/?utm_source=newswire&amp;utm_medium=press-release&amp;utm_campaign=PlatformforAISuccess\" target=\"_blank\"&gt;Dataiku&lt;/a&gt; is the Platform for AI Success, the enterprise orchestra"
+      "summary": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce co"
     },
     {
       "id": "arbeitnow:medtech-co-founder-head-of-product-100-remote-lyon-351487",
