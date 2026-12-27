@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T13:35:34.657Z",
+  "updatedAt": "2026-12-27T22:26:19.200Z",
   "sourceCount": 2,
   "totalFetched": 311,
-  "relevantCount": 50,
+  "relevantCount": 39,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,132 +11,36 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:legal-engineer-transactional-or-in-house-germany-351036",
-      "title": "Legal Engineer (Transactional or In-house)",
-      "org": "Harvey",
-      "role": "training",
-      "location": "Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-engineer-transactional-or-in-house-germany-351036",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798267212,
-      "tags": [
-        "Go to Market"
-      ],
-      "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is "
-    },
-    {
-      "id": "arbeitnow:member-of-technical-staff-platform-london-139124",
-      "title": "Member of Technical Staff, Platform",
-      "org": "True Talent Solutions Partners",
-      "role": "project",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/member-of-technical-staff-platform-london-139124",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798342814,
-      "tags": [
-        "Client Roles"
-      ],
-      "summary": "About the Role Join a growing engineering team building an AI-powered research platform that helps organizations understand customers and make better decisions. This role combines product-focused work with platform engineering and end-to-end ownership of compl"
-    },
-    {
-      "id": "arbeitnow:research-engineer-product-london-472195",
-      "title": "Research Engineer, Product",
-      "org": "True Talent Solutions Partners",
-      "role": "training",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/research-engineer-product-london-472195",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798342814,
-      "tags": [
-        "Client Roles"
-      ],
-      "summary": "About the Role Join an early product team at an AI company, bringing research engineering experience to tools that help organizations adapt models to their work. You will work closely with company leadership to shape ideas, build products, and get them in fron"
-    },
-    {
-      "id": "arbeitnow:founding-deployment-strategist-london-438553",
-      "title": "Founding Deployment Strategist",
-      "org": "True Talent Solutions Partners",
+      "id": "arbeitnow:senior-product-designer-london-378919",
+      "title": "Senior Product Designer",
+      "org": "sumup",
       "role": "marketing",
       "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-deployment-strategist-london-438553",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sumup/senior-product-designer-london-378919",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1798342814,
+      "postedAt": 1798397743,
       "tags": [
-        "Client Roles"
+        "Product & Design"
       ],
-      "summary": "About the Role Join an early-stage AI company building tools to improve commercial insurance workflows. As the first dedicated deployment hire, you will bring the product into broker firms, guide pilots through to live use, and help shape the deployment approa"
+      "summary": "&lt;p&gt;&lt;em&gt;Office-first&lt;/em&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;This role does not support Visa sponsorship and candidates must have the right to work in the UK.&lt;/strong&gt;&lt;/p&gt; &lt;h2&gt;About the team&lt;/h2&gt; &lt;p&gt;The Consumer squ"
     },
     {
-      "id": "arbeitnow:aws-cloud-security-engineer-uk-57025",
-      "title": "AWS Cloud Security Engineer",
-      "org": "Jobgether",
-      "role": "support",
-      "location": "UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/jobgether/aws-cloud-security-engineer-uk-57025",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798342056,
-      "tags": [
-        "IT"
-      ],
-      "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an AWS Cloud Security Engineer based in Manchester, United Kingdom. As an AWS Cloud Security Engineer, you will play a key role in p"
-    },
-    {
-      "id": "arbeitnow:sales-director-agentic-customer-service-london-165988",
-      "title": "Sales Director, Agentic Customer Service",
-      "org": "Kraken",
-      "role": "support",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/sales-director-agentic-customer-service-london-165988",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798332015,
-      "tags": [
-        "Commercial"
-      ],
-      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
-    },
-    {
-      "id": "arbeitnow:revenue-controller-london-471499",
-      "title": "Revenue Controller",
-      "org": "Kraken",
+      "id": "arbeitnow:security-engineer-identity-and-devices-london-united-kingdom-412445",
+      "title": "Security Engineer (Identity and Devices)",
+      "org": "Plasma",
       "role": "marketing",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/revenue-controller-london-471499",
+      "location": "London, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/plasma/security-engineer-identity-and-devices-london-united-kingdom-412445",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1798332015,
+      "postedAt": 1798386014,
       "tags": [
-        "Finance"
+        "Infrastructure and Security"
       ],
-      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
-    },
-    {
-      "id": "arbeitnow:tcs-and-eclss-certification-engineer-bordeaux-25183",
-      "title": "TCS and ECLSS Certification Engineer",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Bordeaux",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/tcs-and-eclss-certification-engineer-bordeaux-25183",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798256419,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Mission We are developing, manufacturing, and operating Nyx, a modular and reusable spacecraft which will carry cargo to space stations and potentially humans in the longer run. We are s"
+      "summary": "About Plasma Plasma is building the primary account for global money. Money used to belong to a country. Increasingly, it belongs to a person or business moving through many countries. People and businesses now earn, spend, save, hire and invest across borders"
     },
     {
       "id": "arbeitnow:account-manager-emea-switzerland-324577",
@@ -155,82 +59,80 @@
       "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Manager - EMEA based in Switzerland. As an Account Manager, you will play a key role in building strong, long-term relati"
     },
     {
-      "id": "arbeitnow:tech-lead-munich-116447",
-      "title": "Tech Lead",
-      "org": "Secfix",
-      "role": "training",
-      "location": "Remote - Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/secfix/tech-lead-munich-116447",
+      "id": "arbeitnow:remote-senior-value-engineer-public-sector-227908",
+      "title": "Senior Value Engineer - Public Sector",
+      "org": "celonis",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-public-sector-227908",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798353616,
+      "postedAt": 1798397742,
       "tags": [
-        "Engineering"
+        "Value Engineering"
       ],
-      "summary": "Location: Remote (EMEA) · Germany/Munich preferred - CET/CEST time zone Hi — I'm Grigory, co-founder and CTO at Secfix. At Secfix we're building security compliance systems for teams and agents to become and stay compliant with less effort. We're already the c"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise "
     },
     {
-      "id": "arbeitnow:head-of-product-engineering-munich-58472",
-      "title": "Head of Product Engineering",
-      "org": "Secfix",
-      "role": "training",
-      "location": "Remote - Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/secfix/head-of-product-engineering-munich-58472",
+      "id": "arbeitnow:remote-senior-presales-and-solution-consultant-polizei-bundeswehr-1307",
+      "title": "Senior PreSales and Solution Consultant - Polizei / Bundeswehr",
+      "org": "celonis",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-presales-and-solution-consultant-polizei-bundeswehr-1307",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798353616,
+      "postedAt": 1798397742,
       "tags": [
-        "Engineering"
+        "Value Engineering"
       ],
-      "summary": "Location: Remote (EMEA) · Germany/Munich preferred - CET/CEST time zone Hi — I'm Grigory, co-founder and CTO at Secfix. At Secfix we're building security compliance systems for teams and agents to become and stay compliant with less effort. We're already the c"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise "
     },
     {
-      "id": "arbeitnow:remote-senior-data-scientist-research-eu-uk-berlin-244525",
-      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-      "org": "Makersite GmbH",
-      "role": "training",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-244525",
+      "id": "arbeitnow:remote-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-205293",
+      "title": "Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr",
+      "org": "celonis",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-205293",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798332706,
+      "postedAt": 1798397742,
       "tags": [
-        "Technology",
-        "Remote"
+        "Value Engineering"
       ],
-      "summary": "Senior Data Scientist - Research (m/f/x) Location: EU (Remote) Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empowe"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise "
     },
     {
-      "id": "arbeitnow:remote-senior-network-engineer-bonn-313227",
-      "title": "Senior Network Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-313227",
+      "id": "arbeitnow:remote-senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-428044",
+      "title": "Senior Digital Transformation & Process Optimisation Consultant - Polizei / Bundeswehr",
+      "org": "celonis",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-428044",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798332704,
+      "postedAt": 1798397742,
       "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
+        "Value Engineering"
       ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise "
     },
     {
-      "id": "arbeitnow:remote-cloud-platform-engineer-betrieb-bonn-395908",
-      "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+      "id": "arbeitnow:remote-data-analytics-engineer-bonn-203956",
+      "title": "Data Analytics Engineer (m/w/d)",
       "org": "virtual7 GmbH",
       "role": "hr",
       "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-203956",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798332704,
+      "postedAt": 1798397519,
       "tags": [
         "Customer Cluster Defense & Public Security",
         "Remote"
@@ -238,285 +140,237 @@
       "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
     },
     {
-      "id": "arbeitnow:remote-senior-cloud-software-engineer-bonn-115614",
-      "title": "Senior Cloud Software Engineer (m/w/d)",
+      "id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-249790",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
       "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798332704,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
-    },
-    {
-      "id": "arbeitnow:remote-software-engineer-operations-research-212898",
-      "title": "Software Engineer, Operations Research",
-      "org": "Circuithub",
-      "role": "project",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798321212,
-      "tags": [
-        "Software Engineering"
-      ],
-      "summary": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world o"
-    },
-    {
-      "id": "arbeitnow:unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
-      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
-      "org": "thexton armstrong",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798304440,
-      "tags": [
-        "Remote",
-        "Business Consulting"
-      ],
-      "summary": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Hamburg / Partnerschaft (Exklusivgebiet) Ihre Führungserfahrung. Ihr eigenes Unternehmen. Ein erprobtes System. Sie haben über viele Jahre als Geschäftsführer, Bereic"
-    },
-    {
-      "id": "arbeitnow:unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
-      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
-      "org": "thexton armstrong",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798304440,
-      "tags": [
-        "Remote",
-        "Business Consulting"
-      ],
-      "summary": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Hannover / Partnerschaft (Exklusivgebiet) Ihre Führungserfahrung. Ihr eigenes Unternehmen. Ein erprobtes System. Sie haben über viele Jahre als Geschäftsführer, Berei"
-    },
-    {
-      "id": "arbeitnow:unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-337186",
-      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
-      "org": "thexton armstrong",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-337186",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798304440,
-      "tags": [
-        "Remote",
-        "Business Consulting"
-      ],
-      "summary": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Leipzig / Partnerschaft (Exklusivgebiet) Ihre Führungserfahrung. Ihr eigenes Unternehmen. Ein erprobtes System. Sie haben über viele Jahre als Geschäftsführer, Bereic"
-    },
-    {
-      "id": "arbeitnow:remote-senior-ma-associate-berlin-320906",
-      "title": "(Senior) M&A Associate (w/m/d)",
-      "org": "Arsipa GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-ma-associate-berlin-320906",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798299086,
-      "tags": [
-        "Arsipa Holding",
-        "Remote"
-      ],
-      "summary": "Du möchtest den Wachstumskurs einer dynamischen Unternehmensgruppe durch anspruchsvolle M&A-Transaktionen aktiv mitgestalten? Dann suchen wir genau Dich, zum nächstmöglichen Zeitpunkt als: Senior M&A Associate (w/m/d) - Berlin Als Senior M&A Associate (w/m/d) "
-    },
-    {
-      "id": "arbeitnow:remote-senior-project-manager-intralogistics-and-robotics-337041",
-      "title": "Senior Project Manager (Intralogistics and Robotics)",
-      "org": "Nomagic",
-      "role": "support",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/nomagic/remote-senior-project-manager-intralogistics-and-robotics-337041",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798286847,
-      "tags": [
-        "230 - Customer support"
-      ],
-      "summary": "Do you dream of deploying the perfect picking robots in warehouses all around the world? Are you ready to learn the new, exciting world of smart robots? Are you excited about joining a startup and contributing to building its future? Would you like to cooperat"
-    },
-    {
-      "id": "arbeitnow:supply-chain-co-founder-head-of-product-100-remote-duisburg-364622",
-      "title": "Supply Chain Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Duisburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/ewor/supply-chain-co-founder-head-of-product-100-remote-duisburg-364622",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798268123,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:mobility-co-founder-head-of-product-100-remote-stuttgart-256153",
-      "title": "Mobility Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Stuttgart",
-      "url": "https://www.arbeitnow.com/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-stuttgart-256153",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798268123,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:industry-40-co-founder-head-of-engineering-100-remote-chemnitz-343533",
-      "title": "Industry 4.0 Co-Founder / Head of Engineering (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Chemnitz",
-      "url": "https://www.arbeitnow.com/jobs/companies/ewor/industry-40-co-founder-head-of-engineering-100-remote-chemnitz-343533",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798268123,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:industrial-tech-co-founder-head-of-engineering-100-remote-dortmund-57024",
-      "title": "Industrial Tech Co-Founder / Head of Engineering (100 % remote) (m/f/d)",
-      "org": "Ewor",
-      "role": "marketing",
-      "location": "Dortmund",
-      "url": "https://www.arbeitnow.com/jobs/companies/ewor/industrial-tech-co-founder-head-of-engineering-100-remote-dortmund-57024",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798268123,
-      "tags": [
-        "EWOR"
-      ],
-      "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
-    },
-    {
-      "id": "arbeitnow:remote-senior-python-backend-engineer-berlin-427375",
-      "title": "Senior Python Backend Engineer (m/f/x)",
-      "org": "Makersite GmbH",
-      "role": "hr",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798267929,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "summary": "Job Title: (Senior) Python Engineer (m/f/x) Location: EU (Remote) Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle management (PLM), we empo"
-    },
-    {
-      "id": "arbeitnow:remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
-      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798267927,
-      "tags": [
-        "Customer Cluster Healthcare",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:remote-senior-it-recruiter-karlsruhe-394439",
-      "title": "Senior IT Recruiter (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-394439",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798267927,
-      "tags": [
-        "Core Cluster Recruiting",
-        "Remote"
-      ],
-      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
-    },
-    {
-      "id": "arbeitnow:remote-senior-staff-product-engineer-full-stack-koln-26050",
-      "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
-      "org": "epilot GmbH",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798267918,
-      "tags": [
-        "Tech",
-        "Remote"
-      ],
-      "summary": "Are you ready to be a technology leader in the SaaS space? Join epilot! We are looking for product minded engineers not only coders. We're seeking builders who bridge technical expertise with product strategy. If you're passionate about impactful software, app"
-    },
-    {
-      "id": "arbeitnow:project-manager-data-science-integrations-munich-459438",
-      "title": "Project Manager - Data Science Integrations",
-      "org": "Constructor",
       "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/project-manager-data-science-integrations-munich-459438",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-249790",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798267212,
+      "postedAt": 1798397519,
       "tags": [
-        "Product"
+        "Customer Cluster Defense & Public Security",
+        "Remote"
       ],
-      "summary": "Project Manager - Data Science Integrations - Remote About You We are looking for a Project Manager to help coordinate and scale our Data Science Integrations organization — a critical part of how Constructor continuously improves customer outcomes through exp"
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
     },
     {
-      "id": "arbeitnow:junior-financial-controller-amsterdam-247608",
-      "title": "Junior Financial Controller",
-      "org": "Nivoda",
-      "role": "marketing",
-      "location": "Remote - European timezone",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608",
+      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798332013,
+      "postedAt": 1798397519,
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
+    },
+    {
+      "id": "arbeitnow:global-product-manager-machine-vision-berlin-493764",
+      "title": "Global Product Manager - Machine Vision (m/f/d)",
+      "org": "Vision Markets - Your global growth in Machine Vision",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/vision-markets-your-global-growth-in-machine-vision/global-product-manager-machine-vision-berlin-493764",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798390845,
+      "tags": [
+        "Remote",
+        "Product Management"
+      ],
+      "summary": "Our client is a leading player in industrial imaging and machine vision, valued by manufacturers worldwide for its precision-engineered cameras and deep application know how. For more than four decades, the company has built a strong presence across Europe, No"
+    },
+    {
+      "id": "arbeitnow:account-executive-steuerkanzleien-remote-deutschland-5117",
+      "title": "Account Executive – Steuerkanzleien (m/w/d) | Remote, Deutschland",
+      "org": "Pennylane",
+      "role": "marketing",
+      "location": "Germany (remote)",
+      "url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-remote-deutschland-5117",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798386013,
+      "tags": [
+        "Sales"
+      ],
+      "summary": "Als Account Executive (m/w/d) – Steuerkanzleien gewinnst du die Steuerkanzleien in deiner Region für Pennylane – vom ersten Gespräch über die Demo bis zur Unterschrift, häufig persönlich vor Ort in der Kanzlei. Du bist Owner des Umsatzes in deiner Region und m"
+    },
+    {
+      "id": "arbeitnow:junior-growth-associate-berlin-418509",
+      "title": "(Junior) Growth Associate",
+      "org": "Ostrom",
+      "role": "marketing",
+      "location": "Berlin / Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/ostrom/junior-growth-associate-berlin-418509",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798386012,
+      "tags": [
+        "Marketing"
+      ],
+      "summary": "🌐 We are on the mission to build Europe’s leading energy management platform to provide fair, clean energy to everyone. ⚡ We’re a diverse team of 50+ employees , with 46% being female and from 16+ nationalities , and steadily growing. Having raised of over €4"
+    },
+    {
+      "id": "arbeitnow:ci-sales-lead-commercial-industrial-energy-berlin-276041",
+      "title": "C&I Sales Lead (Commercial & Industrial Energy)",
+      "org": "Ostrom",
+      "role": "marketing",
+      "location": "Berlin / Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/ostrom/ci-sales-lead-commercial-industrial-energy-berlin-276041",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798386012,
       "tags": [
         "Finance"
       ],
-      "summary": "About Nivoda 💎 Nivoda is the B2B marketplace rebuilding how the jewellery industry works. We connect independent jewellery retailers with a global network of diamond and gemstone suppliers, so a jeweller in Denver or Devon can source from anywhere in the worl"
+      "summary": "🌐 We are on the mission to build Europe’s leading energy management platform to provide fair, clean energy to everyone. ⚡ We’re a diverse team of 50+ employees , with 46% being female and from 16+ nationalities , and steadily growing. Having raised of over €4"
+    },
+    {
+      "id": "arbeitnow:remote-senior-solution-architect-german-speaking-43490",
+      "title": "Senior Solution Architect (German speaking)",
+      "org": "Sanity",
+      "role": "marketing",
+      "location": "Remote in Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/sanity/remote-senior-solution-architect-german-speaking-43490",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798386012,
+      "tags": [
+        "Customer Solutions"
+      ],
+      "summary": "At Sanity.io , we’re building the future of AI-powered Content Operations. Our AI Content Operating System gives teams the freedom to model, create, and automate content the way their business works, accelerating digital development and supercharging content o"
+    },
+    {
+      "id": "arbeitnow:remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447",
+      "title": "Senior Consultant SAP SD (m/w/d) S/4HANA Sales",
+      "org": "cbs Corporate Business Solutions GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798375888,
+      "tags": [
+        "Operate",
+        "Remote"
+      ],
+      "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen-"
+    },
+    {
+      "id": "arbeitnow:remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609",
+      "title": "Senior Consultant SAP FI/CO (m/w/d) S/4HANA Finance",
+      "org": "cbs Corporate Business Solutions GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798375888,
+      "tags": [
+        "Finance",
+        "Remote"
+      ],
+      "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen-"
+    },
+    {
+      "id": "arbeitnow:remote-senior-consultant-sap-successfactors-employee-central-munchen-143412",
+      "title": "(Senior) Consultant SAP SuccessFactors – Employee Central (m/w/d)",
+      "org": "cbs Corporate Business Solutions GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-successfactors-employee-central-munchen-143412",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798375888,
+      "tags": [
+        "HCM",
+        "Remote"
+      ],
+      "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen-"
+    },
+    {
+      "id": "arbeitnow:remote-solution-architect-sap-dm-dortmund-447217",
+      "title": "Solution Architect SAP DM (m/w/d)",
+      "org": "cbs Corporate Business Solutions GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-solution-architect-sap-dm-dortmund-447217",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798375888,
+      "tags": [
+        "Manufacturing MES",
+        "Remote"
+      ],
+      "summary": "Wir sind die Berater der Weltmarktführer : Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen"
+    },
+    {
+      "id": "arbeitnow:remote-senior-consultant-sap-s-4hana-service-heidelberg-480937",
+      "title": "Senior Consultant SAP S/4HANA Service (m/w/d)",
+      "org": "cbs Corporate Business Solutions GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-s-4hana-service-heidelberg-480937",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798375888,
+      "tags": [
+        "Operate",
+        "Remote"
+      ],
+      "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen-"
+    },
+    {
+      "id": "arbeitnow:remote-senior-sap-successfactors-consultant-onboarding-heidelberg-372148",
+      "title": "(Senior) SAP SuccessFactors Consultant – Onboarding (m/w/d)",
+      "org": "cbs Corporate Business Solutions GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-sap-successfactors-consultant-onboarding-heidelberg-372148",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798375888,
+      "tags": [
+        "HCM",
+        "Remote"
+      ],
+      "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen-"
+    },
+    {
+      "id": "arbeitnow:senior-application-security-engineer-paris-269591",
+      "title": "Senior Application Security Engineer",
+      "org": "Pennylane SAS",
+      "role": "training",
+      "location": "All France (remote)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-application-security-engineer-paris-269591",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798386013,
+      "tags": [
+        "G&A"
+      ],
+      "summary": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Then Pennylane is the right place for you ! Our vision We "
     },
     {
       "id": "arbeitnow:remote-developer-advocate-france-350338",
@@ -599,36 +453,21 @@
       "summary": "&lt;p&gt;We are looking to hire ambitious entrepreneurs to start and scale their own startups.&lt;/p&gt; &lt;p&gt;We are serial entrepreneurs, for example &lt;a href=\"https://www.linkedin.com/in/paul1/\"&gt;Paul Müller&lt;/a&gt; (founder Adjust, €1.2B exit) and"
     },
     {
-      "id": "arbeitnow:remote-product-designer-10960",
-      "title": "Product Designer",
-      "org": "360Learning",
+      "id": "arbeitnow:vertriebspartner-investor-relations-private-markets-zurich-244493",
+      "title": "Vertriebspartner – Investor Relations & Private Markets (m/w/d)",
+      "org": "Genferberg Group",
       "role": "marketing",
-      "location": "Paris, Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-product-designer-10960",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/genferberg-group/vertriebspartner-investor-relations-private-markets-zurich-244493",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798254567,
+      "postedAt": 1798385444,
       "tags": [
-        "Design"
+        "Remote",
+        "Mergers & Acquisitions"
       ],
-      "summary": "As a Product Designer at 360Learning, you will work embedded in a product squad while being a full member of the Product Design team under the governance of the Head of Product Design. You will join the e-Learning Experience (ELXP) squad, whose mission is to E"
-    },
-    {
-      "id": "arbeitnow:remote-sr-data-platform-engineer-440338",
-      "title": "Sr Data Platform Engineer",
-      "org": "dataiku",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798246525,
-      "tags": [
-        "Enterprise Data & Analytics"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;a href=\"https://www.dataiku.com/?utm_source=newswire&amp;utm_medium=press-release&amp;utm_campaign=PlatformforAISuccess\" target=\"_blank\"&gt;Dataiku&lt;/a&gt; is the Platform for AI Success, the enterprise orchestra"
+      "summary": "Über die Genferberg Gruppe Die Genferberg Gruppe ist eine Schweizer Investment Boutique mit Sitz in Zug und Projektbüro in Winterthur. Unsere Schwerpunkte liegen in den Bereichen Private Equity, Energie und Infrastruktur, Immobilien sowie Unternehmens- und Pro"
     },
     {
       "id": "arbeitnow:remote-software-test-engineer-bern-151541",
@@ -646,22 +485,6 @@
         "Remote"
       ],
       "summary": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und ve"
-    },
-    {
-      "id": "arbeitnow:senior-backend-ai-engineer-remote-zurich-252480",
-      "title": "Senior Backend & AI Engineer (Remote)",
-      "org": "Scalera",
-      "role": "project",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/scalera/senior-backend-ai-engineer-remote-zurich-252480",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798202422,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "This role is open only to candidates living in the EU or EEA. We can't consider applications from other locations. If you've built something before, start here The hardest part of a startup usually isn't the code. It's finding customers who really need what yo"
     },
     {
       "id": "arbeitnow:remote-senior-staff-platform-engineer-450411",
