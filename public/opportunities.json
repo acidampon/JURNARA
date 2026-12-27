@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T05:57:51.433Z",
+  "updatedAt": "2026-12-27T13:35:34.657Z",
   "sourceCount": 2,
   "totalFetched": 311,
-  "relevantCount": 63,
+  "relevantCount": 50,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -25,54 +25,6 @@
         "Go to Market"
       ],
       "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is "
-    },
-    {
-      "id": "arbeitnow:lead-commercial-sales-munich-231388",
-      "title": "Lead Commercial Sales",
-      "org": "The Exploration Company",
-      "role": "marketing",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/lead-commercial-sales-munich-231388",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798256422,
-      "tags": [
-        "Commercial"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We want you as a talented Lead Commercial Sales & Business Development professional to help us in our mission by driving commercial B2B success across our key technologies, Nyx, and futu"
-    },
-    {
-      "id": "arbeitnow:enterprise-systems-principal-munich-48689",
-      "title": "Enterprise Systems Principal",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/enterprise-systems-principal-munich-48689",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798256422,
-      "tags": [
-        "Digital Systems"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are looking for a senior delivery leader to own the implementation and continuous evolution of our enterprise systems landscape. You will lead the internal team and the subcontractors"
-    },
-    {
-      "id": "arbeitnow:manager-forward-deployed-engineering-munich-232777",
-      "title": "Manager, Forward Deployed Engineering",
-      "org": "anthropic",
-      "role": "training",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/anthropic/manager-forward-deployed-engineering-munich-232777",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798235728,
-      "tags": [
-        "Applied AI"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
     },
     {
       "id": "arbeitnow:member-of-technical-staff-platform-london-139124",
@@ -171,22 +123,6 @@
       "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
     },
     {
-      "id": "arbeitnow:engineering-manager-cardiff-65155",
-      "title": "Engineering Manager",
-      "org": "Monzo",
-      "role": "training",
-      "location": "Cardiff",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/engineering-manager-cardiff-65155",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798322116,
-      "tags": [
-        "Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;&lt;em&gt;🚀 We’re on a mission to make money work for everyone.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;We’re waving goodbye to the complicated and confusing ways of traditional banking.&lt;/p&gt; &"
-    },
-    {
       "id": "arbeitnow:tcs-and-eclss-certification-engineer-bordeaux-25183",
       "title": "TCS and ECLSS Certification Engineer",
       "org": "The Exploration Company",
@@ -201,22 +137,6 @@
         "Engineering"
       ],
       "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Mission We are developing, manufacturing, and operating Nyx, a modular and reusable spacecraft which will carry cargo to space stations and potentially humans in the longer run. We are s"
-    },
-    {
-      "id": "arbeitnow:manager-forward-deployed-engineering-paris-480758",
-      "title": "Manager, Forward Deployed Engineering",
-      "org": "anthropic",
-      "role": "training",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/anthropic/manager-forward-deployed-engineering-paris-480758",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798235729,
-      "tags": [
-        "Applied AI"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society a"
     },
     {
       "id": "arbeitnow:account-manager-emea-switzerland-324577",
@@ -235,20 +155,36 @@
       "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Manager - EMEA based in Switzerland. As an Account Manager, you will play a key role in building strong, long-term relati"
     },
     {
-      "id": "arbeitnow:strategic-sourcing-manager-fuel-cell-stack-nyon-282967",
-      "title": "Strategic Sourcing Manager, Fuel Cell Stack",
-      "org": "Eh Energy",
-      "role": "marketing",
-      "location": "Nyon",
-      "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/strategic-sourcing-manager-fuel-cell-stack-nyon-282967",
+      "id": "arbeitnow:tech-lead-munich-116447",
+      "title": "Tech Lead",
+      "org": "Secfix",
+      "role": "training",
+      "location": "Remote - Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/secfix/tech-lead-munich-116447",
       "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798126816,
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798353616,
       "tags": [
-        "Supply Chain"
+        "Engineering"
       ],
-      "summary": "About EH Energy EH Energy is a rapidly growing fuel cell power platform delivering onsite power to data centers, defense and industry, and mobile power to the aviation and maritime sectors. Our fuel-agnostic proton exchange membrane (PEM) systems run on natura"
+      "summary": "Location: Remote (EMEA) · Germany/Munich preferred - CET/CEST time zone Hi — I'm Grigory, co-founder and CTO at Secfix. At Secfix we're building security compliance systems for teams and agents to become and stay compliant with less effort. We're already the c"
+    },
+    {
+      "id": "arbeitnow:head-of-product-engineering-munich-58472",
+      "title": "Head of Product Engineering",
+      "org": "Secfix",
+      "role": "training",
+      "location": "Remote - Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/secfix/head-of-product-engineering-munich-58472",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798353616,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "Location: Remote (EMEA) · Germany/Munich preferred - CET/CEST time zone Hi — I'm Grigory, co-founder and CTO at Secfix. At Secfix we're building security compliance systems for teams and agents to become and stay compliant with less effort. We're already the c"
     },
     {
       "id": "arbeitnow:remote-senior-data-scientist-research-eu-uk-berlin-244525",
@@ -567,71 +503,6 @@
       "summary": "Project Manager - Data Science Integrations - Remote About You We are looking for a Project Manager to help coordinate and scale our Data Science Integrations organization — a critical part of how Constructor continuously improves customer outcomes through exp"
     },
     {
-      "id": "arbeitnow:remote-account-executive-commercial-public-accounts-330483",
-      "title": "Account Executive, Commercial - Public Accounts",
-      "org": "veeamsoftware",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-account-executive-commercial-public-accounts-330483",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798257319,
-      "tags": [
-        "Field Sales",
-        "Central 1000030"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;div class=\"elementToProof\"&gt; &lt;p&gt;Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe "
-    },
-    {
-      "id": "arbeitnow:remote-ai-process-forward-deployed-engineer-62163",
-      "title": "AI Process Forward Deployed Engineer",
-      "org": "Camunda",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798256420,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterpr"
-    },
-    {
-      "id": "arbeitnow:remote-strategic-pursuits-account-executive-dach-271004",
-      "title": "Strategic Pursuits Account Executive, DACH",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-strategic-pursuits-account-executive-dach-271004",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798235730,
-      "tags": [
-        "EMEA - Enterprise"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
-      "id": "arbeitnow:remote-new-business-account-executive-dach-51484",
-      "title": "New Business Account Executive - DACH",
-      "org": "gitlab",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-new-business-account-executive-dach-51484",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798235729,
-      "tags": [
-        "New Business - EMEA"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digit"
-    },
-    {
       "id": "arbeitnow:junior-financial-controller-amsterdam-247608",
       "title": "Junior Financial Controller",
       "org": "Nivoda",
@@ -646,71 +517,6 @@
         "Finance"
       ],
       "summary": "About Nivoda 💎 Nivoda is the B2B marketplace rebuilding how the jewellery industry works. We connect independent jewellery retailers with a global network of diamond and gemstone suppliers, so a jeweller in Denver or Devon can source from anywhere in the worl"
-    },
-    {
-      "id": "arbeitnow:growth-marketing-intern-discovery-remote-united-kingdom-353506",
-      "title": "Growth Marketing Intern (Discovery) - Remote",
-      "org": "Reedsy",
-      "role": "marketing",
-      "location": "United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/reedsy/growth-marketing-intern-discovery-remote-united-kingdom-353506",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798321214,
-      "tags": [
-        "Marketing"
-      ],
-      "summary": "About Reedsy We’re here to give authors the tools and resources they need to create beautiful books. Our marketplace gathers the industry's best publishing professionals — the likes of Neil Gaiman's editor, Nora Roberts' book marketer, and GRRM’s cover designe"
-    },
-    {
-      "id": "arbeitnow:remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968",
-      "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
-      "org": "Datadog",
-      "role": "training",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798311320,
-      "tags": [
-        "Enterprise Sales Engineering"
-      ],
-      "summary": "&lt;p&gt;As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high"
-    },
-    {
-      "id": "arbeitnow:remote-join-our-trusted-contractor-network-skelmersdale-152448",
-      "title": "Join our trusted contractor network",
-      "org": "The Config Team",
-      "role": "project",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798309900,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Join our network of trusted contractors. Our trusted contractor partners are essential in project delivery, bringing expertise, reliability, and specific skills to projects. They help us ensure projects are completed efficiently, on time, and to the highest st"
-    },
-    {
-      "id": "arbeitnow:remote-technical-solution-architect-distributed-ledger-regulated-financial-services-london-196857",
-      "title": "Technical & Solution Architect (Distributed Ledger / Regulated Financial Services)",
-      "org": "Delta Capita",
-      "role": "marketing",
-      "location": "Remote job",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/delta-capita/remote-technical-solution-architect-distributed-ledger-regulated-financial-services-london-196857",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798309900,
-      "tags": [
-        "MACH",
-        "Remote"
-      ],
-      "summary": "Job Title: Technical & Solution Architect (Distributed Ledger / Regulated Financial Services) Location : Hybrid - remote + regular on-site (London) This is a hands-on technical leadership position in the making. You will work across product management, enginee"
     },
     {
       "id": "arbeitnow:remote-developer-advocate-france-350338",
@@ -825,6 +631,23 @@
       "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;a href=\"https://www.dataiku.com/?utm_source=newswire&amp;utm_medium=press-release&amp;utm_campaign=PlatformforAISuccess\" target=\"_blank\"&gt;Dataiku&lt;/a&gt; is the Platform for AI Success, the enterprise orchestra"
     },
     {
+      "id": "arbeitnow:remote-software-test-engineer-bern-151541",
+      "title": "Software Test Engineer",
+      "org": "SwissPeak Partners GmbH",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-151541",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798363890,
+      "tags": [
+        "Software Engineering",
+        "Remote"
+      ],
+      "summary": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und ve"
+    },
+    {
       "id": "arbeitnow:senior-backend-ai-engineer-remote-zurich-252480",
       "title": "Senior Backend & AI Engineer (Remote)",
       "org": "Scalera",
@@ -841,37 +664,20 @@
       "summary": "This role is open only to candidates living in the EU or EEA. We can't consider applications from other locations. If you've built something before, start here The hardest part of a startup usually isn't the code. It's finding customers who really need what yo"
     },
     {
-      "id": "arbeitnow:founder-associate-intern-ai-first-startup-zurich-432965",
-      "title": "Founder Associate Intern (AI-First Startup)",
-      "org": "HeyEla AI AG",
-      "role": "marketing",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/heyela-ai-ag/founder-associate-intern-ai-first-startup-zurich-432965",
+      "id": "arbeitnow:remote-senior-staff-platform-engineer-450411",
+      "title": "(Senior/Staff) Platform Engineer",
+      "org": "Duna",
+      "role": "project",
+      "location": "Remote (Europe)",
+      "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-senior-staff-platform-engineer-450411",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798200050,
+      "postedAt": 1798353621,
       "tags": [
-        "Remote",
-        "Business Operations"
+        "Engineering"
       ],
-      "summary": "About HeyEla HeyEla is a Swiss AI platform for boards and management teams. It records meetings, transcribes them automatically, even in Swiss German, and turns them into minutes, decisions and tasks. More than 80 organisations use it. We run HeyEla as an AI-f"
-    },
-    {
-      "id": "arbeitnow:principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
-      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "org": "Elastic",
-      "role": "marketing",
-      "location": "Location not specified",
-      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798116921,
-      "tags": [
-        "Platform - Elasticsearch"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by m"
+      "summary": "At Duna, we see the company as the second product we're building and are continually working to create a transparent, ambitious culture. We want this to be the place where you do your best work. Our mission is to redefine identity for the global economy. We're"
     },
     {
       "id": "arbeitnow:head-of-product-experience-amsterdam-185380",
@@ -1046,22 +852,6 @@
         "UI/UX"
       ],
       "summary": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our "
-    },
-    {
-      "id": "arbeitnow:gtm-engineer-sales-operations-crm-management-berlin-173932",
-      "title": "GTM Engineer - Sales Operations CRM Management",
-      "org": "Pergolux",
-      "role": "marketing",
-      "location": "Berlin | Global Team",
-      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/gtm-engineer-sales-operations-crm-management-berlin-173932",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798256416,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "As the GTM Engineer - Sales Operations CRM Management (m/w/d), you will own the systems that run sales and marketing across PERGOLUX's global operations, with HubSpot as the single source of truth, Aircall and WhatsApp as the conversation layer, and the integr"
     },
     {
       "id": "remotive:2091138",
