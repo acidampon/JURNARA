@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T06:54:24.579Z",
+  "updatedAt": "2026-12-28T22:40:12.198Z",
   "sourceCount": 2,
-  "totalFetched": 311,
-  "relevantCount": 46,
+  "totalFetched": 310,
+  "relevantCount": 40,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,52 +11,100 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:head-of-electronics-software-munich-410814",
-      "title": "Head of Electronics & software",
-      "org": "The Exploration Company",
+      "id": "arbeitnow:remote-client-delivery-lead-payments-177189",
+      "title": "Client Delivery Lead - Payments (f/m/d)",
+      "org": "Kraken",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/kraken/remote-client-delivery-lead-payments-177189",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798483214,
+      "tags": [
+        "Delivery Tech"
+      ],
+      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
+    },
+    {
+      "id": "arbeitnow:client-delivery-lead-payments-berlin-301029",
+      "title": "Client Delivery Lead - Payments (f/m/d)",
+      "org": "Kraken",
+      "role": "marketing",
+      "location": "Berlin, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/kraken/client-delivery-lead-payments-berlin-301029",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798483214,
+      "tags": [
+        "Delivery Tech"
+      ],
+      "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
+    },
+    {
+      "id": "arbeitnow:data-director-growth-and-marketing-cardiff-333562",
+      "title": "Data Director, Growth and Marketing",
+      "org": "Monzo",
       "role": "training",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/head-of-electronics-software-munich-410814",
+      "location": "Cardiff",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/data-director-growth-and-marketing-cardiff-333562",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1798407627,
+      "postedAt": 1798484123,
       "tags": [
-        "Engineering"
+        "Data"
       ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. Head of Electronics & Software Purpose We are looking for a Head of Electronics & Software to lead and develop the engineering capability behind some of the most critical systems in our "
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;&lt;em&gt;🚀 We’re on a mission to make money work for everyone.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;We’re waving goodbye to the complicated and confusing ways of traditional banking.&lt;/p&gt; &"
     },
     {
-      "id": "arbeitnow:senior-product-designer-london-378919",
-      "title": "Senior Product Designer",
-      "org": "sumup",
-      "role": "marketing",
+      "id": "arbeitnow:team-lead-manager-product-engineer-london-116939",
+      "title": "Team Lead Manager - Product Engineer",
+      "org": "Omnea",
+      "role": "project",
       "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/sumup/senior-product-designer-london-378919",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/team-lead-manager-product-engineer-london-116939",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1798397743,
+      "postedAt": 1798472412,
       "tags": [
-        "Product & Design"
+        "Tech"
       ],
-      "summary": "&lt;p&gt;&lt;em&gt;Office-first&lt;/em&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;This role does not support Visa sponsorship and candidates must have the right to work in the UK.&lt;/strong&gt;&lt;/p&gt; &lt;h2&gt;About the team&lt;/h2&gt; &lt;p&gt;The Consumer squ"
+      "summary": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes that: our agents capture requests, route "
     },
     {
-      "id": "arbeitnow:security-engineer-identity-and-devices-london-united-kingdom-412445",
-      "title": "Security Engineer (Identity and Devices)",
-      "org": "Plasma",
-      "role": "marketing",
-      "location": "London, United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/plasma/security-engineer-identity-and-devices-london-united-kingdom-412445",
+      "id": "arbeitnow:thermal-engineer-reading-24946",
+      "title": "Thermal Engineer",
+      "org": "Neworbit",
+      "role": "project",
+      "location": "Reading, UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/neworbit/thermal-engineer-reading-24946",
       "source": "Arbeitnow",
       "remote": false,
       "visaSponsorshipMentioned": true,
-      "postedAt": 1798386014,
+      "postedAt": 1798461613,
       "tags": [
-        "Infrastructure and Security"
+        "Satellite"
       ],
-      "summary": "About Plasma Plasma is building the primary account for global money. Money used to belong to a country. Increasingly, it belongs to a person or business moving through many countries. People and businesses now earn, spend, save, hire and invest across borders"
+      "summary": "Company NewOrbit builds satellites that fly in very low Earth orbit, below 300 km, along with the electric propulsion that keeps them there. Flying closer to Earth means sharper imagery from smaller optics, and an orbit that cleans itself: our satellites de-or"
+    },
+    {
+      "id": "arbeitnow:staff-data-analyst-bristol-161225",
+      "title": "Staff Data Analyst",
+      "org": "Graphcore",
+      "role": "training",
+      "location": "Bristol",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/staff-data-analyst-bristol-161225",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798451726,
+      "tags": [
+        "Data & Strategic Projects"
+      ],
+      "summary": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=\"auto\"&gt;About us&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=\"{}\"&gt;&nbsp;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;span data-contrast=\"auto\"&gt;Graphcore is one of the world’s leading innovators in Artificial"
     },
     {
       "id": "arbeitnow:pricing-engine-product-manager-paris-47129",
@@ -123,397 +171,286 @@
       "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Manager - EMEA based in Switzerland. As an Account Manager, you will play a key role in building strong, long-term relati"
     },
     {
-      "id": "arbeitnow:remote-praktikant-consulting-headquarter-hamburg-und-stuttgart-498915",
-      "title": "Praktikant Consulting (w/m/d) | Headquarter Hamburg und Stuttgart",
-      "org": "enomyc GmbH",
+      "id": "arbeitnow:remote-android-engineer-creative-app-146110",
+      "title": "Android Engineer - Creative App",
+      "org": "ElevenLabs",
       "role": "marketing",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/enomyc-gmbh/remote-praktikant-consulting-headquarter-hamburg-und-stuttgart-498915",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798428702,
-      "tags": [
-        "Remote"
-      ],
-      "summary": "Wir sind die europaweit agierende Beratung für mittelständische Unternehmen, die im Digital- und KI-Zeitalter profitabel wachsen wollen. Dich erwartet ein Umfeld, in dem unternehmerische Freiheit auf höchste Professionalität trifft: anspruchsvolle Projekte, in"
-    },
-    {
-      "id": "arbeitnow:remote-interim-cro-chief-restructuring-officer-stuttgart-171488",
-      "title": "Interim CRO / Chief Restructuring Officer (m/w/d)",
-      "org": "enomyc GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/enomyc-gmbh/remote-interim-cro-chief-restructuring-officer-stuttgart-171488",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798428702,
-      "tags": [
-        "People Advisory",
-        "Remote"
-      ],
-      "summary": "enomyc – Wir gestalten den Mittelstand von morgen. Wenn Unternehmen in herausfordernde Situationen geraten, braucht es Erfahrung, Klarheit und Menschen, die Verantwortung übernehmen. Für aktuelle und zukünftige Mandate bei mittelständischen Unternehmen bauen w"
-    },
-    {
-      "id": "arbeitnow:sales-development-representative-latam-munich-209220",
-      "title": "Sales Development Representative - LATAM",
-      "org": "Constructor",
-      "role": "training",
       "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/sales-development-representative-latam-munich-209220",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-android-engineer-creative-app-146110",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798418411,
+      "postedAt": 1798483214,
       "tags": [
-        "Sales"
+        "Engineering & Product"
       ],
-      "summary": "About You As Constructor.io ’s Sales Development Representative (SDR), you’ll be crucial to driving lead generation activities for Constructor. You’ll be expected to become intimately familiar with Constructor’s product offering and key differentiators in the "
+      "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-grow"
     },
     {
-      "id": "arbeitnow:senior-customer-success-manager-dach-munich-176315",
-      "title": "Senior Customer Success Manager - DACH",
-      "org": "Constructor",
-      "role": "training",
-      "location": "Remote - Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-customer-success-manager-dach-munich-176315",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798418411,
-      "tags": [
-        "Customer Success"
-      ],
-      "summary": "About You You're a jack-of-all-trades with a passion for cool technology and interacting with people and making them happy. You're a self-starter who's good at triaging problems and working on the most important one. You've worked directly with customers for a"
-    },
-    {
-      "id": "arbeitnow:social-media-marketing-berlin-111734",
-      "title": "Social Media Marketing",
-      "org": "Medienberatung Blome",
+      "id": "arbeitnow:remote-mobile-engineer-elevenmusic-258275",
+      "title": "Mobile Engineer - ElevenMusic",
+      "org": "ElevenLabs",
       "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-mobile-engineer-elevenmusic-258275",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798412428,
+      "postedAt": 1798483214,
+      "tags": [
+        "Engineering & Product"
+      ],
+      "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-grow"
+    },
+    {
+      "id": "arbeitnow:remote-full-stack-engineer-elevencreative-enterprise-74494",
+      "title": "Full-Stack Engineer - ElevenCreative Enterprise",
+      "org": "ElevenLabs",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-elevencreative-enterprise-74494",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798483214,
+      "tags": [
+        "Engineering & Product"
+      ],
+      "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-grow"
+    },
+    {
+      "id": "arbeitnow:remote-full-stack-engineer-ads-engine-267944",
+      "title": "Full-Stack Engineer - Ads Engine",
+      "org": "ElevenLabs",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-ads-engine-267944",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798483214,
+      "tags": [
+        "Engineering & Product"
+      ],
+      "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-grow"
+    },
+    {
+      "id": "arbeitnow:remote-account-executive-enterprise-financial-services-7788",
+      "title": "Account Executive - Enterprise - Financial Services",
+      "org": "ElevenLabs",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-account-executive-enterprise-financial-services-7788",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798483214,
+      "tags": [
+        "Revenue"
+      ],
+      "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-grow"
+    },
+    {
+      "id": "arbeitnow:remote-full-stack-engineer-creative-agents-126813",
+      "title": "Full-Stack Engineer - Creative Agents",
+      "org": "ElevenLabs",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-creative-agents-126813",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798483214,
+      "tags": [
+        "Engineering & Product"
+      ],
+      "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-grow"
+    },
+    {
+      "id": "arbeitnow:remote-legal-operations-lead-196022",
+      "title": "Legal Operations Lead",
+      "org": "ElevenLabs",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-legal-operations-lead-196022",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798483214,
+      "tags": [
+        "Legal"
+      ],
+      "summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-grow"
+    },
+    {
+      "id": "arbeitnow:head-of-hr-recruiting-remote-hamburg-12150",
+      "title": "Head of HR & Recruiting (m/w/d) | Remote",
+      "org": "Yunicorn",
+      "role": "marketing",
+      "location": "Hamburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/yunicorn/head-of-hr-recruiting-remote-hamburg-12150",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798470049,
       "tags": [
         "Remote",
-        "Social Media Manager"
+        "Recruitment and Selection"
       ],
-      "summary": "Über Medienberatung Blome Ich bin Jana, Gründerin von Medienberatung Blome, und betreue Unternehmen aus unterschiedlichen Branchen in den Bereichen Social Media, Webdesign, Mediengestaltung und strategisches Marketing. Ich bin neugierig, probiere gerne neue Me"
+      "summary": "Du erkennst im Gespräch schnell, wer wirklich passt, und wartest nicht darauf, dass sich die richtigen Leute von selbst bewerben? Dann lies weiter. Über uns Yunicorn Ventures baut Personal Brands im Finanz- und Tradingbereich auf und begleitet sie als Partner,"
     },
     {
-      "id": "arbeitnow:sales-managerin-business-development-berlin-320274",
-      "title": "Sales Manager:in Business Development (m/w/d)",
-      "org": "SalesPotentials",
-      "role": "project",
+      "id": "arbeitnow:senior-business-development-manager-berlin-72329",
+      "title": "(Senior) Business Development Manager",
+      "org": "Klink Labs",
+      "role": "marketing",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/salespotentials/sales-managerin-business-development-berlin-320274",
+      "url": "https://www.arbeitnow.com/jobs/companies/klink-labs/senior-business-development-manager-berlin-72329",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798412428,
+      "postedAt": 1798464681,
       "tags": [
         "Remote",
         "Business Development"
       ],
-      "summary": "Das international wachsende Unternehmen (>200 Mitarbeiter) im Bereich Testing, Inspection, Certification & Compliance (TICC) baut das Geschäft in der DACH-Region aus. Die Gruppe prüft und zertifiziert kontrollierte Umgebungen (> 1000 Kunden aus Pharma, Biotech"
+      "summary": "Location: Lisbon, Portugal (remote worldwide possible) · Type: Full-time · Reports to: Co-founder About Klink Labs Klink is a rewards and performance marketing platform connecting advertisers, users and publishers through measurable results. We help apps, game"
     },
     {
-      "id": "arbeitnow:remote-enterprise-account-executive-ii-uae-185252",
-      "title": "Enterprise Account Executive II - UAE",
-      "org": "Camunda",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-ii-uae-185252",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798407627,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterpr"
-    },
-    {
-      "id": "arbeitnow:remote-enterprise-account-executive-iii-nordic-39180",
-      "title": "Enterprise Account Executive III - Nordic",
-      "org": "Camunda",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-nordic-39180",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798407627,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterpr"
-    },
-    {
-      "id": "arbeitnow:remote-senior-forward-deployed-engineer-118664",
-      "title": "Senior Forward Deployed Engineer",
-      "org": "Camunda",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-forward-deployed-engineer-118664",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798407627,
-      "tags": [
-        "Sales"
-      ],
-      "summary": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterpr"
-    },
-    {
-      "id": "arbeitnow:remote-middle-senior-staff-site-reliability-engineer-k8s-46387",
-      "title": "Middle/Senior/Staff Site Reliability Engineer (K8s)",
-      "org": "Npv",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/npv/remote-middle-senior-staff-site-reliability-engineer-k8s-46387",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798407616,
-      "tags": [
-        "PulsePoint"
-      ],
-      "summary": "tl;dr: Middle/Senior/Staff SRE; post-acquisition profitable US health/adtech; 10M+ rps k8s production infra; platform engineering; remote, ~up to 210k USD base, we can talk higher figures and EU/UK/US employment PulsePoint is a leading player in the US healthc"
-    },
-    {
-      "id": "arbeitnow:remote-senior-value-engineer-public-sector-227908",
-      "title": "Senior Value Engineer - Public Sector",
-      "org": "celonis",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-public-sector-227908",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798397742,
-      "tags": [
-        "Value Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise "
-    },
-    {
-      "id": "arbeitnow:remote-senior-presales-and-solution-consultant-polizei-bundeswehr-1307",
-      "title": "Senior PreSales and Solution Consultant - Polizei / Bundeswehr",
-      "org": "celonis",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-presales-and-solution-consultant-polizei-bundeswehr-1307",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798397742,
-      "tags": [
-        "Value Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise "
-    },
-    {
-      "id": "arbeitnow:remote-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-205293",
-      "title": "Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr",
-      "org": "celonis",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-205293",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798397742,
-      "tags": [
-        "Value Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise "
-    },
-    {
-      "id": "arbeitnow:remote-senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-428044",
-      "title": "Senior Digital Transformation & Process Optimisation Consultant - Polizei / Bundeswehr",
-      "org": "celonis",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-428044",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798397742,
-      "tags": [
-        "Value Engineering"
-      ],
-      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise "
-    },
-    {
-      "id": "arbeitnow:remote-data-analytics-engineer-bonn-203956",
-      "title": "Data Analytics Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "hr",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-203956",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798397519,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
-    },
-    {
-      "id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-249790",
-      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
-      "org": "virtual7 GmbH",
-      "role": "training",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-249790",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798397519,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
-    },
-    {
-      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
-      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-      "org": "virtual7 GmbH",
+      "id": "arbeitnow:head-of-operations-operative-leitung-berlin-328737",
+      "title": "Head of Operations / Operative Leitung (m/w/d)",
+      "org": "Impian GmbH",
       "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798397519,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
-    },
-    {
-      "id": "arbeitnow:global-product-manager-machine-vision-berlin-493764",
-      "title": "Global Product Manager - Machine Vision (m/f/d)",
-      "org": "Vision Markets - Your global growth in Machine Vision",
-      "role": "training",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/vision-markets-your-global-growth-in-machine-vision/global-product-manager-machine-vision-berlin-493764",
+      "url": "https://www.arbeitnow.com/jobs/companies/impian-gmbh/head-of-operations-operative-leitung-berlin-328737",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798390845,
+      "postedAt": 1798461055,
       "tags": [
         "Remote",
-        "Product Management"
+        "Directors",
+        "Chief Executives"
       ],
-      "summary": "Our client is a leading player in industrial imaging and machine vision, valued by manufacturers worldwide for its precision-engineered cameras and deep application know how. For more than four decades, the company has built a strong presence across Europe, No"
+      "summary": "Über uns Wir bei der Impian GmbH sind ein profitables, vollständig remote arbeitendes Medien- und Verlagsunternehmen im DACH-Raum mit rund 2 Mio. € Jahresumsatz, einem eingespielten Kernteam und einem festen Netzwerk aus Vertriebspartnern und freien Dienstleis"
     },
     {
-      "id": "arbeitnow:account-executive-steuerkanzleien-remote-deutschland-5117",
-      "title": "Account Executive – Steuerkanzleien (m/w/d) | Remote, Deutschland",
-      "org": "Pennylane",
-      "role": "marketing",
-      "location": "Germany (remote)",
-      "url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-remote-deutschland-5117",
+      "id": "arbeitnow:remote-lawyer-ai-expert-germany-455427",
+      "title": "Lawyer, AI Expert",
+      "org": "Weekday 1",
+      "role": "training",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/weekday-1/remote-lawyer-ai-expert-germany-455427",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798386013,
+      "postedAt": 1798460417,
       "tags": [
-        "Sales"
-      ],
-      "summary": "Als Account Executive (m/w/d) – Steuerkanzleien gewinnst du die Steuerkanzleien in deiner Region für Pennylane – vom ersten Gespräch über die Demo bis zur Unterschrift, häufig persönlich vor Ort in der Kanzlei. Du bist Owner des Umsatzes in deiner Region und m"
-    },
-    {
-      "id": "arbeitnow:junior-growth-associate-berlin-418509",
-      "title": "(Junior) Growth Associate",
-      "org": "Ostrom",
-      "role": "marketing",
-      "location": "Berlin / Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/ostrom/junior-growth-associate-berlin-418509",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798386012,
-      "tags": [
-        "Marketing"
-      ],
-      "summary": "🌐 We are on the mission to build Europe’s leading energy management platform to provide fair, clean energy to everyone. ⚡ We’re a diverse team of 50+ employees , with 46% being female and from 16+ nationalities , and steadily growing. Having raised of over €4"
-    },
-    {
-      "id": "arbeitnow:ci-sales-lead-commercial-industrial-energy-berlin-276041",
-      "title": "C&I Sales Lead (Commercial & Industrial Energy)",
-      "org": "Ostrom",
-      "role": "marketing",
-      "location": "Berlin / Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/ostrom/ci-sales-lead-commercial-industrial-energy-berlin-276041",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798386012,
-      "tags": [
-        "Finance"
-      ],
-      "summary": "🌐 We are on the mission to build Europe’s leading energy management platform to provide fair, clean energy to everyone. ⚡ We’re a diverse team of 50+ employees , with 46% being female and from 16+ nationalities , and steadily growing. Having raised of over €4"
-    },
-    {
-      "id": "arbeitnow:remote-senior-solution-architect-german-speaking-43490",
-      "title": "Senior Solution Architect (German speaking)",
-      "org": "Sanity",
-      "role": "marketing",
-      "location": "Remote in Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/sanity/remote-senior-solution-architect-german-speaking-43490",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798386012,
-      "tags": [
-        "Customer Solutions"
-      ],
-      "summary": "At Sanity.io , we’re building the future of AI-powered Content Operations. Our AI Content Operating System gives teams the freedom to model, create, and automate content the way their business works, accelerating digital development and supercharging content o"
-    },
-    {
-      "id": "arbeitnow:remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447",
-      "title": "Senior Consultant SAP SD (m/w/d) S/4HANA Sales",
-      "org": "cbs Corporate Business Solutions GmbH",
-      "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798375888,
-      "tags": [
-        "Operate",
+        "AI Training",
         "Remote"
       ],
-      "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen-"
+      "summary": "This role is for one of our clients Location: France, Germany, Japan, South Korea, Spain Work Type: Independent Contractor Work Arrangement: Fully Remote Compensation: $120–$150 per hour Engagement: Short-term paid survey (approximately 30–45 minutes) About th"
     },
     {
-      "id": "arbeitnow:remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609",
-      "title": "Senior Consultant SAP FI/CO (m/w/d) S/4HANA Finance",
-      "org": "cbs Corporate Business Solutions GmbH",
+      "id": "arbeitnow:informationssicherheit-junior-berlin-462362",
+      "title": "Informationssicherheit - Junior (m/w/d)",
+      "org": "SICODA GmbH",
       "role": "project",
-      "location": "Homeoffice",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/sicoda-gmbh/informationssicherheit-junior-berlin-462362",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798375888,
+      "postedAt": 1798459252,
       "tags": [
-        "Finance",
+        "Remote",
+        "IT Security"
+      ],
+      "summary": "Ihr Einstieg in die Informationssicherheit Die SICODA GmbH berät seit mehr als 15 Jahren mittelständische Unternehmen und Konzerne in den Schwerpunkten Datenschutz und IT-Sicherheit. Um bei steigenden Sicherheitsbedrohungen praxisnahe Lösungen zu finden, suche"
+    },
+    {
+      "id": "arbeitnow:illustratorin-grafikdesignerin-bei-online-concept-store-berlin-225278",
+      "title": "Illustrator:in / Grafikdesigner:in (m/w/d) bei Online-Concept-Store",
+      "org": "OODMOO",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/oodmoo/illustratorin-grafikdesignerin-bei-online-concept-store-berlin-225278",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798455654,
+      "tags": [
+        "Remote",
+        "Graphic Arts and Communication Design"
+      ],
+      "summary": "OODMOO ist ein Online-Concept-Store für schöne Dinge. Jetzt sollen eigene Poster, Gravuren und Drucke dazukommen. Dafür suchen wir dich: im Minijob, zu 100 % von zu Hause, von überall in Deutschland. Mensch statt KI. Ein Bild ist heute in Sekunden generiert. O"
+    },
+    {
+      "id": "arbeitnow:ai-engineer-berlin-389152",
+      "title": "AI Engineer (m/w/d)",
+      "org": "Presales Unleashed GmbH",
+      "role": "project",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-389152",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798453839,
+      "tags": [
+        "Remote",
+        "Data Scientist"
+      ],
+      "summary": "Remote in Deutschland · 3 bis 5 Tage pro Woche · Start: so bald wie möglich Montagmorgen. Eine Solution Engineerin bei einem großen Softwarehaus öffnet unsere Plattform und sieht auf einen Blick, wo sie steht, welche Session sie buchen sollte und welches KI-Ro"
+    },
+    {
+      "id": "arbeitnow:werkstudentin-marketing-content-berlin-382559",
+      "title": "Werkstudent:in Marketing & Content (m/w/d)",
+      "org": "docunest GmbH",
+      "role": "marketing",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/docunest-gmbh/werkstudentin-marketing-content-berlin-382559",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798448444,
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "summary": "Über docunest docunest ist die Software für Steuerkanzleien: Mandantenportal, digitale Freizeichnungen, Aufträge für wiederkehrende Mandantenarbeit, KI-Buchhaltung mit DATEV-Anbindung und Zeiterfassung. Wir sind ein kleines, schnell wachsendes Team und haben v"
+    },
+    {
+      "id": "arbeitnow:research-staff-voice-ai-foundations-remote-london-101744",
+      "title": "Research Staff, Voice AI Foundations [Remote]",
+      "org": "Deepgram",
+      "role": "training",
+      "location": "London, UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/deepgram/research-staff-voice-ai-foundations-remote-london-101744",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798483213,
+      "tags": [
+        "Research"
+      ],
+      "summary": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations "
+    },
+    {
+      "id": "arbeitnow:remote-1279-technical-project-manager-technical-lead-france-214518",
+      "title": "1279 | Technical Project Manager / Technical Lead",
+      "org": "Intetics 2",
+      "role": "support",
+      "location": "France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-1279-technical-project-manager-technical-lead-france-214518",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798456821,
+      "tags": [
+        "Information Technology and Services",
         "Remote"
       ],
-      "summary": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen-"
+      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Technical Pr"
     },
     {
       "id": "arbeitnow:senior-application-security-engineer-paris-269591",
@@ -530,22 +467,6 @@
         "G&A"
       ],
       "summary": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Then Pennylane is the right place for you ! Our vision We "
-    },
-    {
-      "id": "arbeitnow:remote-developer-advocate-france-350338",
-      "title": "Developer Advocate (France)",
-      "org": "Adapty.io",
-      "role": "marketing",
-      "location": "Remote",
-      "url": "https://www.arbeitnow.fr/jobs/companies/adaptyio/remote-developer-advocate-france-350338",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798342813,
-      "tags": [
-        "Adapty"
-      ],
-      "summary": "More than 30,000 subscription apps run on Adapty: $5B in revenue tracked, 4B users served, 80B API calls a month. That's one of the richest datasets in the app economy. Our mission is simple: make apps rich. We are a team of 210+ passionate, product-driven peo"
     },
     {
       "id": "arbeitnow:vertriebspartner-investor-relations-private-markets-zurich-244493",
@@ -580,6 +501,22 @@
         "Remote"
       ],
       "summary": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und ve"
+    },
+    {
+      "id": "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-462554",
+      "title": "Senior Product Designer (Remote in Europe)",
+      "org": "Finom",
+      "role": "marketing",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-462554",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798481338,
+      "tags": [
+        "Product Design"
+      ],
+      "summary": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking "
     },
     {
       "id": "arbeitnow:remote-senior-staff-platform-engineer-450411",
@@ -770,49 +707,6 @@
         "UI/UX"
       ],
       "summary": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our "
-    },
-    {
-      "id": "arbeitnow:senior-analytics-engineer-marketing-growth-berlin-380915",
-      "title": "Senior Analytics Engineer - Marketing & Growth",
-      "org": "Pergolux",
-      "role": "marketing",
-      "location": "Berlin | Global Team",
-      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/senior-analytics-engineer-marketing-growth-berlin-380915",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798407617,
-      "tags": [
-        "Data & BI"
-      ],
-      "summary": "Senior Analytics Engineer Marketing & Growth : You will own and architect the systems and definitions that determine how every euro of marketing spend is measured, audited, and optimized. Your work will directly shape how we understand acquisition performance,"
-    },
-    {
-      "id": "remotive:2091138",
-      "title": "Senior React Full-stack Developer",
-      "org": "Lemon.io",
-      "role": "project",
-      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
-      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-      "source": "Remotive",
-      "remote": false,
-      "visaSponsorshipMentioned": false,
-      "postedAt": "2026-12-18T17:17:18",
-      "tags": [
-        ".Net",
-        "android",
-        "AWS",
-        "C++",
-        "fullstack",
-        "golang",
-        "ios",
-        "java",
-        "magento",
-        "node.js",
-        "php",
-        "python"
-      ],
-      "summary": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitiv"
     }
   ]
 }
