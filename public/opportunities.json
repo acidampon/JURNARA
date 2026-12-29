@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T22:40:12.198Z",
+  "updatedAt": "2026-12-29T07:21:28.548Z",
   "sourceCount": 2,
   "totalFetched": 310,
-  "relevantCount": 40,
+  "relevantCount": 37,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -43,6 +43,38 @@
       "summary": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
     },
     {
+      "id": "arbeitnow:member-of-technical-staff-platform-london-293720",
+      "title": "Member of Technical Staff, Platform",
+      "org": "True Talent Solutions Partners",
+      "role": "project",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/member-of-technical-staff-platform-london-293720",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798494015,
+      "tags": [
+        "Client Roles"
+      ],
+      "summary": "About the Role Join an engineering team building an AI-powered research platform that helps organizations understand customer needs. You will work across product and platform initiatives, taking on complex problems from design through implementation. What You'"
+    },
+    {
+      "id": "arbeitnow:founding-engineer-london-160822",
+      "title": "Founding Engineer",
+      "org": "True Talent Solutions Partners",
+      "role": "project",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/true-talent-solutions-partners/founding-engineer-london-160822",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798494015,
+      "tags": [
+        "Client Roles"
+      ],
+      "summary": "About the Role Join an engineering team building AI solutions for commercial insurance. This full-stack, client-facing role combines deploying AI agents with improving the core platform based on what you learn in the field. What You'll Do Work alongside client"
+    },
+    {
       "id": "arbeitnow:data-director-growth-and-marketing-cardiff-333562",
       "title": "Data Director, Growth and Marketing",
       "org": "Monzo",
@@ -59,102 +91,6 @@
       "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;&lt;strong&gt;&lt;em&gt;🚀 We’re on a mission to make money work for everyone.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;We’re waving goodbye to the complicated and confusing ways of traditional banking.&lt;/p&gt; &"
     },
     {
-      "id": "arbeitnow:team-lead-manager-product-engineer-london-116939",
-      "title": "Team Lead Manager - Product Engineer",
-      "org": "Omnea",
-      "role": "project",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/team-lead-manager-product-engineer-london-116939",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798472412,
-      "tags": [
-        "Tech"
-      ],
-      "summary": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes that: our agents capture requests, route "
-    },
-    {
-      "id": "arbeitnow:thermal-engineer-reading-24946",
-      "title": "Thermal Engineer",
-      "org": "Neworbit",
-      "role": "project",
-      "location": "Reading, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/neworbit/thermal-engineer-reading-24946",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798461613,
-      "tags": [
-        "Satellite"
-      ],
-      "summary": "Company NewOrbit builds satellites that fly in very low Earth orbit, below 300 km, along with the electric propulsion that keeps them there. Flying closer to Earth means sharper imagery from smaller optics, and an orbit that cleans itself: our satellites de-or"
-    },
-    {
-      "id": "arbeitnow:staff-data-analyst-bristol-161225",
-      "title": "Staff Data Analyst",
-      "org": "Graphcore",
-      "role": "training",
-      "location": "Bristol",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/staff-data-analyst-bristol-161225",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798451726,
-      "tags": [
-        "Data & Strategic Projects"
-      ],
-      "summary": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=\"auto\"&gt;About us&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=\"{}\"&gt;&nbsp;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;&lt;span data-contrast=\"auto\"&gt;Graphcore is one of the world’s leading innovators in Artificial"
-    },
-    {
-      "id": "arbeitnow:pricing-engine-product-manager-paris-47129",
-      "title": "Pricing Engine Product Manager",
-      "org": "Akur8",
-      "role": "training",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/akur8/pricing-engine-product-manager-paris-47129",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798418413,
-      "tags": [
-        "Product"
-      ],
-      "summary": "Akur8 is one of the leading providers of insurance pricing and rating technology. Our mission is to modernize how insurers assess, price, and manage risk. Our SaaS platform combines transparent machine learning, predictive analytics, and rating technology to t"
-    },
-    {
-      "id": "arbeitnow:cnc-turner-tourneur-cnc-bordeaux-55097",
-      "title": "CNC Turner / Tourneur CNC",
-      "org": "The Exploration Company",
-      "role": "training",
-      "location": "Bordeaux",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/cnc-turner-tourneur-cnc-bordeaux-55097",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798407620,
-      "tags": [
-        "MAIT"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. [Version française plus bas] You will be responsible for setting up, programming, and operating CNC lathes to manufacture critical aerospace components, including valve parts, pump compo"
-    },
-    {
-      "id": "arbeitnow:welding-engineer-bordeaux-37449",
-      "title": "Welding Engineer",
-      "org": "The Exploration Company",
-      "role": "project",
-      "location": "Bordeaux",
-      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/welding-engineer-bordeaux-37449",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798407620,
-      "tags": [
-        "MAIT"
-      ],
-      "summary": "Here at The Exploration Company, we are building spacecraft for humanity. We are developing the technologies and capabilities needed to make space exploration more accessible. We are looking for a Welding Specialist Engineer to support the industrialization an"
-    },
-    {
       "id": "arbeitnow:account-manager-emea-switzerland-324577",
       "title": "Account Manager - EMEA",
       "org": "Jobgether",
@@ -169,6 +105,75 @@
         "Account Executive"
       ],
       "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Manager - EMEA based in Switzerland. As an Account Manager, you will play a key role in building strong, long-term relati"
+    },
+    {
+      "id": "arbeitnow:remote-product-engineer-germany-275520",
+      "title": "Product Engineer",
+      "org": "Reversinglabs",
+      "role": "training",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798514414,
+      "tags": [
+        "Research",
+        "Computer Software",
+        "Remote"
+      ],
+      "summary": "At ReversingLabs, we provide the world’s largest threat intelligence repository to protect software development and power advanced security solutions, keeping leading cybersecurity organizations and Fortune 500 enterprises informed and ahead of threats. Only R"
+    },
+    {
+      "id": "arbeitnow:remote-senior-product-engineer-germany-76337",
+      "title": "Senior Product Engineer (m/f/x)",
+      "org": "Makersite GmbH",
+      "role": "support",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-76337",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798504294,
+      "tags": [
+        "Product",
+        "Remote"
+      ],
+      "summary": "Senior Product Engineer (m/f/x) Location: EU/UK (Remote) EUR 70,000 – EUR 100,000 Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle intellig"
+    },
+    {
+      "id": "arbeitnow:remote-strategic-account-manager-public-sector-karlsruhe-285781",
+      "title": "Strategic Account Manager Public Sector (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-strategic-account-manager-public-sector-karlsruhe-285781",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798504291,
+      "tags": [
+        "Core Cluster Sales",
+        "Remote"
+      ],
+      "summary": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, "
+    },
+    {
+      "id": "arbeitnow:account-manager-customer-success-psychologie-bildung-vollzeit-remote-berlin-154698",
+      "title": "Account Manager / Customer Success (m/w/d) | Psychologie & Bildung | Vollzeit | remote",
+      "org": "TEACHY Education",
+      "role": "training",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-vollzeit-remote-berlin-154698",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798493434,
+      "tags": [
+        "Remote",
+        "Customer Service"
+      ],
+      "summary": "Du willst keine Tickets abarbeiten, sondern Partnerschaften führen, die junge Menschen messbar weiterbringen? Und das in Vollzeit (100 %), komplett remote? Dann lies weiter. Worum es geht TEACHY ist ein junges, mehrfach ausgezeichnetes EdTech Unternehmen aus d"
     },
     {
       "id": "arbeitnow:remote-android-engineer-creative-app-146110",
@@ -326,7 +331,7 @@
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798461055,
+      "postedAt": 1798522342,
       "tags": [
         "Remote",
         "Directors",
@@ -386,38 +391,20 @@
       "summary": "OODMOO ist ein Online-Concept-Store für schöne Dinge. Jetzt sollen eigene Poster, Gravuren und Drucke dazukommen. Dafür suchen wir dich: im Minijob, zu 100 % von zu Hause, von überall in Deutschland. Mensch statt KI. Ein Bild ist heute in Sekunden generiert. O"
     },
     {
-      "id": "arbeitnow:ai-engineer-berlin-389152",
-      "title": "AI Engineer (m/w/d)",
-      "org": "Presales Unleashed GmbH",
+      "id": "arbeitnow:remote-senior-software-engineer-database-query-performance-smithdb-261772",
+      "title": "Senior Software Engineer, Database Query Performance (SmithDB)",
+      "org": "LangChain",
       "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-389152",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-query-performance-smithdb-261772",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798453839,
+      "postedAt": 1798494014,
       "tags": [
-        "Remote",
-        "Data Scientist"
+        "Engineering"
       ],
-      "summary": "Remote in Deutschland · 3 bis 5 Tage pro Woche · Start: so bald wie möglich Montagmorgen. Eine Solution Engineerin bei einem großen Softwarehaus öffnet unsere Plattform und sieht auf einen Blick, wo sie steht, welche Session sie buchen sollte und welches KI-Ro"
-    },
-    {
-      "id": "arbeitnow:werkstudentin-marketing-content-berlin-382559",
-      "title": "Werkstudent:in Marketing & Content (m/w/d)",
-      "org": "docunest GmbH",
-      "role": "marketing",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/docunest-gmbh/werkstudentin-marketing-content-berlin-382559",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798448444,
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "summary": "Über docunest docunest ist die Software für Steuerkanzleien: Mandantenportal, digitale Freizeichnungen, Aufträge für wiederkehrende Mandantenarbeit, KI-Buchhaltung mit DATEV-Anbindung und Zeiterfassung. Wir sind ein kleines, schnell wachsendes Team und haben v"
+      "summary": "About Us At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our open-source harnesses and LangSmith platform give"
     },
     {
       "id": "arbeitnow:research-staff-voice-ai-foundations-remote-london-101744",
@@ -434,39 +421,6 @@
         "Research"
       ],
       "summary": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations "
-    },
-    {
-      "id": "arbeitnow:remote-1279-technical-project-manager-technical-lead-france-214518",
-      "title": "1279 | Technical Project Manager / Technical Lead",
-      "org": "Intetics 2",
-      "role": "support",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-1279-technical-project-manager-technical-lead-france-214518",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798456821,
-      "tags": [
-        "Information Technology and Services",
-        "Remote"
-      ],
-      "summary": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Technical Pr"
-    },
-    {
-      "id": "arbeitnow:senior-application-security-engineer-paris-269591",
-      "title": "Senior Application Security Engineer",
-      "org": "Pennylane SAS",
-      "role": "training",
-      "location": "All France (remote)",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-application-security-engineer-paris-269591",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798386013,
-      "tags": [
-        "G&A"
-      ],
-      "summary": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Then Pennylane is the right place for you ! Our vision We "
     },
     {
       "id": "arbeitnow:vertriebspartner-investor-relations-private-markets-zurich-244493",
