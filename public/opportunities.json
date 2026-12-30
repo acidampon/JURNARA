@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T20:07:13.263Z",
+  "updatedAt": "2026-12-30T06:46:10.810Z",
   "sourceCount": 2,
   "totalFetched": 310,
-  "relevantCount": 41,
+  "relevantCount": 43,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -25,6 +25,22 @@
         "Sales"
       ],
       "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back"
+    },
+    {
+      "id": "arbeitnow:remote-senior-software-engineer-card-authorization-54063",
+      "title": "Senior Software Engineer, Card Authorization",
+      "org": "Lithic",
+      "role": "marketing",
+      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
+      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-card-authorization-54063",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798581335,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.&lt;/p&gt; &lt;p&gt;Our infrastructure powers card programs for 100+ innovative clients"
     },
     {
       "id": "arbeitnow:flight-simulation-software-engineer-munich-60802",
@@ -121,6 +137,22 @@
         "Finance & Legal"
       ],
       "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back"
+    },
+    {
+      "id": "arbeitnow:product-engineer-paris-43108",
+      "title": "Product Engineer",
+      "org": "Akur8",
+      "role": "training",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/akur8/product-engineer-paris-43108",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798580417,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "Akur8 is one of the leading providers of insurance pricing and rating technology. Our mission is to modernize how insurers assess, price, and manage risk. Our SaaS platform combines transparent machine learning, predictive analytics, and rating technology to t"
     },
     {
       "id": "arbeitnow:senior-mechanical-engineer-amsterdam-256640",
@@ -293,37 +325,37 @@
       "summary": "Driftrock is hiring a Senior Elixir Engineer to join one of our product squads and help build the marketing technology that powers vehicle sales for some of the world's biggest car brands. Quick facts Team: Engineering Reports to: Engineering Team Lead Locatio"
     },
     {
-      "id": "arbeitnow:technischer-b2b-vertrieb-planung-warme-kalte-berlin-481780",
-      "title": "Technischer B2B-Vertrieb – Planung, Wärme & Kälte (m/w/d)",
-      "org": "Perfect Jobs",
-      "role": "project",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/perfect-jobs/technischer-b2b-vertrieb-planung-warme-kalte-berlin-481780",
+      "id": "arbeitnow:remote-senior-account-executive-343576",
+      "title": "Senior Account Executive",
+      "org": "Bluecatnetworks",
+      "role": "marketing",
+      "location": "UK - Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/bluecatnetworks/remote-senior-account-executive-343576",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798545665,
+      "postedAt": 1798600079,
       "tags": [
-        "Remote",
-        "Business Development"
+        "AE",
+        "Hybrid"
       ],
-      "summary": "Du verstehst komplexe technische Zusammenhänge und weißt, wie man daraus erfolgreiche Geschäftsbeziehungen entwickelt? Dann wartet hier eine spannende Vertriebsaufgabe auf dich! Für unseren Mandanten, einen deutschlandweit führenden Dienstleister und Lösungsan"
+      "summary": "BlueCat and LiveAction offer complementary solutions to enhance network performance and security. LiveAction’s Network Intelligence platform transforms complex data into actionable insights, providing organizations with a comprehensive view of their network, f"
     },
     {
-      "id": "arbeitnow:senior-crm-lifecycle-manager-berlin-391427",
-      "title": "Senior CRM & Lifecycle Manager",
-      "org": "Cosuno",
+      "id": "arbeitnow:remote-systems-engineering-manager-uk-government-and-public-sector-443736",
+      "title": "Systems Engineering Manager, UK Government and Public Sector.",
+      "org": "purestorage",
       "role": "marketing",
-      "location": "Berlin/Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-crm-lifecycle-manager-berlin-391427",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-systems-engineering-manager-uk-government-and-public-sector-443736",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798537215,
+      "postedAt": 1798581328,
       "tags": [
-        "Marketing"
+        "Sales"
       ],
-      "summary": "Senior Lifecycle & Customer Growth Manager (m/f/d) Your Mission Build the next generation of customer growth at Cosuno. Cosuno is the AI construction platform connecting the European construction industry. Every day, thousands of construction companies use our"
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans th"
     },
     {
       "id": "arbeitnow:remote-security-solutions-engineer-180435",
@@ -340,6 +372,23 @@
         "GTM"
       ],
       "summary": "Summary of the Role Maze is building AI-native vulnerability management. Our agents investigate each finding the way a senior security engineer would, and give security teams a short, validated list of what's actually exploitable. We sell two products: Maze Cl"
+    },
+    {
+      "id": "arbeitnow:setter-instagram-community-manager-confirme-h-f-paris-348926",
+      "title": "Setter Instagram / Community Manager confirmé (H/F)",
+      "org": "Eva Travel",
+      "role": "marketing",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/eva-travel/setter-instagram-community-manager-confirme-h-f-paris-348926",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798578040,
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "summary": "Tu sais transformer un DM en rendez-vous ? Ici, les conversations t'attendent déjà. ET Academy, c'est l'académie d'Eva Travel : elle forme des femmes à vivre de la création de contenu. Ton job : répondre vite et bien en DM et en commentaires sur les comptes In"
     },
     {
       "id": "arbeitnow:remote-lawyer-ai-expert-france-497775",
@@ -376,21 +425,23 @@
       "summary": "Location: Fully remote, based in Lebanon, Syria or Turkey only. ABOUT AZURREO Azurreo is a telecom company based in Croissy-sur-Seine, near Paris, with more than 15 years of experience in the sector. Its methods have been applied to over 250 projects in 25 cou"
     },
     {
-      "id": "arbeitnow:vertriebspartner-investor-relations-private-markets-zurich-244493",
-      "title": "Vertriebspartner – Investor Relations & Private Markets (m/w/d)",
-      "org": "Genferberg Group",
+      "id": "arbeitnow:remote-senior-elixir-engineer-netherlands-415664",
+      "title": "Senior Elixir Engineer",
+      "org": "Driftrock",
       "role": "marketing",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/genferberg-group/vertriebspartner-investor-relations-private-markets-zurich-244493",
+      "location": "Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/driftrock/remote-senior-elixir-engineer-netherlands-415664",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798385444,
+      "postedAt": 1798572016,
       "tags": [
-        "Remote",
-        "Mergers & Acquisitions"
+        "Engineering",
+        "Marketing and Advertising",
+        "Engineering Team",
+        "Remote"
       ],
-      "summary": "Über die Genferberg Gruppe Die Genferberg Gruppe ist eine Schweizer Investment Boutique mit Sitz in Zug und Projektbüro in Winterthur. Unsere Schwerpunkte liegen in den Bereichen Private Equity, Energie und Infrastruktur, Immobilien sowie Unternehmens- und Pro"
+      "summary": "Driftrock is hiring a Senior Elixir Engineer to join one of our product squads and help build the marketing technology that powers vehicle sales for some of the world's biggest car brands. Quick facts Team: Engineering Reports to: Engineering Team Lead Locatio"
     },
     {
       "id": "arbeitnow:finance-specialist-20-24h-scale-up-agency-remote-nl-or-amsterdam-11017",
@@ -519,22 +570,6 @@
         "Product and Engineering"
       ],
       "summary": "About Clipbook Clipbook’s mission: reinvent how leaders listen to and engage with the world of information that comes out every day. Our platform ingests, comprehends, summarizes, and surfaces insights and actions from traditional news, TV, podcast, social med"
-    },
-    {
-      "id": "arbeitnow:senior-product-designer-remote-in-europe-amsterdam-462554",
-      "title": "Senior Product Designer (Remote in Europe)",
-      "org": "Finom",
-      "role": "marketing",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-462554",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798481338,
-      "tags": [
-        "Product Design"
-      ],
-      "summary": "About Finom Finom is a European tech startup headquartered in Amsterdam, and we’re on a journey towards revolutionizing the financial landscape for entrepreneurs worldwide. Our mission is to develop an all-in-one financial B2B solution that integrates banking "
     },
     {
       "id": "remotive:1680495",
