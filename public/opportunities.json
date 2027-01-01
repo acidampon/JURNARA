@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T19:57:56.149Z",
+  "updatedAt": "2027-01-01T07:11:31.737Z",
   "sourceCount": 2,
   "totalFetched": 309,
-  "relevantCount": 20,
+  "relevantCount": 32,
   "sources": [
     "Arbeitnow",
     "Remotive"
@@ -11,84 +11,255 @@
   "sourceErrors": [],
   "jobs": [
     {
-      "id": "arbeitnow:account-executive-dach-munich-308954",
-      "title": "Account Executive, DACH",
-      "org": "Harvey",
+      "id": "arbeitnow:senior-software-engineer-typescript-rust-united-kingdom-79795",
+      "title": "Senior Software Engineer (Typescript / Rust)",
+      "org": "Reactive Markets",
       "role": "marketing",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/harvey/account-executive-dach-munich-308954",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798731614,
-      "tags": [
-        "Go to Market"
-      ],
-      "summary": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is "
-    },
-    {
-      "id": "arbeitnow:internship-uav-robotics-mechatronics-drone-prototyping-integration-field-testing-delft-68303",
-      "title": "Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration & Field Testing)",
-      "org": "Fiducial",
-      "role": "project",
-      "location": "Delft",
-      "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-uav-robotics-mechatronics-drone-prototyping-integration-field-testing-delft-68303",
-      "source": "Arbeitnow",
-      "remote": false,
-      "visaSponsorshipMentioned": true,
-      "postedAt": 1798688420,
-      "tags": [
-        "Internships"
-      ],
-      "summary": "Opening WE CANNOT PROVIDE VISA SPONSORSHIP Details Preferred starting date: ASAP Weekly availability: full-time (5 days/week) Period: 6 months Location: Aerospace Innovation Hub, Delft, the Netherlands About the company Fiducial is a young but fast-growing dee"
-    },
-    {
-      "id": "arbeitnow:remote-senior-partnerships-sales-manager-eastern-europe-154164",
-      "title": "Senior Partnerships Sales Manager (Eastern Europe)",
-      "org": "Parloa",
-      "role": "marketing",
-      "location": "Germany Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/parloa/remote-senior-partnerships-sales-manager-eastern-europe-154164",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/reactive-markets/senior-software-engineer-typescript-rust-united-kingdom-79795",
       "source": "Arbeitnow",
       "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798742411,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798774814,
       "tags": [
-        "Partnerships"
+        "Engineering"
       ],
-      "summary": "About Parloa Parloa's mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer suppo"
+      "summary": "Senior Software Engineer Remote (UK-based) | Full-Time About Us Reactive Markets is the 2026 OTC Trading Platform of the Year ( Risk.net ). Our network handles over $75 billion in daily trading volumes across FX, Equities, and Cryptocurrency, connecting 60+ of"
     },
     {
-      "id": "arbeitnow:remote-senior-backend-engineer-iot-all-genders-473837",
-      "title": "Senior Backend Engineer - IoT (all genders)",
-      "org": "Tonies",
+      "id": "arbeitnow:senior-business-controller-operations-almere-379427",
+      "title": "Senior Business Controller (Operations)",
+      "org": "HG International b.v.",
+      "role": "marketing",
+      "location": "Almere, Flevoland, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/hg-international-bv/senior-business-controller-operations-almere-379427",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798763507,
+      "tags": [
+        "Finance"
+      ],
+      "summary": "Would you like to work closely with the business as a Senior Business Controller and use your financial expertise to make a real impact on decisions? You will bring financial structure and insight, while keeping a forward-looking perspective: where can we impr"
+    },
+    {
+      "id": "arbeitnow:team-lead-software-engineering-amsterdam-178025",
+      "title": "Team Lead Software Engineering",
+      "org": "Spectral",
       "role": "training",
-      "location": "Germany - Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/tonies/remote-senior-backend-engineer-iot-all-genders-473837",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/spectral/team-lead-software-engineering-amsterdam-178025",
       "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798742411,
-      "tags": [
-        "CXO"
-      ],
-      "summary": "tonies is the world’s leading interactive audio platform for children, with over 12 million Tonieboxes and 165 million Tonies sold globally. Our intuitive, screen-free system empowers children to learn and play independently in a safe and engaging way. With a "
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798752763,
+      "tags": [],
+      "summary": "Job Title Team Lead Software Engineering Introduction Software that controls real energy assets has to work, and keep working. So does the team that builds it. Data arrives late. Integrations behave differently in production. Requirements change as the energy "
     },
     {
-      "id": "arbeitnow:sr-sales-engineer-europe-remote-146095",
-      "title": "Sr. Sales Engineer - Europe (Remote)",
-      "org": "Fossa",
+      "id": "arbeitnow:medior-software-engineer-amsterdam-225386",
+      "title": "Medior Software Engineer",
+      "org": "Spectral",
       "role": "marketing",
-      "location": "Remote - United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/fossa/sr-sales-engineer-europe-remote-146095",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/spectral/medior-software-engineer-amsterdam-225386",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798752763,
+      "tags": [],
+      "summary": "Job Title Medior Software Engineer Introduction Software that controls real energy assets has to work. That sounds obvious. It is not. Data arrives late. Integrations behave differently in production. Requirements change as the energy market changes. A useful "
+    },
+    {
+      "id": "arbeitnow:remote-data-analytics-engineer-bonn-237718",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "hr",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
       "source": "Arbeitnow",
       "remote": true,
       "visaSponsorshipMentioned": false,
-      "postedAt": 1798742414,
+      "postedAt": 1798763514,
       "tags": [
-        "Sales"
+        "Customer Cluster Defense & Public Security",
+        "Remote"
       ],
-      "summary": "The Company Modern software runs on open source, and managing the compliance, security, and regulatory complexity that comes with it is one of the biggest problems facing engineering and legal teams today. FOSSA is the platform they use to address these challe"
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
+    },
+    {
+      "id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-66362",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "training",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-66362",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798763514,
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
+    },
+    {
+      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "org": "virtual7 GmbH",
+      "role": "project",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798763514,
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "summary": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktu"
+    },
+    {
+      "id": "arbeitnow:remote-senior-sales-manager-aussendienst-all-genders-79897",
+      "title": "(Senior) Sales Manager Außendienst (all genders)",
+      "org": "Inovisco",
+      "role": "project",
+      "location": "Remote - Leipzig",
+      "url": "https://www.arbeitnow.com/jobs/companies/inovisco/remote-senior-sales-manager-aussendienst-all-genders-79897",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798752763,
+      "tags": [],
+      "summary": "We want you! Neue Standorte gewinnen. Partnerschaften aufbauen. Unser Netzwerk erweitern. Wir bei DIGOOH bringen digitale Außenwerbung direkt an den Point of Sale. Mit unseren digitalen Werbescreens schaffen wir moderne Werbemöglichkeiten im stationären Handel"
+    },
+    {
+      "id": "arbeitnow:remote-senior-sales-manager-aussendienst-all-genders-437008",
+      "title": "(Senior) Sales Manager Außendienst (all genders)",
+      "org": "Inovisco",
+      "role": "project",
+      "location": "Remote - Nürnberg",
+      "url": "https://www.arbeitnow.com/jobs/companies/inovisco/remote-senior-sales-manager-aussendienst-all-genders-437008",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798752763,
+      "tags": [],
+      "summary": "We want you! Neue Standorte gewinnen. Partnerschaften aufbauen. Unser Netzwerk erweitern. Wir bei DIGOOH bringen digitale Außenwerbung direkt an den Point of Sale. Mit unseren digitalen Werbescreens schaffen wir moderne Werbemöglichkeiten im stationären Handel"
+    },
+    {
+      "id": "arbeitnow:remote-quality-engineer-software-testing-abnahme-koln-152464",
+      "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
+      "org": "Timetoact Group",
+      "role": "project",
+      "location": "Köln",
+      "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798752755,
+      "tags": [
+        "Professional",
+        "Engineering",
+        "Remote",
+        "Kontakt Thomas",
+        "intern",
+        "Benefits Standard",
+        "FAQ Professional"
+      ],
+      "summary": "Begleite unsere Kunden auf ihrem Weg in die Digitalisierung! Wofür wir dich suchen Millionen Menschen verlassen sich darauf, dass digitale Prozesse und der Datenaustausch zwischen Behörden zuverlässig und sicher funktionieren. Als Teil unseres Center of Excell"
+    },
+    {
+      "id": "arbeitnow:senior-remote-software-support-bremen-88222",
+      "title": "Senior Remote Software Support (m/w/d)",
+      "org": "Ubica Robotics",
+      "role": "hr",
+      "location": "Bremen",
+      "url": "https://www.arbeitnow.com/jobs/companies/ubica-robotics/senior-remote-software-support-bremen-88222",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798752754,
+      "tags": [],
+      "summary": "Deine Mission Du möchtest Verantwortung übernehmen und ein Team mitgestalten? Als Senior Remote Software Support (m/w/d) bist du unsere erste Anlaufstelle für Software-Themen im Robot Operations Bereich und das Bindeglied zu unserer Softwareentwicklung . Zusam"
+    },
+    {
+      "id": "arbeitnow:remote-software-support-bremen-419106",
+      "title": "Remote Software Support (m/w/d)",
+      "org": "Ubica Robotics",
+      "role": "hr",
+      "location": "Bremen",
+      "url": "https://www.arbeitnow.com/jobs/companies/ubica-robotics/remote-software-support-bremen-419106",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798752754,
+      "tags": [],
+      "summary": "Deine Mission Kein Einsatz ohne Rückendeckung: Unsere Techniker:innen sind im Feld unterwegs und du hältst ihnen den Rücken frei. Als Remote Software Support (m/w/d) bist du ihr Guardian Angel und unterstützt sie aus der Ferne auf Softwareseite bei Inbetriebna"
+    },
+    {
+      "id": "arbeitnow:senior-java-engineer-distributed-systems-serverless-elasticsearch-375930",
+      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "org": "Elastic",
+      "role": "marketing",
+      "location": "Location not specified",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/senior-java-engineer-distributed-systems-serverless-elasticsearch-375930",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798775725,
+      "tags": [
+        "Platform - Elasticsearch"
+      ],
+      "summary": "&lt;div class=\"content-intro\"&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by m"
+    },
+    {
+      "id": "arbeitnow:remote-platform-engineering-lead-gn-data-intelligence-platform-296329",
+      "title": "Platform Engineering Lead [gn] – Data Intelligence Platform",
+      "org": "Actian",
+      "role": "project",
+      "location": "UK - Remote",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/actian/remote-platform-engineering-lead-gn-data-intelligence-platform-296329",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798762173,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "About Actian Actian is the company behind the Data Intelligence Platform — an enterprise solution that helps organisations discover, govern, and trust their data at scale. Our platform connects metadata, data lineage, data quality, and business context into a "
+    },
+    {
+      "id": "arbeitnow:remote-data-engineer-115536",
+      "title": "Data Engineer",
+      "org": "Spectrum Life",
+      "role": "training",
+      "location": "Remote - UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spectrum-life/remote-data-engineer-115536",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798752755,
+      "tags": [],
+      "summary": "About us: Spectrum.Life is a whole-of-health digital partner that guides organisations and their people to thrive, with connected mental health at the centre of what we do. We deliver clinically backed digital health, mental health and wellbeing to insurers, e"
+    },
+    {
+      "id": "arbeitnow:software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-116480",
+      "title": "Software Frontend Engineer - Payment Lifecycle (Paris or Full Remote France)",
+      "org": "Alma",
+      "role": "project",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alma/software-frontend-engineer-payment-lifecycle-paris-or-full-remote-france-116480",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798774816,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "🧡 About Alma At Alma, we believe sustainable commerce depends on fair, well‑balanced trade. Because finance plays a pivotal role in business, our mission is to put it back in its rightful place - serving merchants and consumers. Our installment and deferred p"
     },
     {
       "id": "arbeitnow:remote-seo-specialist-paris-230870",
@@ -207,6 +378,26 @@
         "Clinical Delivery"
       ],
       "summary": "Standort: Hybrid (Home Office mit Remote Video Therapie sowie Möglichkeit von Arbeit vor Ort) Anstellung: Festanstellung mit vielen Freiheiten dank Gleitzeitmodell; zudem auch flexibles Lohnmodell möglich mit Gewinnbeteiligung, bei selbstbestimmter Abrechnung "
+    },
+    {
+      "id": "arbeitnow:remote-commercial-director-298007",
+      "title": "Commercial Director",
+      "org": "Bookboost",
+      "role": "marketing",
+      "location": "the Netherlands Remote",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bookboost/remote-commercial-director-298007",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798752754,
+      "tags": [
+        "Commercial Director",
+        "Sales",
+        "GTM",
+        "Hotel Tech",
+        "SaaS"
+      ],
+      "summary": "Your mission Join the Revolution in Hospitality Tech Bookboost is the Hospitality Experience Platform that empowers hotels to understand and engage their guests like never before. We unify guest data, automate personalised communication, and deliver experience"
     },
     {
       "id": "arbeitnow:commercial-account-executive-acquisition-remote-netherlands-426991",
