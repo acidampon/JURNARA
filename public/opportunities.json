@@ -1,15 +1,95 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T19:59:35.658Z",
+  "updatedAt": "2027-01-02T06:42:48.728Z",
   "sourceCount": 2,
   "totalFetched": 309,
-  "relevantCount": 36,
+  "relevantCount": 47,
   "sources": [
     "Arbeitnow",
     "Remotive"
   ],
   "sourceErrors": [],
   "jobs": [
+    {
+      "id": "arbeitnow:head-of-enterprise-product-germany-344821",
+      "title": "Head of Enterprise Product",
+      "org": "N8N",
+      "role": "marketing",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/n8n/head-of-enterprise-product-germany-344821",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798861234,
+      "tags": [
+        "Product"
+      ],
+      "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back"
+    },
+    {
+      "id": "arbeitnow:senior-product-manager-core-platform-engine-scale-reliability-germany-224144",
+      "title": "Senior Product Manager - Core Platform (Engine, Scale & Reliability)",
+      "org": "N8N",
+      "role": "project",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/n8n/senior-product-manager-core-platform-engine-scale-reliability-germany-224144",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798861234,
+      "tags": [
+        "Product"
+      ],
+      "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Back"
+    },
+    {
+      "id": "arbeitnow:software-engineer-forward-deployed-engineering-bristol-365559",
+      "title": "Software Engineer: Forward Deployed Engineering",
+      "org": "Kaluza",
+      "role": "marketing",
+      "location": "Bristol, UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/software-engineer-forward-deployed-engineering-bristol-365559",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798850420,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "Software Engineer - Forward Deployed Engineering Location: Bristol, Edinburgh (hybrid, two days a week in the office) Level: Engineer Engineer II Team: Engineering Contract: Permanent Reporting To: Software Engineering Manager Please note: This role requires a"
+    },
+    {
+      "id": "arbeitnow:platform-engineer-c3-london-434324",
+      "title": "Platform Engineer (C3)",
+      "org": "Kaluza",
+      "role": "marketing",
+      "location": "London, UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/platform-engineer-c3-london-434324",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798850420,
+      "tags": [
+        "Engineering"
+      ],
+      "summary": "Job title: Platform Engineer Team: Platform Engineering Reporting to: Elinor Ni Chathain (Engineering Manager) Location: London, Bristol or Edinburgh Level: C3 This role is based in the UK and requires an existing right to work in the UK. At this time, we are "
+    },
+    {
+      "id": "arbeitnow:design-system-lead-bristol-292045",
+      "title": "Design System Lead",
+      "org": "Kaluza",
+      "role": "marketing",
+      "location": "Bristol, UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/design-system-lead-bristol-292045",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798850420,
+      "tags": [
+        "Product"
+      ],
+      "summary": "Design System Lead Location: Bristol/London, UK (hybrid, three days a week in the office) Team: UX Contract: Permanent Reporting To: Head of UX Please note: This role requires an existing right to work in the UK. We can’t offer visa sponsorship, but we review "
+    },
     {
       "id": "arbeitnow:backend-engineer-iii-190210",
       "title": "Backend Engineer III",
@@ -59,6 +139,38 @@
       "summary": "About us STRATOS builds the commercial digital twin that large industrial companies run on. We work with global B2B companies to synchronize strategy and execution and ensure commercial success is driven by potential, not gut feel or old data. STRATOS is a cat"
     },
     {
+      "id": "arbeitnow:lead-designer-paris-232285",
+      "title": "Lead Designer",
+      "org": "Kaluza",
+      "role": "marketing",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/kaluza/lead-designer-paris-232285",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798850420,
+      "tags": [
+        "Product"
+      ],
+      "summary": "Lead Designer Location: Paris, France (hybrid, three days a week in the office) Team: UX Contract: Permanent Reporting To: Head of UX Please note: This role requires an existing right to work in France. We can’t offer visa sponsorship, but we review sponsorshi"
+    },
+    {
+      "id": "arbeitnow:product-manager-ccaas-fluent-french-english-paris-184552",
+      "title": "Product Manager (CCaaS) - (Fluent French & English)",
+      "org": "Kaluza",
+      "role": "project",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-ccaas-fluent-french-english-paris-184552",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798850420,
+      "tags": [
+        "Product"
+      ],
+      "summary": "Job title: Product Manager Location: Paris — Hybrid - 3 days in office Team: Product Management - Customer Care Value Stream Reporting to: Head of Product This role is based in France and requires the successful candidate to be based in or willing to relocate "
+    },
+    {
       "id": "arbeitnow:game-developer-junior-profile-0-2-years-experience-paris-285066",
       "title": "Game Developer - Junior profile (0-2 years experience)",
       "org": "Voodoo",
@@ -73,6 +185,22 @@
         "Gaming"
       ],
       "summary": "About Voodoo Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ "
+    },
+    {
+      "id": "arbeitnow:internship-mechanical-design-integration-delft-360351",
+      "title": "Internship- Mechanical Design & Integration",
+      "org": "Fiducial",
+      "role": "project",
+      "location": "Delft",
+      "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-mechanical-design-integration-delft-360351",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": true,
+      "postedAt": 1798839617,
+      "tags": [
+        "Internships"
+      ],
+      "summary": "WE CANNOT PROVIDE VISA SPONSORSHIP Details Preferred starting date: ASAP Weekly availability: Full-time (5 days/week) Period: 6 months Location: Aerospace Innovation Hub, Delft, the Netherlands About the company Fiducial is a young but fast-growing deep-tech s"
     },
     {
       "id": "arbeitnow:senior-business-controller-operations-almere-379427",
@@ -117,6 +245,39 @@
       "postedAt": 1798752763,
       "tags": [],
       "summary": "Job Title Medior Software Engineer Introduction Software that controls real energy assets has to work. That sounds obvious. It is not. Data arrives late. Integrations behave differently in production. Requirements change as the energy market changes. A useful "
+    },
+    {
+      "id": "arbeitnow:remote-senior-clinical-research-associate-193802",
+      "title": "Senior Clinical Research Associate",
+      "org": "Precisionmedicinegroup",
+      "role": "marketing",
+      "location": "Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/precisionmedicinegroup/remote-senior-clinical-research-associate-193802",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798862116,
+      "tags": [
+        "Clinical Solutions"
+      ],
+      "summary": "&lt;p&gt;At Precision for Medicine, we are always looking to connect with exceptional talents, and we are currently seeking &lt;strong&gt;Senior Clinical Research Associates&lt;/strong&gt; in &lt;strong&gt;Poland, Hungary, United Kingdom, France and Germany&lt"
+    },
+    {
+      "id": "arbeitnow:remote-account-executive-dach-munich-98880",
+      "title": "Account Executive DACH",
+      "org": "Aikido Security",
+      "role": "project",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/aikido-security/remote-account-executive-dach-munich-98880",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798839094,
+      "tags": [
+        "Sales",
+        "Remote"
+      ],
+      "summary": "🌍 We’re building self-securing software. The world is changing; AI has made finding vulnerabilities cheap for attackers and defenders alike. The advantage now goes to whoever fixes fastest. Aikido finds, verifies, fixes and deploys autonomously, so defenders "
     },
     {
       "id": "arbeitnow:sales-manager-im-aussendienst-100-remote-stuttgart-335741",
@@ -331,6 +492,22 @@
       "summary": "Server-Management : Installation, Konfiguration und Wartung von Windows- und Linux-Servern in einer virtualisierten Umgebung (VMware/Hyper-V) Netzwerkadministration : Verwaltung von LAN/WAN-Netzwerken, einschließlich Switches, Router und Firewalls; Überwachung"
     },
     {
+      "id": "arbeitnow:remote-compliance-security-lead-118625",
+      "title": "Compliance & Security Lead",
+      "org": "Triggerdev",
+      "role": "training",
+      "location": "Remote or Hybrid UK",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/triggerdev/remote-compliance-security-lead-118625",
+      "source": "Arbeitnow",
+      "remote": true,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798861220,
+      "tags": [
+        "Operations"
+      ],
+      "summary": "About Trigger.dev Trigger.dev is an open source platform used by developers to build production-grade AI agents. It's an SDK and the infrastructure to run agents reliably at scale, so teams can focus on the product instead of the plumbing. Our Cloud product is"
+    },
+    {
       "id": "arbeitnow:remote-strategic-customer-success-partner-coach-france-275247",
       "title": "Strategic Customer Success Partner Coach - France",
       "org": "360Learning",
@@ -446,22 +623,6 @@
         "Remote"
       ],
       "summary": "Tester Work provides access to exciting and rewarding project-based opportunities for freelancers. Learn new skills and earn money by testing world-class apps and websites. 🌎 For this specific project, we are looking for QA testers and tech enthusiasts in Swi"
-    },
-    {
-      "id": "arbeitnow:remote-eid-anerkannter-psychotherapeutin-a-hybrid-region-st-gallen-wil-40-100-177559",
-      "title": "Eid. anerkannte:r Psychotherapeut:in (a) - Hybrid / Region St. Gallen / Wil (40-100%)",
-      "org": "Oviva",
-      "role": "project",
-      "location": "Remote Switzerland",
-      "url": "https://www.arbeitnow.ch/jobs/companies/oviva/remote-eid-anerkannter-psychotherapeutin-a-hybrid-region-st-gallen-wil-40-100-177559",
-      "source": "Arbeitnow",
-      "remote": true,
-      "visaSponsorshipMentioned": false,
-      "postedAt": 1798699217,
-      "tags": [
-        "Clinical Delivery"
-      ],
-      "summary": "Standort: Hybrid (Home Office mit Remote Video Therapie sowie Möglichkeit von Arbeit vor Ort) Anstellung: Festanstellung mit vielen Freiheiten dank Gleitzeitmodell; zudem auch flexibles Lohnmodell möglich mit Gewinnbeteiligung, bei selbstbestimmter Abrechnung "
     },
     {
       "id": "arbeitnow:remote-commercial-director-298007",
@@ -629,6 +790,22 @@
         "G Suite"
       ],
       "summary": "CT Marketing Agency is seeking skilled Freelance Copywriters to write high-quality, SEO-driven content for eCommerce and lead generation websites. This is a freelance, project-based writing role. The ideal candidate has excellent English writing skills, strong"
+    },
+    {
+      "id": "arbeitnow:copywriter-berlin-15548",
+      "title": "Copywriter",
+      "org": "Pergolux",
+      "role": "marketing",
+      "location": "Berlin | Global Team",
+      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/copywriter-berlin-15548",
+      "source": "Arbeitnow",
+      "remote": false,
+      "visaSponsorshipMentioned": false,
+      "postedAt": 1798861234,
+      "tags": [
+        "Marketing"
+      ],
+      "summary": "As a Copywriter (m/w/d), you will own the words behind PERGOLUX campaigns across our global markets, writing and editing copy for Meta, Google, email, and web that turns product benefits into clear, persuasive messaging. You will shape headlines, product descr"
     }
   ]
 }
